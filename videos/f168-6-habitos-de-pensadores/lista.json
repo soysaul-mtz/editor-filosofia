@@ -1,0 +1,60 @@
+{
+ "titulo": [
+  "6 hábitos de genios",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "168 - 6 hábitos de genios que NO conoces.mp4",
+ "dice": {
+  "Feynman": "Fáinman",
+  "Darwin": "Dárwin",
+  "Franklin": "Fránklin",
+  "Descartes": "Decárt"
+ },
+ "puntos": [
+  {
+   "grafico": "f168_darwin",
+   "nombre": "La regla de oro de Darwin",
+   "voz": [
+    "La regla de oro de Darwin: cada dato que iba contra su idea lo anotaba en ese momento, porque esos se olvidan primero."
+   ]
+  },
+  {
+   "grafico": "f168_franklin",
+   "nombre": "El álgebra de Franklin",
+   "voz": [
+    "El álgebra de Franklin: para decidir, anotaba pros y contras varios días y tachaba los que pesaban igual de cada lado."
+   ]
+  },
+  {
+   "grafico": "f168_feynman",
+   "nombre": "Técnica Feynman",
+   "voz": [
+    "Técnica Feynman: explica algo como a un niño.",
+    "Donde te trabas, ahí no lo entiendes."
+   ]
+  },
+  {
+   "grafico": "f168_leonardo",
+   "nombre": "Las libretas de Da Vinci",
+   "voz": [
+    "Las libretas de Da Vinci: apuntaba preguntas por resolver, como describir la lengua del pájaro carpintero.",
+    "Su curiosidad tenía lista de pendientes."
+   ]
+  },
+  {
+   "grafico": "f168_descartes",
+   "nombre": "La regla de Descartes",
+   "voz": [
+    "La regla de Descartes: divide cada problema en tantas partes como puedas y empieza por la más sencilla."
+   ]
+  },
+  {
+   "grafico": "f168_socrates",
+   "nombre": "El método socrático",
+   "voz": [
+    "El método socrático: Sócrates no daba respuestas; preguntaba hasta que el otro encontraba sus propias contradicciones."
+   ]
+  }
+ ]
+}

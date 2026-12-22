@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 40.268,
+ "puntos": [
+  {
+   "grafico": "f086_asas",
+   "a": 0.0,
+   "m": 3.994,
+   "b": 6.7,
+   "subs": [
+    [
+     "Las dos asas",
+     0.0
+    ],
+    [
+     "todo tiene un asa por donde",
+     0.977
+    ],
+    [
+     "se carga y otra por donde no",
+     2.25
+    ],
+    [
+     "Si tu hermano te falla",
+     3.994
+    ],
+    [
+     "tómalo por el lado de hermano",
+     5.067
+    ]
+   ]
+  },
+  {
+   "grafico": "f086_devolvi",
+   "a": 6.813,
+   "m": 9.975,
+   "b": 11.787,
+   "subs": [
+    [
+     "Lo devolví",
+     6.813
+    ],
+    [
+     "nunca digas «lo perdí»",
+     7.411
+    ],
+    [
+     "di «lo devolví»",
+     8.618
+    ],
+    [
+     "Nada de lo que tienes",
+     9.975
+    ],
+    [
+     "era tuyo para siempre",
+     10.688
+    ]
+   ]
+  },
+  {
+   "grafico": "f086_banquete",
+   "a": 11.9,
+   "m": 13.981,
+   "b": 17.613,
+   "subs": [
+    [
+     "El banquete",
+     11.9
+    ],
+    [
+     "vive como en un banquete",
+     12.642
+    ],
+    [
+     "Cuando el plato llegue",
+     13.981
+    ],
+    [
+     "a ti",
+     14.761
+    ],
+    [
+     "sírvete con medida",
+     15.122
+    ],
+    [
+     "si no ha llegado, espera",
+     16.265
+    ]
+   ]
+  },
+  {
+   "grafico": "f086_tonto",
+   "a": 17.727,
+   "m": 21.732,
+   "b": 21.732,
+   "subs": [
+    [
+     "Parecer tonto",
+     17.727
+    ],
+    [
+     "si quieres mejorar",
+     18.674
+    ],
+    [
+     "acepta que a veces te crean tonto",
+     19.552
+    ]
+   ]
+  },
+  {
+   "grafico": "f086_defectos",
+   "a": 21.846,
+   "m": 24.447,
+   "b": 27.527,
+   "subs": [
+    [
+     "Mis otros defectos",
+     21.846
+    ],
+    [
+     "si hablan mal de ti",
+     22.838
+    ],
+    [
+     "no te defiendas",
+     23.646
+    ],
+    [
+     "Di",
+     24.447
+    ],
+    [
+     "no conoce mis otros defectos",
+     24.734
+    ],
+    [
+     "o habría dicho más",
+     26.399
+    ]
+   ]
+  },
+  {
+   "grafico": "f086_papel",
+   "a": 27.64,
+   "m": 31.181,
+   "b": 32.804,
+   "subs": [
+    [
+     "Tu papel en la obra",
+     27.64
+    ],
+    [
+     "la vida es una obra y tu papel",
+     28.806
+    ],
+    [
+     "no lo escoges tú",
+     30.255
+    ],
+    [
+     "Lo tuyo es actuarlo bien",
+     31.181
+    ]
+   ]
+  },
+  {
+   "grafico": "f086_lampara",
+   "a": 32.918,
+   "m": 36.329,
+   "b": 40.268,
+   "subs": [
+    [
+     "La lámpara de barro",
+     32.918
+    ],
+    [
+     "le robaron su lámpara",
+     33.917
+    ],
+    [
+     "de hierro y compró una de barro",
+     34.76
+    ],
+    [
+     "Él perdió una lámpara",
+     36.329
+    ],
+    [
+     "el otro",
+     37.627
+    ],
+    [
+     "por una lámpara",
+     38.135
+    ],
+    [
+     "se volvió ladrón",
+     38.972
+    ]
+   ]
+  }
+ ]
+}

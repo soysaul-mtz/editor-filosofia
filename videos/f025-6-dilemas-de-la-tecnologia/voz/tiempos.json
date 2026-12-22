@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 36.901,
+ "puntos": [
+  {
+   "grafico": "f025_turing",
+   "a": 0.0,
+   "m": 4.067,
+   "b": 5.973,
+   "subs": [
+    [
+     "La prueba de Turing",
+     0.0
+    ],
+    [
+     "platicas por escrito",
+     1.179
+    ],
+    [
+     "con alguien sin saber",
+     1.923
+    ],
+    [
+     "si es persona o máquina",
+     2.766
+    ],
+    [
+     "Si no lo distingues",
+     4.067
+    ],
+    [
+     "¿la máquina piensa?",
+     4.99
+    ]
+   ]
+  },
+  {
+   "grafico": "f025_valle",
+   "a": 6.086,
+   "m": 10.258,
+   "b": 12.301,
+   "subs": [
+    [
+     "El valle inquietante",
+     6.086
+    ],
+    [
+     "un robot casi",
+     7.294
+    ],
+    [
+     "pero no del todo",
+     8.147
+    ],
+    [
+     "humano nos da escalofríos",
+     8.92
+    ],
+    [
+     "Lo casi igual asusta",
+     10.258
+    ],
+    [
+     "más que lo distinto",
+     11.313
+    ]
+   ]
+  },
+  {
+   "grafico": "f025_asimov",
+   "a": 12.414,
+   "m": 16.997,
+   "b": 18.988,
+   "subs": [
+    [
+     "Las leyes de Asimov",
+     12.414
+    ],
+    [
+     "un robot no daña a un humano",
+     13.716
+    ],
+    [
+     "obedece y se protege",
+     15.384
+    ],
+    [
+     "Sus cuentos muestran",
+     16.997
+    ],
+    [
+     "cómo fallan",
+     18.092
+    ]
+   ]
+  },
+  {
+   "grafico": "f025_panoptico",
+   "a": 19.101,
+   "m": 23.292,
+   "b": 24.851,
+   "subs": [
+    [
+     "El panóptico",
+     19.101
+    ],
+    [
+     "Bentham imaginó una cárcel",
+     19.92
+    ],
+    [
+     "donde un guardia ve a todos",
+     21.067
+    ],
+    [
+     "sin ser visto",
+     22.418
+    ],
+    [
+     "Así se portan bien aunque",
+     23.292
+    ],
+    [
+     "nadie mire",
+     24.278
+    ]
+   ]
+  },
+  {
+   "grafico": "f025_collingridge",
+   "a": 24.964,
+   "m": 28.681,
+   "b": 31.039,
+   "subs": [
+    [
+     "El dilema de Collingridge",
+     24.964
+    ],
+    [
+     "cuando un invento es nuevo",
+     26.39
+    ],
+    [
+     "no sabes qué daño hará",
+     27.449
+    ],
+    [
+     "Cuando ya lo sabes",
+     28.681
+    ],
+    [
+     "es tarde para cambiarlo",
+     29.536
+    ]
+   ]
+  },
+  {
+   "grafico": "f025_amara",
+   "a": 31.152,
+   "m": 34.569,
+   "b": 36.901,
+   "subs": [
+    [
+     "La ley de Amara",
+     31.152
+    ],
+    [
+     "exageramos lo que un invento",
+     31.928
+    ],
+    [
+     "cambiará pronto",
+     33.67
+    ],
+    [
+     "y nos quedamos cortos",
+     34.569
+    ],
+    [
+     "con lo que cambiará a la larga",
+     35.478
+    ]
+   ]
+  }
+ ]
+}

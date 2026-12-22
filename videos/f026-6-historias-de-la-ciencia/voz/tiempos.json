@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 37.506,
+ "puntos": [
+  {
+   "grafico": "f026_eureka",
+   "a": 0.0,
+   "m": 3.555,
+   "b": 5.704,
+   "subs": [
+    [
+     "El eureka de Arquímedes",
+     0.0
+    ],
+    [
+     "vio subir el agua de su tina",
+     1.294
+    ],
+    [
+     "y gritó «¡eureka!»",
+     2.368
+    ],
+    [
+     "Lo contó un romano casi dos",
+     3.555
+    ],
+    [
+     "siglos después",
+     4.815
+    ]
+   ]
+  },
+  {
+   "grafico": "f026_eratostenes",
+   "a": 5.817,
+   "m": 9.582,
+   "b": 11.518,
+   "subs": [
+    [
+     "La sombra de Eratóstenes",
+     5.817
+    ],
+    [
+     "al mediodía",
+     7.177
+    ],
+    [
+     "en una ciudad no había",
+     7.626
+    ],
+    [
+     "sombra y en otra sí",
+     8.36
+    ],
+    [
+     "Con esa diferencia midió",
+     9.582
+    ],
+    [
+     "la Tierra",
+     10.995
+    ]
+   ]
+  },
+  {
+   "grafico": "f026_manzana",
+   "a": 11.632,
+   "m": 14.261,
+   "b": 17.71,
+   "subs": [
+    [
+     "La manzana de Newton",
+     11.632
+    ],
+    [
+     "nunca le cayó en la cabeza",
+     12.805
+    ],
+    [
+     "La vio caer en su huerto",
+     14.261
+    ],
+    [
+     "y se preguntó por qué",
+     15.47
+    ],
+    [
+     "siempre cae derecho",
+     16.36
+    ]
+   ]
+  },
+  {
+   "grafico": "f026_papalote",
+   "a": 17.823,
+   "m": 22.965,
+   "b": 25.545,
+   "subs": [
+    [
+     "El papalote de Franklin",
+     17.823
+    ],
+    [
+     "en una tormenta",
+     19.19
+    ],
+    [
+     "la llave del hilo soltó",
+     19.923
+    ],
+    [
+     "chispas",
+     20.899
+    ],
+    [
+     "el rayo era electricidad",
+     21.464
+    ],
+    [
+     "Otro científico murió",
+     22.965
+    ],
+    [
+     "al intentar algo parecido",
+     24.048
+    ]
+   ]
+  },
+  {
+   "grafico": "f026_pinzones",
+   "a": 25.658,
+   "m": 29.576,
+   "b": 31.518,
+   "subs": [
+    [
+     "Los pinzones de Darwin",
+     25.658
+    ],
+    [
+     "trajo de las Galápagos",
+     26.974
+    ],
+    [
+     "pájaros que creyó distintos",
+     27.817
+    ],
+    [
+     "Un experto le dijo que todos",
+     29.576
+    ],
+    [
+     "eran pinzones",
+     30.694
+    ]
+   ]
+  },
+  {
+   "grafico": "f026_kekule",
+   "a": 31.631,
+   "m": 35.303,
+   "b": 37.506,
+   "subs": [
+    [
+     "El sueño de Kekulé",
+     31.631
+    ],
+    [
+     "medio dormido",
+     32.893
+    ],
+    [
+     "vio una serpiente que se mordía",
+     33.473
+    ],
+    [
+     "la cola",
+     34.875
+    ],
+    [
+     "Así entendió que el benceno",
+     35.303
+    ],
+    [
+     "es un anillo",
+     36.666
+    ]
+   ]
+  }
+ ]
+}

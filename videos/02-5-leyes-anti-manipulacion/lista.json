@@ -1,0 +1,12 @@
+{
+ "titulo": ["5 leyes del universo", "anti manipulación"],
+ "referencia": "https://www.instagram.com/reel/DdUpUMquRCT/",
+ "archivo": "2 - 5 leyes del universo (anti manipulación).mp4",
+ "puntos": [
+  {"grafico": "betteridge", "nombre": "Ley de Betteridge", "voz": ["Ley de Betteridge: todo titular que acaba con una interrogación se responde con un no.", "Si tuvieran la prueba, te lo afirmarían; al preguntarlo, te venden humo."]},
+  {"grafico": "brandolini", "nombre": "Ley de Brandolini", "voz": ["Ley de Brandolini: desmontar una mentira cuesta 10 veces más que soltarla.", "Por eso el mundo está lleno de tonterías que nadie se molesta en debatir."]},
+  {"grafico": "cunningham", "nombre": "Ley de Cunningham", "voz": ["Ley de Cunningham: la mejor forma de conseguir una respuesta no es preguntar, es decir algo mal.", "Nadie corre para ayudarte, pero todos corren como pirañas para corregirte."]},
+  {"grafico": "segal", "nombre": "Ley de Segal", "voz": ["Ley de Segal: el que tiene un reloj sabe la hora; el que tiene dos nunca está seguro.", "Demasiadas opiniones no te dan claridad, te dan parálisis."]},
+  {"grafico": "hutber", "nombre": "Ley de Hutber", "voz": ["Ley de Hutber: casi toda mejora esconde un empeoramiento.", "Cuando algo se vuelve más cómodo, pregúntate qué estás dando a cambio."]}
+ ]
+}

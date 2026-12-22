@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 35.155,
+ "puntos": [
+  {
+   "grafico": "f164_reciprocidad",
+   "a": 0.0,
+   "m": 2.986,
+   "b": 4.813,
+   "subs": [
+    [
+     "Reciprocidad",
+     0.0
+    ],
+    [
+     "si alguien te da algo",
+     0.749
+    ],
+    [
+     "primero",
+     1.428
+    ],
+    [
+     "sientes que le debes",
+     1.873
+    ],
+    [
+     "Por eso en el súper te regalan",
+     2.986
+    ],
+    [
+     "probaditas",
+     4.156
+    ]
+   ]
+  },
+  {
+   "grafico": "f164_compromiso",
+   "a": 4.926,
+   "m": 9.58,
+   "b": 9.58,
+   "subs": [
+    [
+     "Compromiso",
+     4.926
+    ],
+    [
+     "si ya le dijiste que sí",
+     5.705
+    ],
+    [
+     "a algo pequeño",
+     6.68
+    ],
+    [
+     "te cuesta decir que no a algo",
+     7.391
+    ],
+    [
+     "más grande",
+     8.865
+    ]
+   ]
+  },
+  {
+   "grafico": "f164_prueba",
+   "a": 9.693,
+   "m": 13.35,
+   "b": 16.558,
+   "subs": [
+    [
+     "Prueba social",
+     9.693
+    ],
+    [
+     "si ves a muchos haciéndolo",
+     10.652
+    ],
+    [
+     "crees que es lo correcto",
+     11.761
+    ],
+    [
+     "La fila larga en los tacos",
+     13.35
+    ],
+    [
+     "convence más que cualquier",
+     14.462
+    ],
+    [
+     "letrero",
+     16.024
+    ]
+   ]
+  },
+  {
+   "grafico": "f164_autoridad",
+   "a": 16.671,
+   "m": 20.783,
+   "b": 20.783,
+   "subs": [
+    [
+     "Autoridad",
+     16.671
+    ],
+    [
+     "le haces más caso a quien",
+     17.353
+    ],
+    [
+     "parece experto",
+     18.229
+    ],
+    [
+     "aunque solo traiga una bata",
+     19.076
+    ],
+    [
+     "blanca",
+     20.302
+    ]
+   ]
+  },
+  {
+   "grafico": "f164_simpatia",
+   "a": 20.896,
+   "m": 24.476,
+   "b": 24.476,
+   "subs": [
+    [
+     "Simpatía",
+     20.896
+    ],
+    [
+     "le dices que sí más fácil",
+     21.669
+    ],
+    [
+     "a quien te cae bien o se parece",
+     22.842
+    ],
+    [
+     "a ti",
+     24.199
+    ]
+   ]
+  },
+  {
+   "grafico": "f164_escasez",
+   "a": 24.589,
+   "m": 27.008,
+   "b": 29.037,
+   "subs": [
+    [
+     "Escasez",
+     24.589
+    ],
+    [
+     "lo que se está acabando",
+     25.263
+    ],
+    [
+     "te parece más valioso",
+     26.085
+    ],
+    [
+     "«Últimas piezas»",
+     27.008
+    ],
+    [
+     "«solo por hoy»",
+     28.026
+    ]
+   ]
+  },
+  {
+   "grafico": "f164_unidad",
+   "a": 29.15,
+   "m": 33.408,
+   "b": 35.155,
+   "subs": [
+    [
+     "Unidad",
+     29.15
+    ],
+    [
+     "confías más en quien",
+     29.591
+    ],
+    [
+     "sientes de los tuyos",
+     30.379
+    ],
+    [
+     "tu familia",
+     31.355
+    ],
+    [
+     "tu tierra",
+     32.099
+    ],
+    [
+     "tu equipo",
+     32.778
+    ],
+    [
+     "Conocerlas es tu mejor defensa",
+     33.408
+    ]
+   ]
+  }
+ ]
+}

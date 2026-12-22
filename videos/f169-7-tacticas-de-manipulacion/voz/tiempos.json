@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 38.582,
+ "puntos": [
+  {
+   "grafico": "f169_luzdegas",
+   "a": 0.0,
+   "m": 5.152,
+   "b": 5.152,
+   "subs": [
+    [
+     "Luz de gas",
+     0.0
+    ],
+    [
+     "te hace dudar de lo que viste",
+     0.899
+    ],
+    [
+     "y oíste",
+     2.301
+    ],
+    [
+     "hasta que crees que el loco",
+     2.889
+    ],
+    [
+     "eres tú",
+     4.47
+    ]
+   ]
+  },
+  {
+   "grafico": "f169_bombardeo",
+   "a": 5.265,
+   "m": 11.003,
+   "b": 11.003,
+   "subs": [
+    [
+     "Bombardeo de amor",
+     5.265
+    ],
+    [
+     "regalos",
+     6.425
+    ],
+    [
+     "halagos y atención de más al principio",
+     6.96
+    ],
+    [
+     "para que después te cueste",
+     9.245
+    ],
+    [
+     "alejarte",
+     10.4
+    ]
+   ]
+  },
+  {
+   "grafico": "f169_portazo",
+   "a": 11.117,
+   "m": 16.208,
+   "b": 18.211,
+   "subs": [
+    [
+     "Portazo en la cara",
+     11.117
+    ],
+    [
+     "te pide algo enorme",
+     12.203
+    ],
+    [
+     "le dices que no",
+     13.315
+    ],
+    [
+     "y lo que pide después",
+     14.131
+    ],
+    [
+     "ya te parece poco",
+     15.073
+    ],
+    [
+     "Eso era lo que quería",
+     16.208
+    ],
+    [
+     "desde el principio",
+     17.16
+    ]
+   ]
+  },
+  {
+   "grafico": "f169_chantaje",
+   "a": 18.325,
+   "m": 23.127,
+   "b": 23.127,
+   "subs": [
+    [
+     "Chantaje emocional",
+     18.325
+    ],
+    [
+     "usa el miedo",
+     19.496
+    ],
+    [
+     "la obligación y la culpa",
+     20.278
+    ],
+    [
+     "para que hagas lo que quiere",
+     21.743
+    ]
+   ]
+  },
+  {
+   "grafico": "f169_triangulo",
+   "a": 23.24,
+   "m": 28.795,
+   "b": 28.795,
+   "subs": [
+    [
+     "Triangulación",
+     23.24
+    ],
+    [
+     "mete a una tercera persona",
+     24.306
+    ],
+    [
+     "en medio para darte celos",
+     25.599
+    ],
+    [
+     "y que compitas por su atención",
+     26.946
+    ]
+   ]
+  },
+  {
+   "grafico": "f169_hielo",
+   "a": 28.908,
+   "m": 33.863,
+   "b": 33.863,
+   "subs": [
+    [
+     "Ley del hielo",
+     28.908
+    ],
+    [
+     "deja de hablarte para castigarte",
+     29.795
+    ],
+    [
+     "hasta que pides perdón",
+     31.736
+    ],
+    [
+     "sin saber por qué",
+     32.787
+    ]
+   ]
+  },
+  {
+   "grafico": "f169_darvo",
+   "a": 33.976,
+   "m": 36.666,
+   "b": 38.582,
+   "subs": [
+    [
+     "DARVO",
+     33.976
+    ],
+    [
+     "niega",
+     34.461
+    ],
+    [
+     "ataca y se hace la víctima",
+     34.95
+    ],
+    [
+     "De pronto",
+     36.666
+    ],
+    [
+     "el que pide disculpas eres tú",
+     37.028
+    ]
+   ]
+  }
+ ]
+}

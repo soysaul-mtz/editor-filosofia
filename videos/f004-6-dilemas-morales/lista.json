@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 dilemas morales", "que te ponen a prueba"],
+ "referencia": "",
+ "archivo": "004 - 6 dilemas morales que te ponen a prueba.mp4",
+ "dice": {"Heinz": "Jáinz", "Singer": "Sínguer"},
+ "puntos": [
+  {"grafico": "f004_tranvia", "nombre": "El dilema del tranvía", "voz": ["El dilema del tranvía: un tranvía va a atropellar a cinco personas; si jalas una palanca, se desvía y mata a una.", "¿La jalas?"]},
+  {"grafico": "f004_velo", "nombre": "El velo de la ignorancia", "voz": ["El velo de la ignorancia: haz las reglas de la sociedad sin saber si vas a nacer rico o pobre.", "Así descubres qué es justo."]},
+  {"grafico": "f004_giges", "nombre": "El anillo de Giges", "voz": ["El anillo de Giges: un anillo te vuelve invisible.", "Si nadie te viera nunca, ¿seguirías siendo honesto?"]},
+  {"grafico": "f004_nino", "nombre": "El niño que se ahoga", "voz": ["El niño que se ahoga: salvarías a un niño en un estanque aunque se arruinen tus zapatos.", "Peter Singer pregunta por qué no ayudas igual a quien está lejos."]},
+  {"grafico": "f004_heinz", "nombre": "El dilema de Heinz", "voz": ["El dilema de Heinz: su esposa se está muriendo y él no puede pagar la medicina.", "¿Está bien que la robe?"]},
+  {"grafico": "f004_prisionero", "nombre": "El dilema del prisionero", "voz": ["El dilema del prisionero: dos detenidos pueden callar o delatar al otro.", "Si cada uno piensa solo en sí mismo, los dos terminan peor."]}
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 filósofos frente",
+  "a su peor momento"
+ ],
+ "referencia": "",
+ "archivo": "097 - 6 filósofos frente a su peor momento.mp4",
+ "dice": {
+  "Zhuangzi": "Chuang Tsi",
+  "Montaigne": "Montén",
+  "La Boétie": "La Boesí"
+ },
+ "puntos": [
+  {
+   "grafico": "f097_tambor",
+   "nombre": "Zhuangzi",
+   "voz": [
+    "Zhuangzi: cuando murió su esposa, lo encontraron cantando y tocando una vasija como tambor.",
+    "Lloró, y luego entendió que ella seguía el paso de las estaciones."
+   ]
+  },
+  {
+   "grafico": "f097_rueda",
+   "nombre": "Boecio",
+   "voz": [
+    "Boecio: preso y esperando su ejecución, escribió La consolación de la filosofía.",
+    "La fortuna es una rueda: hoy arriba, mañana abajo."
+   ]
+  },
+  {
+   "grafico": "f097_carta",
+   "nombre": "Cicerón",
+   "voz": [
+    "Cicerón: al morir su hija Tulia, se escribió una consolación a sí mismo.",
+    "Dijo que nadie lo había hecho antes."
+   ]
+  },
+  {
+   "grafico": "f097_amigo",
+   "nombre": "Montaigne",
+   "voz": [
+    "Montaigne: perdió a su mejor amigo, La Boétie. ¿Por qué lo quería tanto?",
+    "«Porque era él; porque era yo»."
+   ]
+  },
+  {
+   "grafico": "f097_miedo",
+   "nombre": "Marco Aurelio",
+   "voz": [
+    "Marco Aurelio: vio morir a varios de sus hijos. Escribió: otros piden no perder a su hijo.",
+    "Tú pide no tener miedo de perderlo."
+   ]
+  },
+  {
+   "grafico": "f097_naufragio",
+   "nombre": "Zenón",
+   "voz": [
+    "Zenón: perdió su carga en un naufragio y así llegó a la filosofía.",
+    "Después dijo: «hice un buen viaje cuando naufragué»."
+   ]
+  }
+ ]
+}

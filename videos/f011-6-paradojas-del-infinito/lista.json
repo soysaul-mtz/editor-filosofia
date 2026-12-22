@@ -1,0 +1,66 @@
+{
+ "titulo": [
+  "Las 6 paradojas del infinito",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "011 - Las 6 paradojas del infinito que NO conoces.mp4",
+ "dice": {
+  "Tristram Shandy": "Trístram Shándi",
+  "Thomson": "Tómson",
+  "Russell": "Rásel",
+  "0.999…": "cero punto nueve periódico",
+  "0.333…": "cero punto tres periódico"
+ },
+ "puntos": [
+  {
+   "grafico": "f011_grandi",
+   "nombre": "La serie de Grandi",
+   "voz": [
+    "La serie de Grandi: 1 menos 1, más 1, menos 1, sin fin.",
+    "Agrúpala de una forma y da 0; de otra, da 1."
+   ]
+  },
+  {
+   "grafico": "f011_shandy",
+   "nombre": "Tristram Shandy",
+   "voz": [
+    "Tristram Shandy tardó 2 años en contar sus 2 primeros días de vida.",
+    "Si viviera para siempre, ¿acabaría su historia? Russell dijo que sí."
+   ]
+  },
+  {
+   "grafico": "f011_lampara",
+   "nombre": "La lámpara de Thomson",
+   "voz": [
+    "La lámpara de Thomson: la prendes medio minuto, la apagas un cuarto, la prendes un octavo, y así.",
+    "Al llegar al minuto, ¿quedó prendida o apagada?"
+   ]
+  },
+  {
+   "grafico": "f011_trompeta",
+   "nombre": "La trompeta de Gabriel",
+   "voz": [
+    "La trompeta de Gabriel: una figura sin fin que sí puedes llenar de pintura.",
+    "Pero nunca alcanzaría para pintarla por fuera."
+   ]
+  },
+  {
+   "grafico": "f011_galileo",
+   "nombre": "La paradoja de Galileo",
+   "voz": [
+    "La paradoja de Galileo: hay tantos cuadrados como números.",
+    "1 y 1, 2 y 4, 3 y 9: a cada número le toca el suyo."
+   ]
+  },
+  {
+   "grafico": "f011_nueves",
+   "nombre": "0.999… es igual a 1",
+   "voz": [
+    "0.999… es igual a 1: no casi, exactamente.",
+    "Un tercio es 0.333…; por 3, da 0.999… Y 3 tercios son 1."
+   ]
+  }
+ ],
+ "tempo": 1.09
+}

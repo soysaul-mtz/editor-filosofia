@@ -1,0 +1,14 @@
+{
+ "titulo": ["7 ideas de Séneca", "que NO conoces"],
+ "referencia": "",
+ "archivo": "082 - 7 ideas de Séneca que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "f082_corta", "nombre": "La vida no es corta", "voz": ["La vida no es corta: Séneca decía que no tenemos poco tiempo, sino que perdemos mucho.", "Bien usada, la vida alcanza."]},
+  {"grafico": "f082_viento", "nombre": "Ningún viento a favor", "voz": ["Ningún viento a favor: si no sabes a qué puerto vas, ningún viento te sirve.", "Primero decide a dónde vas."]},
+  {"grafico": "f082_ira", "nombre": "La ira se cura esperando", "voz": ["La ira se cura esperando: el mejor remedio para el enojo es dejar pasar el tiempo.", "Antes de contestar, deja que se enfríe."]},
+  {"grafico": "f082_pobre", "nombre": "Pobre es quien desea más", "voz": ["Pobre es quien desea más: no es pobre el que tiene poco, sino el que siempre quiere más."]},
+  {"grafico": "f082_ensaya", "nombre": "Ensaya la pobreza", "voz": ["Ensaya la pobreza: unos días, come lo más sencillo y vístete con lo más humilde.", "Verás que eso que temías se aguanta."]},
+  {"grafico": "f082_viajar", "nombre": "Viajar no te cura", "voz": ["Viajar no te cura: cambias de lugar, pero te llevas a ti mismo.", "Lo que hay que cambiar es el ánimo, no el paisaje."]},
+  {"grafico": "f082_noche", "nombre": "El examen de cada noche", "voz": ["El examen de cada noche: antes de dormir, Séneca repasaba su día.", "Qué hizo bien, qué hizo mal y qué podía mejorar."]}
+ ]
+}

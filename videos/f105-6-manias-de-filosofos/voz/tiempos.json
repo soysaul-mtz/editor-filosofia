@@ -1,0 +1,194 @@
+{
+ "boceto": true,
+ "voz_s": 37.413,
+ "puntos": [
+  {
+   "grafico": "f105_pie",
+   "a": 0.0,
+   "m": 5.164,
+   "b": 6.447,
+   "subs": [
+    [
+     "Pensar de pie",
+     0.0
+    ],
+    [
+     "en plena campaña militar",
+     0.695
+    ],
+    [
+     "Sócrates se quedó parado",
+     2.036
+    ],
+    [
+     "pensando de un amanecer",
+     3.277
+    ],
+    [
+     "al siguiente",
+     4.469
+    ],
+    [
+     "Saludó al sol y se fue",
+     5.164
+    ]
+   ]
+  },
+  {
+   "grafico": "f105_rapado",
+   "a": 6.561,
+   "m": 10.88,
+   "b": 13.008,
+   "subs": [
+    [
+     "Media cabeza rapada",
+     6.561
+    ],
+    [
+     "Demóstenes se rapaba",
+     7.603
+    ],
+    [
+     "la mitad de la cabeza",
+     8.646
+    ],
+    [
+     "para no salir de casa",
+     9.738
+    ],
+    [
+     "y así practicar sus discursos",
+     10.88
+    ],
+    [
+     "por meses",
+     12.37
+    ]
+   ]
+  },
+  {
+   "grafico": "f105_cantar",
+   "a": 13.121,
+   "m": 17.739,
+   "b": 18.575,
+   "subs": [
+    [
+     "Cantar en la cama",
+     13.121
+    ],
+    [
+     "Hobbes",
+     14.015
+    ],
+    [
+     "de noche y con la puerta",
+     14.412
+    ],
+    [
+     "cerrada",
+     15.604
+    ],
+    [
+     "cantaba en voz alta por su salud",
+     16.051
+    ],
+    [
+     "Vivió 91 años",
+     17.739
+    ]
+   ]
+  },
+  {
+   "grafico": "f105_preguntas",
+   "a": 18.689,
+   "m": 22.859,
+   "b": 24.838,
+   "subs": [
+    [
+     "Dos preguntas",
+     18.689
+    ],
+    [
+     "Benjamin Franklin empezaba",
+     19.433
+    ],
+    [
+     "el día preguntándose",
+     20.774
+    ],
+    [
+     "¿qué bien haré hoy?",
+     21.866
+    ],
+    [
+     "Y lo cerraba con",
+     22.859
+    ],
+    [
+     "¿qué bien hice hoy?",
+     23.753
+    ]
+   ]
+  },
+  {
+   "grafico": "f105_flauta",
+   "a": 24.951,
+   "m": 30.306,
+   "b": 30.306,
+   "subs": [
+    [
+     "La flauta diaria",
+     24.951
+    ],
+    [
+     "Schopenhauer",
+     25.795
+    ],
+    [
+     "el filósofo más pesimista",
+     26.491
+    ],
+    [
+     "tocaba la flauta todos",
+     27.831
+    ],
+    [
+     "los días antes de comer",
+     28.973
+    ]
+   ]
+  },
+  {
+   "grafico": "f105_cine",
+   "a": 30.42,
+   "m": 35.385,
+   "b": 37.413,
+   "subs": [
+    [
+     "Vaqueros en primera fila",
+     30.42
+    ],
+    [
+     "tras dar clase",
+     31.711
+    ],
+    [
+     "Wittgenstein corría al cine",
+     32.505
+    ],
+    [
+     "a ver películas de vaqueros",
+     33.895
+    ],
+    [
+     "hasta adelante",
+     35.385
+    ],
+    [
+     "para limpiar su mente",
+     36.179
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "titulo": ["7 navajas filosóficas", "que NO conoces"],
+ "referencia": "https://www.instagram.com/reel/Dgf0VlTqGfG/",
+ "archivo": "2 - 7 navajas filosóficas que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "ockham", "nombre": "Navaja de Ockham", "voz": ["Navaja de Ockham: la explicación más sencilla suele ser la correcta."]},
+  {"grafico": "hanlon", "nombre": "Navaja de Hanlon", "voz": ["Navaja de Hanlon: nunca atribuyas a la malicia lo que se explica bien con la torpeza o la distracción."]},
+  {"grafico": "n_hitchens", "nombre": "Navaja de Hitchens", "voz": ["Navaja de Hitchens: lo que se afirma sin pruebas se puede descartar sin pruebas."]},
+  {"grafico": "n_sagan", "nombre": "Estándar de Sagan", "voz": ["Estándar de Sagan: afirmaciones extraordinarias requieren pruebas extraordinarias."]},
+  {"grafico": "n_hume", "nombre": "Guillotina de Hume", "voz": ["Guillotina de Hume: que algo sea así no significa que deba ser así."]},
+  {"grafico": "n_popper", "nombre": "Criterio de Popper", "voz": ["Criterio de Popper: si una idea no se puede refutar con nada, no es ciencia."]},
+  {"grafico": "n_alder", "nombre": "Navaja de Alder", "voz": ["Navaja de Alder: si no se puede resolver con un experimento, no vale la pena discutirlo."]}
+ ]
+}

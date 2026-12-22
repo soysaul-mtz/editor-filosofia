@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 35.498,
+ "puntos": [
+  {
+   "grafico": "f253_socrates",
+   "a": 0.0,
+   "m": 5.533,
+   "b": 8.2,
+   "subs": [
+    [
+     "Sócrates",
+     0.0
+    ],
+    [
+     "ya con la cicuta en el cuerpo",
+     0.627
+    ],
+    [
+     "dijo",
+     2.01
+    ],
+    [
+     "«Critón",
+     2.463
+    ],
+    [
+     "le debemos un gallo a Asclepio",
+     3.036
+    ],
+    [
+     "no lo olvides»",
+     4.691
+    ],
+    [
+     "Era lo que se le ofrecía",
+     5.533
+    ],
+    [
+     "al dios de la medicina",
+     6.497
+    ],
+    [
+     "al curarse",
+     7.537
+    ]
+   ]
+  },
+  {
+   "grafico": "f253_seneca",
+   "a": 8.313,
+   "m": 11.747,
+   "b": 15.433,
+   "subs": [
+    [
+     "Séneca",
+     8.313
+    ],
+    [
+     "Nerón lo obligó a quitarse",
+     8.847
+    ],
+    [
+     "la vida",
+     10.03
+    ],
+    [
+     "y él les dijo a sus amigos",
+     10.495
+    ],
+    [
+     "«Les dejo lo único y lo más hermoso",
+     11.747
+    ],
+    [
+     "que tengo",
+     13.718
+    ],
+    [
+     "la imagen de mi vida»",
+     14.303
+    ]
+   ]
+  },
+  {
+   "grafico": "f253_kant",
+   "a": 15.546,
+   "m": 20.121,
+   "b": 21.516,
+   "subs": [
+    [
+     "Kant",
+     15.546
+    ],
+    [
+     "a los 79 años",
+     15.951
+    ],
+    [
+     "muy débil",
+     16.984
+    ],
+    [
+     "probó un poco de vino",
+     17.564
+    ],
+    [
+     "con agua y dijo",
+     18.397
+    ],
+    [
+     "«Está bien»",
+     19.309
+    ],
+    [
+     "Fueron sus últimas palabras",
+     20.121
+    ]
+   ]
+  },
+  {
+   "grafico": "f253_chejov",
+   "a": 21.63,
+   "m": 24.031,
+   "b": 28.656,
+   "subs": [
+    [
+     "Chéjov",
+     21.63
+    ],
+    [
+     "el médico le sirvió una copa",
+     22.083
+    ],
+    [
+     "de champán",
+     23.277
+    ],
+    [
+     "Dijo",
+     24.031
+    ],
+    [
+     "«Hace mucho que no tomaba",
+     24.462
+    ],
+    [
+     "champán»",
+     25.519
+    ],
+    [
+     "se lo bebió",
+     26.092
+    ],
+    [
+     "se acostó y se fue en silencio",
+     26.715
+    ]
+   ]
+  },
+  {
+   "grafico": "f253_wittgenstein",
+   "a": 28.77,
+   "m": 33.191,
+   "b": 35.498,
+   "subs": [
+    [
+     "Wittgenstein",
+     28.77
+    ],
+    [
+     "vivió atormentado por sus dudas",
+     29.587
+    ],
+    [
+     "pero antes de morir se despidió",
+     31.371
+    ],
+    [
+     "así",
+     32.825
+    ],
+    [
+     "«Díganles que tuve una vida",
+     33.191
+    ],
+    [
+     "maravillosa»",
+     34.699
+    ]
+   ]
+  }
+ ]
+}

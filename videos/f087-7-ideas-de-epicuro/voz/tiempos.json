@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 41.123,
+ "puntos": [
+  {
+   "grafico": "f087_fiesta",
+   "a": 0.0,
+   "m": 3.272,
+   "b": 5.116,
+   "subs": [
+    [
+     "No era fiestero",
+     0.0
+    ],
+    [
+     "para Epicuro",
+     0.754
+    ],
+    [
+     "el placer no era el exceso",
+     1.477
+    ],
+    [
+     "Era no tener dolor en el cuerpo",
+     3.272
+    ]
+   ]
+  },
+  {
+   "grafico": "f087_deseos",
+   "a": 5.229,
+   "m": 12.921,
+   "b": 12.921,
+   "subs": [
+    [
+     "Tres tipos de deseos",
+     5.229
+    ],
+    [
+     "los necesarios",
+     6.854
+    ],
+    [
+     "como comer",
+     8.104
+    ],
+    [
+     "los que no hacen falta",
+     9.091
+    ],
+    [
+     "como un banquete",
+     10.339
+    ],
+    [
+     "y los vacíos",
+     11.372
+    ],
+    [
+     "como la fama",
+     12.232
+    ]
+   ]
+  },
+  {
+   "grafico": "f087_tarde",
+   "a": 13.034,
+   "m": 16.398,
+   "b": 18.232,
+   "subs": [
+    [
+     "Nunca es tarde",
+     13.034
+    ],
+    [
+     "nadie es tan joven ni",
+     14.064
+    ],
+    [
+     "tan viejo para cuidar su alma",
+     14.864
+    ],
+    [
+     "Empezar a pensar no tiene edad",
+     16.398
+    ]
+   ]
+  },
+  {
+   "grafico": "f087_dolor",
+   "a": 18.345,
+   "m": 22.213,
+   "b": 24.18,
+   "subs": [
+    [
+     "El dolor pasa",
+     18.345
+    ],
+    [
+     "el dolor fuerte dura",
+     19.194
+    ],
+    [
+     "poco",
+     20.191
+    ],
+    [
+     "y el que dura mucho es leve",
+     20.59
+    ],
+    [
+     "Ningún dolor es fuerte",
+     22.213
+    ],
+    [
+     "y largo a la vez",
+     23.363
+    ]
+   ]
+  },
+  {
+   "grafico": "f087_mesa",
+   "a": 24.294,
+   "m": 27.528,
+   "b": 29.758,
+   "subs": [
+    [
+     "Con quién comer",
+     24.294
+    ],
+    [
+     "antes de ver qué vas",
+     25.119
+    ],
+    [
+     "a comer",
+     25.994
+    ],
+    [
+     "busca con quién",
+     26.522
+    ],
+    [
+     "Comer solo es vivir como león",
+     27.528
+    ],
+    [
+     "o lobo",
+     29.215
+    ]
+   ]
+  },
+  {
+   "grafico": "f087_oculto",
+   "a": 29.871,
+   "m": 32.8,
+   "b": 34.925,
+   "subs": [
+    [
+     "Vive oculto",
+     29.871
+    ],
+    [
+     "la fama y el poder te quitan",
+     30.958
+    ],
+    [
+     "la paz",
+     32.349
+    ],
+    [
+     "Vive tranquilo",
+     32.8
+    ],
+    [
+     "lejos del ruido",
+     33.732
+    ]
+   ]
+  },
+  {
+   "grafico": "f087_ultimo",
+   "a": 35.038,
+   "m": 39.021,
+   "b": 41.123,
+   "subs": [
+    [
+     "Su último día",
+     35.038
+    ],
+    [
+     "murió con mucho dolor",
+     35.878
+    ],
+    [
+     "y aun así escribió que era",
+     37.048
+    ],
+    [
+     "un día feliz",
+     38.177
+    ],
+    [
+     "Lo sostenían los recuerdos",
+     39.021
+    ],
+    [
+     "con sus amigos",
+     40.182
+    ]
+   ]
+  }
+ ]
+}

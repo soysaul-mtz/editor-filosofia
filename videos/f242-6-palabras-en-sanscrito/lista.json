@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 palabras en sánscrito",
+  "que usas sin saberlo"
+ ],
+ "referencia": "",
+ "archivo": "242 - 6 palabras en sánscrito que usas sin saberlo.mp4",
+ "dice": {
+  "sánscrito": "sánscrito"
+ },
+ "puntos": [
+  {
+   "grafico": "f242_karma",
+   "nombre": "Karma",
+   "voz": [
+    "Karma: en sánscrito solo significa acción.",
+    "No es suerte ni castigo: cada cosa que haces deja una semilla."
+   ]
+  },
+  {
+   "grafico": "f242_yoga",
+   "nombre": "Yoga",
+   "voz": [
+    "Yoga: viene de la misma raíz que yugo, la pieza que une a dos bueyes.",
+    "Significa unir: juntar el cuerpo con la mente."
+   ]
+  },
+  {
+   "grafico": "f242_mantra",
+   "nombre": "Mantra",
+   "voz": [
+    "Mantra: man es mente y tra es instrumento.",
+    "Una herramienta para la mente: lo que repites te da forma."
+   ]
+  },
+  {
+   "grafico": "f242_nirvana",
+   "nombre": "Nirvana",
+   "voz": [
+    "Nirvana: significa apagarse, como una vela cuando la soplas.",
+    "Para el budismo, es apagar el fuego del deseo."
+   ]
+  },
+  {
+   "grafico": "f242_avatar",
+   "nombre": "Avatar",
+   "voz": [
+    "Avatar: significa descenso. Así se llamaba cuando un dios bajaba a la tierra en otra forma.",
+    "Hoy es la figura que te representa en una pantalla."
+   ]
+  },
+  {
+   "grafico": "f242_guru",
+   "nombre": "Gurú",
+   "voz": [
+    "Gurú: significa pesado, de peso.",
+    "Viene de la misma raíz que grave: el maestro es el que tiene peso."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "titulo": ["Las 7 falacias", "que NO conoces"],
+ "referencia": "",
+ "archivo": "153 - Las 7 falacias que NO conoces.mp4",
+ "dice": {"Ad hominem": "Ad óminem", "Ad populum": "Ad pópulum", "Post hoc": "Post jok", "Tu quoque": "Tu cuócue"},
+ "puntos": [
+  {"grafico": "f153_paja", "nombre": "Hombre de paja", "voz": ["Hombre de paja: deformas lo que dijo el otro para atacar una versión más fácil de tumbar."]},
+  {"grafico": "f153_hominem", "nombre": "Ad hominem", "voz": ["Ad hominem: atacas a la persona en vez de responder a lo que dijo."]},
+  {"grafico": "f153_dilema", "nombre": "Falso dilema", "voz": ["Falso dilema: o estás conmigo o contra mí.", "Como si solo existieran dos caminos."]},
+  {"grafico": "f153_pendiente", "nombre": "Pendiente resbaladiza", "voz": ["Pendiente resbaladiza: juras que un pasito lleva sin remedio al desastre, sin una sola prueba."]},
+  {"grafico": "f153_populum", "nombre": "Ad populum", "voz": ["Ad populum: algo es verdad porque mucha gente lo cree.", "Millones pueden estar equivocados."]},
+  {"grafico": "f153_posthoc", "nombre": "Post hoc", "voz": ["Post hoc: pasó después, entonces fue por eso.", "Te pusiste esa camisa y ganó tu equipo: no fue la camisa."]},
+  {"grafico": "f153_quoque", "nombre": "Tu quoque", "voz": ["Tu quoque: rechazas un consejo porque quien lo da tampoco lo cumple.", "El fumador que te dice que no fumes tiene razón."]}
+ ]
+}

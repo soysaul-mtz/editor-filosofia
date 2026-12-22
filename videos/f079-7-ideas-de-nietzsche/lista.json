@@ -1,0 +1,14 @@
+{
+ "titulo": ["7 ideas de Nietzsche", "que te cambian la mente"],
+ "referencia": "",
+ "archivo": "079 - 7 ideas de Nietzsche que te cambian la mente.mp4",
+ "puntos": [
+  {"grafico": "f079_retorno", "nombre": "El eterno retorno", "voz": ["El eterno retorno: imagina que vas a vivir tu vida igual, una y otra vez, para siempre.", "¿La vivirías de la misma manera?"]},
+  {"grafico": "f079_superhombre", "nombre": "El superhombre", "voz": ["El superhombre: no es alguien con poderes.", "Es quien crea sus propios valores en lugar de copiar los de otros."]},
+  {"grafico": "f079_voluntad", "nombre": "La voluntad de poder", "voz": ["La voluntad de poder: todo ser vivo no solo quiere sobrevivir.", "Quiere crecer y superarse."]},
+  {"grafico": "f079_camello", "nombre": "Camello, león y niño", "voz": ["Camello, león y niño: primero cargas lo que te imponen, luego aprendes a decir no.", "Y al final creas algo nuevo."]},
+  {"grafico": "f079_porque", "nombre": "Un porqué para vivir", "voz": ["Un porqué para vivir: quien tiene un porqué para vivir soporta casi cualquier cómo."]},
+  {"grafico": "f079_abismo", "nombre": "El abismo", "voz": ["El abismo: si miras mucho tiempo al abismo, el abismo también mira dentro de ti."]},
+  {"grafico": "f079_fuerte", "nombre": "Lo que no me mata", "voz": ["Lo que no me mata me hace más fuerte.", "Lo escribió un hombre que pasó enfermo gran parte de su vida."]}
+ ]
+}

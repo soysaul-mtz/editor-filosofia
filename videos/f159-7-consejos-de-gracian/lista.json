@@ -1,0 +1,14 @@
+{
+ "titulo": ["7 consejos de Gracián", "que NO conoces"],
+ "referencia": "",
+ "archivo": "159 - 7 consejos de Gracián que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "f159_jefe", "nombre": "No opaques al jefe", "voz": ["No opaques al jefe: toda victoria sobre quien manda es odiosa."]},
+  {"grafico": "f159_breve", "nombre": "Lo bueno, si breve", "voz": ["Lo bueno, si breve, dos veces bueno: no canses a nadie; di lo importante y termina."]},
+  {"grafico": "f159_hambre", "nombre": "Deja con hambre", "voz": ["Deja con hambre: lo que se da sin medida empalaga.", "Deja a la gente queriendo un poco más."]},
+  {"grafico": "f159_no", "nombre": "Saber decir no", "voz": ["Saber decir no: no se concede todo ni a todos, y un no bien dicho deja más contento que un sí seco."]},
+  {"grafico": "f159_enemigos", "nombre": "Usa a tus enemigos", "voz": ["Usa a tus enemigos: más le sirven al sabio sus enemigos que al necio sus amigos."]},
+  {"grafico": "f159_olvidar", "nombre": "Saber olvidar", "voz": ["Saber olvidar: casi siempre recuerdas justo lo que más te convendría olvidar."]},
+  {"grafico": "f159_sol", "nombre": "Vete a tiempo", "voz": ["Vete a tiempo: no esperes a ser sol que se pone.", "Deja las cosas antes de que ellas te dejen."]}
+ ]
+}

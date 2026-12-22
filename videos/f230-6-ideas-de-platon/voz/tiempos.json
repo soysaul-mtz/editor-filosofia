@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 41.556,
+ "puntos": [
+  {
+   "grafico": "f230_ideas",
+   "a": 0.0,
+   "m": 5.342,
+   "b": 7.796,
+   "subs": [
+    [
+     "El mundo de las ideas",
+     0.0
+    ],
+    [
+     "ningún círculo que dibujes",
+     1.35
+    ],
+    [
+     "es perfecto",
+     2.523
+    ],
+    [
+     "pero sabes cómo sería",
+     3.241
+    ],
+    [
+     "uno perfecto",
+     4.368
+    ],
+    [
+     "Para Platón",
+     5.342
+    ],
+    [
+     "esa idea es más real",
+     5.834
+    ],
+    [
+     "que el dibujo",
+     7.105
+    ]
+   ]
+  },
+  {
+   "grafico": "f230_atlantida",
+   "a": 7.909,
+   "m": 11.223,
+   "b": 14.834,
+   "subs": [
+    [
+     "La Atlántida",
+     7.909
+    ],
+    [
+     "aparece por primera vez",
+     8.87
+    ],
+    [
+     "en dos diálogos de Platón",
+     9.779
+    ],
+    [
+     "Una isla poderosa que el mar",
+     11.223
+    ],
+    [
+     "se tragó en un día y una noche",
+     12.899
+    ]
+   ]
+  },
+  {
+   "grafico": "f230_carro",
+   "a": 14.947,
+   "m": 20.177,
+   "b": 22.404,
+   "subs": [
+    [
+     "El carro alado",
+     14.947
+    ],
+    [
+     "tu alma es un cochero",
+     16.145
+    ],
+    [
+     "con dos caballos",
+     17.361
+    ],
+    [
+     "uno noble y otro rebelde",
+     18.425
+    ],
+    [
+     "Vivir bien es aprender",
+     20.177
+    ],
+    [
+     "a llevar las riendas",
+     21.129
+    ]
+   ]
+  },
+  {
+   "grafico": "f230_mitad",
+   "a": 22.517,
+   "m": 27.017,
+   "b": 29.516,
+   "subs": [
+    [
+     "Tu otra mitad",
+     22.517
+    ],
+    [
+     "en El Banquete",
+     23.37
+    ],
+    [
+     "Platón cuenta que los humanos",
+     23.896
+    ],
+    [
+     "eran dobles y Zeus los partió",
+     24.981
+    ],
+    [
+     "en dos",
+     26.623
+    ],
+    [
+     "Desde entonces",
+     27.017
+    ],
+    [
+     "cada quien busca su otra mitad",
+     27.876
+    ]
+   ]
+  },
+  {
+   "grafico": "f230_platonico",
+   "a": 29.63,
+   "m": 31.959,
+   "b": 35.559,
+   "subs": [
+    [
+     "El amor platónico",
+     29.63
+    ],
+    [
+     "no era un amor imposible",
+     30.674
+    ],
+    [
+     "Era una escalera",
+     31.959
+    ],
+    [
+     "del amor a una persona",
+     32.904
+    ],
+    [
+     "al amor por la belleza misma",
+     34.059
+    ]
+   ]
+  },
+  {
+   "grafico": "f230_recordar",
+   "a": 35.672,
+   "m": 39.873,
+   "b": 41.556,
+   "subs": [
+    [
+     "Aprender es recordar",
+     35.672
+    ],
+    [
+     "Platón creía que el alma",
+     37.047
+    ],
+    [
+     "ya lo sabía todo antes",
+     38.158
+    ],
+    [
+     "de nacer",
+     39.352
+    ],
+    [
+     "Aprender es solo acordarte",
+     39.873
+    ]
+   ]
+  }
+ ]
+}

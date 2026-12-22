@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 misterios del tiempo",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "028 - 6 misterios del tiempo que NO conoces.mp4",
+ "dice": {
+  "Zenón": "Zenón",
+  "Bergson": "Bergsón",
+  "Janet": "Yané",
+  "Eagleman": "Íglman"
+ },
+ "puntos": [
+  {
+   "grafico": "f028_presente",
+   "nombre": "¿Existe el presente?",
+   "voz": [
+    "¿Existe el presente? Tu cerebro tarda una fracción de segundo en armar lo que ves.",
+    "Vives un poco en el pasado."
+   ]
+  },
+  {
+   "grafico": "f028_flecha",
+   "nombre": "La flecha de Zenón",
+   "voz": [
+    "La flecha de Zenón: en cada instante, una flecha en vuelo está quieta.",
+    "¿Entonces cuándo se mueve?"
+   ]
+  },
+  {
+   "grafico": "f028_bloque",
+   "nombre": "El universo bloque",
+   "voz": [
+    "El universo bloque: pasado, presente y futuro existirían a la vez, como cuadros de una película.",
+    "Einstein lo llamó una ilusión muy terca."
+   ]
+  },
+  {
+   "grafico": "f028_bergson",
+   "nombre": "El tiempo de Bergson",
+   "voz": [
+    "El tiempo de Bergson: el reloj marca horas iguales, pero el tiempo que vives se estira y se encoge."
+   ]
+  },
+  {
+   "grafico": "f028_janet",
+   "nombre": "Los años que vuelan",
+   "voz": [
+    "Los años que vuelan: a los 5, un año es la quinta parte de tu vida; a los 50, un pedacito.",
+    "Por eso cada año parece más corto."
+   ]
+  },
+  {
+   "grafico": "f028_susto",
+   "nombre": "El tiempo en un susto",
+   "voz": [
+    "El tiempo en un susto: Eagleman dejó caer voluntarios a una red, y sintieron que la caída duró más.",
+    "No vieron más lento: lo recordaron más largo."
+   ]
+  }
+ ]
+}

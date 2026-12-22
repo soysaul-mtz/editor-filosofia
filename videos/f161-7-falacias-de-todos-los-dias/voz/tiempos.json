@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 37.612,
+ "puntos": [
+  {
+   "grafico": "f161_jugador",
+   "a": 0.0,
+   "m": 4.359,
+   "b": 5.865,
+   "subs": [
+    [
+     "Falacia del jugador",
+     0.0
+    ],
+    [
+     "si la moneda cayó cinco",
+     0.989
+    ],
+    [
+     "veces águila",
+     1.953
+    ],
+    [
+     "crees que ahora sí toca sol",
+     2.628
+    ],
+    [
+     "La moneda no tiene memoria",
+     4.359
+    ]
+   ]
+  },
+  {
+   "grafico": "f161_texas",
+   "a": 5.978,
+   "m": 11.409,
+   "b": 13.108,
+   "subs": [
+    [
+     "Francotirador de Texas",
+     5.978
+    ],
+    [
+     "disparas a la pared y después",
+     7.522
+    ],
+    [
+     "pintas el blanco donde",
+     9.066
+    ],
+    [
+     "hay más balazos",
+     10.315
+    ],
+    [
+     "Así ves patrones que no existen",
+     11.409
+    ]
+   ]
+  },
+  {
+   "grafico": "f161_escoces",
+   "a": 13.221,
+   "m": 18.094,
+   "b": 18.094,
+   "subs": [
+    [
+     "El verdadero escocés",
+     13.221
+    ],
+    [
+     "cuando un ejemplo te contradice",
+     14.568
+    ],
+    [
+     "cambias la regla para dejarlo",
+     16.081
+    ],
+    [
+     "fuera",
+     17.702
+    ]
+   ]
+  },
+  {
+   "grafico": "f161_pista",
+   "a": 18.208,
+   "m": 21.676,
+   "b": 21.676,
+   "subs": [
+    [
+     "Pista falsa",
+     18.208
+    ],
+    [
+     "cambias de tema para que nadie",
+     19.198
+    ],
+    [
+     "note que no respondiste",
+     20.261
+    ]
+   ]
+  },
+  {
+   "grafico": "f161_circular",
+   "a": 21.789,
+   "m": 24.799,
+   "b": 27.0,
+   "subs": [
+    [
+     "Razonamiento circular",
+     21.789
+    ],
+    [
+     "la conclusión ya viene",
+     23.038
+    ],
+    [
+     "escondida en la premisa",
+     23.739
+    ],
+    [
+     "«Tengo razón porque nunca",
+     24.799
+    ],
+    [
+     "me equivoco.»",
+     26.318
+    ]
+   ]
+  },
+  {
+   "grafico": "f161_ignorancia",
+   "a": 27.114,
+   "m": 32.017,
+   "b": 32.017,
+   "subs": [
+    [
+     "Apelación a la ignorancia",
+     27.114
+    ],
+    [
+     "como nadie ha probado",
+     28.797
+    ],
+    [
+     "que es falso",
+     29.564
+    ],
+    [
+     "das por hecho que es verdad",
+     30.292
+    ]
+   ]
+  },
+  {
+   "grafico": "f161_medio",
+   "a": 32.13,
+   "m": 36.06,
+   "b": 37.612,
+   "subs": [
+    [
+     "Falso punto medio",
+     32.13
+    ],
+    [
+     "crees que la verdad siempre",
+     33.106
+    ],
+    [
+     "está a la mitad entre",
+     34.286
+    ],
+    [
+     "dos posturas",
+     35.284
+    ],
+    [
+     "A veces una de las dos",
+     36.06
+    ],
+    [
+     "está mal",
+     37.057
+    ]
+   ]
+  }
+ ]
+}

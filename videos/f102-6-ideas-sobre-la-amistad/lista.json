@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas de filósofos", "sobre la amistad"],
+ "referencia": "",
+ "archivo": "102 - 6 ideas de filósofos sobre la amistad.mp4",
+ "dice": {"C. S. Lewis": "Ci És Lúis", "Emerson": "Émerson"},
+ "puntos": [
+  {"grafico": "f102_alma", "nombre": "Un alma en dos cuerpos", "voz": ["Un alma en dos cuerpos: le preguntaron a Aristóteles qué es un amigo, y respondió: un alma que vive en dos cuerpos."]},
+  {"grafico": "f102_penas", "nombre": "Alegrías y penas", "voz": ["Alegrías y penas: Cicerón escribió que la amistad hace más brillantes las alegrías,", "y más ligeras las penas, porque se reparten."]},
+  {"grafico": "f102_confia", "nombre": "Piensa, luego confía", "voz": ["Piensa, luego confía: Séneca aconsejaba pensar mucho si alguien merece ser tu amigo.", "Ya decidido, háblale como a ti mismo."]},
+  {"grafico": "f102_saber", "nombre": "Saber que está", "voz": ["Saber que está: según Epicuro, no necesitamos tanto la ayuda de los amigos,", "como la confianza de que nos ayudarían."]},
+  {"grafico": "f102_tambien", "nombre": "¿Tú también?", "voz": ["¿Tú también?: para C. S. Lewis, la amistad nace cuando alguien le dice a otro:", "¿tú también? Creí que era el único."]},
+  {"grafico": "f102_voz", "nombre": "Pensar en voz alta", "voz": ["Pensar en voz alta: Emerson escribió que un amigo es alguien con quien puedes ser sincero.", "Frente a él, piensas en voz alta."]}
+ ]
+}

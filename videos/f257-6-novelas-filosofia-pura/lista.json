@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 novelas que son",
+  "filosofía pura"
+ ],
+ "referencia": "",
+ "archivo": "257 - 6 novelas que son filosofía pura.mp4",
+ "dice": {
+  "Siddhartha": "Sidarta",
+  "Jekyll": "Yékil",
+  "Hyde": "Jáid",
+  "Raskólnikov": "Raskólnikof"
+ },
+ "puntos": [
+  {
+   "grafico": "f257_crimen",
+   "nombre": "Crimen y castigo",
+   "voz": [
+    "Crimen y castigo: Raskólnikov cree que un hombre extraordinario puede saltarse la moral, y mata.",
+    "La culpa lo deshace hasta que confiesa."
+   ]
+  },
+  {
+   "grafico": "f257_ilich",
+   "nombre": "La muerte de Iván Ilich",
+   "voz": [
+    "La muerte de Iván Ilich: un juez que hizo todo lo que se esperaba de él descubre, al morir, que no vivió como debía."
+   ]
+  },
+  {
+   "grafico": "f257_metamorfosis",
+   "nombre": "La metamorfosis",
+   "voz": [
+    "La metamorfosis: Gregorio despierta convertido en insecto, y lo que le preocupa es llegar tarde al trabajo.",
+    "Su familia, que vivía de él, lo empieza a ver como una carga."
+   ]
+  },
+  {
+   "grafico": "f257_siddhartha",
+   "nombre": "Siddhartha",
+   "voz": [
+    "Siddhartha: buscó la sabiduría con maestros y con riquezas.",
+    "La encontró escuchando un río."
+   ]
+  },
+  {
+   "grafico": "f257_frankenstein",
+   "nombre": "Frankenstein",
+   "voz": [
+    "Frankenstein: la criatura no nació mala.",
+    "La volvió cruel que todos la rechazaran."
+   ]
+  },
+  {
+   "grafico": "f257_jekyll",
+   "nombre": "Jekyll y Hyde",
+   "voz": [
+    "Jekyll y Hyde: un doctor toma una pócima para soltar su lado oscuro.",
+    "Cada vez le cuesta más volver, hasta que Hyde se queda."
+   ]
+  }
+ ]
+}

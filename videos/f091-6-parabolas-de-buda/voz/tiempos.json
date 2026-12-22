@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 39.291,
+ "puntos": [
+  {
+   "grafico": "f091_flecha",
+   "a": 0.0,
+   "m": 3.762,
+   "b": 5.589,
+   "subs": [
+    [
+     "La flecha envenenada",
+     0.0
+    ],
+    [
+     "un herido no dejaba que le sacaran",
+     0.936
+    ],
+    [
+     "la flecha hasta saber",
+     2.045
+    ],
+    [
+     "quién la disparó",
+     2.892
+    ],
+    [
+     "Murió preguntando",
+     3.762
+    ],
+    [
+     "Primero lo urgente",
+     4.703
+    ]
+   ]
+  },
+  {
+   "grafico": "f091_mostaza",
+   "a": 5.698,
+   "m": 12.436,
+   "b": 13.892,
+   "subs": [
+    [
+     "La semilla de mostaza",
+     5.698
+    ],
+    [
+     "una madre le pidió a Buda",
+     6.83
+    ],
+    [
+     "revivir a su hijo",
+     7.812
+    ],
+    [
+     "Él le pidió mostaza de una casa",
+     8.89
+    ],
+    [
+     "donde no hubiera muerto nadie",
+     10.69
+    ],
+    [
+     "No encontró ninguna",
+     12.436
+    ]
+   ]
+  },
+  {
+   "grafico": "f091_elefante",
+   "a": 14.001,
+   "m": 18.733,
+   "b": 20.517,
+   "subs": [
+    [
+     "El elefante y los ciegos",
+     14.001
+    ],
+    [
+     "el que tocó la pata dijo",
+     15.204
+    ],
+    [
+     "que era una columna",
+     16.248
+    ],
+    [
+     "el de la cola",
+     17.239
+    ],
+    [
+     "una escoba",
+     18.017
+    ],
+    [
+     "Cada uno tenía un pedazo",
+     18.733
+    ],
+    [
+     "de verdad",
+     19.947
+    ]
+   ]
+  },
+  {
+   "grafico": "f091_insulto",
+   "a": 20.626,
+   "m": 25.27,
+   "b": 27.027,
+   "subs": [
+    [
+     "El insulto",
+     20.626
+    ],
+    [
+     "a quien lo insultaba",
+     21.387
+    ],
+    [
+     "Buda le preguntó",
+     22.168
+    ],
+    [
+     "si no aceptan tu regalo",
+     23.043
+    ],
+    [
+     "¿de quién es?",
+     24.505
+    ],
+    [
+     "«Tu insulto no lo acepto»",
+     25.27
+    ]
+   ]
+  },
+  {
+   "grafico": "f091_sal",
+   "a": 27.136,
+   "m": 31.166,
+   "b": 32.883,
+   "subs": [
+    [
+     "La sal y el río",
+     27.136
+    ],
+    [
+     "un puño de sal amarga",
+     28.013
+    ],
+    [
+     "un vaso de agua",
+     29.068
+    ],
+    [
+     "en un río",
+     29.872
+    ],
+    [
+     "ni se nota",
+     30.485
+    ],
+    [
+     "Lo mismo pesa menos en una mente",
+     31.166
+    ],
+    [
+     "grande",
+     32.485
+    ]
+   ]
+  },
+  {
+   "grafico": "f091_detente",
+   "a": 32.992,
+   "m": 37.38,
+   "b": 39.291,
+   "subs": [
+    [
+     "Angulimala",
+     32.992
+    ],
+    [
+     "un bandido corría tras",
+     33.677
+    ],
+    [
+     "Buda y",
+     34.627
+    ],
+    [
+     "aunque él caminaba despacio",
+     35.093
+    ],
+    [
+     "no lo alcanzaba",
+     36.413
+    ],
+    [
+     "«Yo ya me detuve",
+     37.38
+    ],
+    [
+     "detente tú»",
+     38.382
+    ]
+   ]
+  }
+ ]
+}

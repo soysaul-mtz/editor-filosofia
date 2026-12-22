@@ -1,0 +1,65 @@
+{
+ "titulo": [
+  "6 enigmas de la lógica",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "008 - 6 enigmas de la lógica que NO conoces.mp4",
+ "dice": {
+  "Newcomb": "Niúcom",
+  "Pascal": "Pascál",
+  "Protágoras": "Protágoras",
+  "Russell": "Rásel"
+ },
+ "puntos": [
+  {
+   "grafico": "f008_newcomb",
+   "nombre": "El problema de Newcomb",
+   "voz": [
+    "El problema de Newcomb: una caja trae mil; otra, un millón solo si un adivino predijo que tomarías nada más esa.",
+    "¿Te llevas las dos o solo una?"
+   ]
+  },
+  {
+   "grafico": "f008_pascal",
+   "nombre": "La apuesta de Pascal",
+   "voz": [
+    "La apuesta de Pascal: si crees en Dios y existe, lo ganas todo; si no existe, pierdes poco.",
+    "Para él, era la apuesta más segura."
+   ]
+  },
+  {
+   "grafico": "f008_examen",
+   "nombre": "El examen sorpresa",
+   "voz": [
+    "La paradoja del examen sorpresa: un alumno demuestra que no puede haber examen sorpresa ningún día.",
+    "El miércoles le cae y lo sorprende."
+   ]
+  },
+  {
+   "grafico": "f008_protagoras",
+   "nombre": "La paradoja de Protágoras",
+   "voz": [
+    "La paradoja de Protágoras: su alumno le pagaría al ganar su primer juicio, y Protágoras lo demandó.",
+    "Si el alumno gana, paga por el trato; si pierde, por orden del juez."
+   ]
+  },
+  {
+   "grafico": "f008_pollo",
+   "nombre": "El pollo de Russell",
+   "voz": [
+    "El pollo de Russell: el granjero le da de comer cada mañana, y el pollo concluye que siempre será así.",
+    "Hasta el día en que le tuerce el cuello."
+   ]
+  },
+  {
+   "grafico": "f008_reloj",
+   "nombre": "El reloj parado",
+   "voz": [
+    "El reloj parado: ves un reloj que marca las tres, y sí son las tres.",
+    "Pero estaba parado. ¿De verdad sabías la hora?"
+   ]
+  }
+ ],
+ "tempo": 1.08
+}

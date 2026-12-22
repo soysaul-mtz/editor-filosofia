@@ -1,0 +1,65 @@
+{
+ "titulo": [
+  "7 ideas de Epicuro",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "087 - 7 ideas de Epicuro que NO conoces.mp4",
+ "puntos": [
+  {
+   "grafico": "f087_fiesta",
+   "nombre": "No era fiestero",
+   "voz": [
+    "No era fiestero: para Epicuro, el placer no era el exceso.",
+    "Era no tener dolor en el cuerpo."
+   ]
+  },
+  {
+   "grafico": "f087_deseos",
+   "nombre": "Tres tipos de deseos",
+   "voz": [
+    "Tres tipos de deseos: los necesarios, como comer; los que no hacen falta, como un banquete; y los vacíos, como la fama."
+   ]
+  },
+  {
+   "grafico": "f087_tarde",
+   "nombre": "Nunca es tarde",
+   "voz": [
+    "Nunca es tarde: nadie es tan joven ni tan viejo para cuidar su alma.",
+    "Empezar a pensar no tiene edad."
+   ]
+  },
+  {
+   "grafico": "f087_dolor",
+   "nombre": "El dolor pasa",
+   "voz": [
+    "El dolor pasa: el dolor fuerte dura poco, y el que dura mucho es leve.",
+    "Ningún dolor es fuerte y largo a la vez."
+   ]
+  },
+  {
+   "grafico": "f087_mesa",
+   "nombre": "Con quién comer",
+   "voz": [
+    "Con quién comer: antes de ver qué vas a comer, busca con quién.",
+    "Comer solo es vivir como león o lobo."
+   ]
+  },
+  {
+   "grafico": "f087_oculto",
+   "nombre": "Vive oculto",
+   "voz": [
+    "Vive oculto: la fama y el poder te quitan la paz.",
+    "Vive tranquilo, lejos del ruido."
+   ]
+  },
+  {
+   "grafico": "f087_ultimo",
+   "nombre": "Su último día",
+   "voz": [
+    "Su último día: murió con mucho dolor, y aun así escribió que era un día feliz.",
+    "Lo sostenían los recuerdos con sus amigos."
+   ]
+  }
+ ]
+}

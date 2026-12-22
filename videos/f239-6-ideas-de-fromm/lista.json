@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas de Erich Fromm", "sobre el amor"],
+ "referencia": "",
+ "archivo": "239 - 6 ideas de Erich Fromm sobre el amor.mp4",
+ "dice": {"Erich Fromm": "Érij Fróm", "Fromm": "Fróm"},
+ "puntos": [
+  {"grafico": "f239_arte", "nombre": "Amar es un arte", "voz": ["Amar es un arte: se aprende y se practica, como la música.", "Casi todos creen que es cuestión de suerte."]},
+  {"grafico": "f239_seramado", "nombre": "Ser amado o saber amar", "voz": ["Ser amado o saber amar: casi todos se preocupan por cómo ser amados.", "Muy pocos, por aprender a amar."]},
+  {"grafico": "f239_locura", "nombre": "La locura del principio", "voz": ["La locura del principio: confundimos la intensidad del enamoramiento con la prueba del amor.", "A veces solo mide cuánta soledad había antes."]},
+  {"grafico": "f239_maduro", "nombre": "Amor maduro", "voz": ["Amor maduro: el inmaduro dice: te amo porque te necesito.", "El maduro dice: te necesito porque te amo."]},
+  {"grafico": "f239_dar", "nombre": "Dar no es perder", "voz": ["Dar no es perder: para Fromm, dar es la mayor muestra de fuerza.", "Quien da no se vacía: se siente vivo."]},
+  {"grafico": "f239_unoydos", "nombre": "Uno y dos a la vez", "voz": ["Uno y dos a la vez: en el amor, dos personas se vuelven una", "y siguen siendo dos."]}
+ ]
+}

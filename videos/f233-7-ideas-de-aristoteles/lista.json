@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 ideas de Aristóteles", "que NO conoces"],
+ "referencia": "",
+ "archivo": "233 - 7 ideas de Aristóteles que NO conoces.mp4",
+ "dice": {"Ethos, pathos y logos": "Étos, pátos y lógos"},
+ "puntos": [
+  {"grafico": "f233_justomedio", "nombre": "El justo medio", "voz": ["El justo medio: la virtud está entre dos extremos.", "Entre la cobardía y la temeridad está el valor."]},
+  {"grafico": "f233_habito", "nombre": "Te vuelves lo que haces", "voz": ["Te vuelves lo que haces: nadie nace valiente ni justo.", "Te vuelves valiente haciendo actos de valor."]},
+  {"grafico": "f233_politico", "nombre": "Animal político", "voz": ["Animal político: el ser humano está hecho para vivir con otros.", "Quien puede vivir solo, decía, es una bestia o un dios."]},
+  {"grafico": "f233_amistad", "nombre": "Tres tipos de amistad", "voz": ["Tres tipos de amistad: por interés, por placer y por virtud.", "Solo la última dura, porque no depende de lo que recibes."]},
+  {"grafico": "f233_catarsis", "nombre": "La catarsis", "voz": ["La catarsis: una tragedia te hace sentir compasión y miedo, y te limpia por dentro.", "Por eso una historia triste te deja más ligero."]},
+  {"grafico": "f233_retorica", "nombre": "Ethos, pathos y logos", "voz": ["Ethos, pathos y logos: para convencer necesitas confianza, emoción y razones.", "Si falta una, no te creen."]},
+  {"grafico": "f233_golondrina", "nombre": "Una golondrina", "voz": ["Una golondrina no hace verano: el refrán viene de Aristóteles.", "Un solo día bueno no hace una vida feliz."]}
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 42.824,
+ "puntos": [
+  {
+   "grafico": "f014_punto",
+   "a": 0.0,
+   "m": 7.413,
+   "b": 9.895,
+   "subs": [
+    [
+     "El punto azul pálido",
+     0.0
+    ],
+    [
+     "en 1990",
+     1.579
+    ],
+    [
+     "la sonda Voyager fotografió",
+     2.77
+    ],
+    [
+     "la Tierra desde 6 mil",
+     4.503
+    ],
+    [
+     "millones de kilómetros",
+     5.972
+    ],
+    [
+     "Todo lo que conoces cabe",
+     7.413
+    ],
+    [
+     "en un punto de luz",
+     8.719
+    ]
+   ]
+  },
+  {
+   "grafico": "f014_calendario",
+   "a": 10.003,
+   "m": 15.452,
+   "b": 17.958,
+   "subs": [
+    [
+     "El calendario cósmico",
+     10.003
+    ],
+    [
+     "si la historia del universo",
+     11.28
+    ],
+    [
+     "fuera un año",
+     12.221
+    ],
+    [
+     "los humanos llegamos",
+     12.868
+    ],
+    [
+     "el 31 de diciembre en la noche",
+     13.59
+    ],
+    [
+     "Y toda la historia escrita",
+     15.452
+    ],
+    [
+     "en los últimos segundos",
+     16.71
+    ]
+   ]
+  },
+  {
+   "grafico": "f014_polvo",
+   "a": 18.066,
+   "m": 24.096,
+   "b": 24.096,
+   "subs": [
+    [
+     "Polvo de estrellas",
+     18.066
+    ],
+    [
+     "el calcio de tus huesos",
+     19.294
+    ],
+    [
+     "y el hierro de tu sangre",
+     20.738
+    ],
+    [
+     "se formaron dentro de estrellas",
+     21.993
+    ]
+   ]
+  },
+  {
+   "grafico": "f014_luz",
+   "a": 24.205,
+   "m": 27.331,
+   "b": 29.623,
+   "subs": [
+    [
+     "La luz del pasado",
+     24.205
+    ],
+    [
+     "el Sol que ves es el de hace",
+     25.213
+    ],
+    [
+     "8 minutos",
+     26.593
+    ],
+    [
+     "Mirar el cielo de noche",
+     27.331
+    ],
+    [
+     "es mirar el pasado",
+     28.361
+    ]
+   ]
+  },
+  {
+   "grafico": "f014_copernico",
+   "a": 29.731,
+   "m": 35.123,
+   "b": 37.036,
+   "subs": [
+    [
+     "El principio copernicano",
+     29.731
+    ],
+    [
+     "primero la Tierra dejó",
+     31.067
+    ],
+    [
+     "de ser el centro",
+     31.83
+    ],
+    [
+     "luego el Sol",
+     32.73
+    ],
+    [
+     "luego nuestra galaxia",
+     33.55
+    ],
+    [
+     "No ocupamos ningún lugar",
+     35.123
+    ],
+    [
+     "especial",
+     36.378
+    ]
+   ]
+  },
+  {
+   "grafico": "f014_antropico",
+   "a": 37.144,
+   "m": 40.67,
+   "b": 42.824,
+   "subs": [
+    [
+     "El principio antrópico",
+     37.144
+    ],
+    [
+     "el universo parece hecho",
+     38.654
+    ],
+    [
+     "a nuestra medida",
+     39.679
+    ],
+    [
+     "Si no lo fuera",
+     40.67
+    ],
+    [
+     "no estaríamos aquí para preguntarlo",
+     41.31
+    ]
+   ]
+  }
+ ]
+}

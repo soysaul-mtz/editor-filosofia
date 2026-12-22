@@ -1,0 +1,18 @@
+{
+ "titulo": ["10 señales de que naciste", "para los negocios"],
+ "referencia": "https://www.instagram.com/reel/DgbbxOMvMEf/",
+ "archivo": "8 - 10 señales de que naciste para los negocios.mp4",
+ "intro": "Diez señales de que naciste para los negocios.",
+ "puntos": [
+  {"grafico": "s_colegio", "nombre": "Odiabas el colegio", "voz": ["Uno.", "Odiabas el colegio."], "sub_desde": 1},
+  {"grafico": "s_amigo", "nombre": "Amigo de todos, sin grupo", "voz": ["Dos.", "Eras amigo de todo el mundo, pero no encajabas del todo en ningún grupo."], "sub_desde": 1},
+  {"grafico": "s_mandan", "nombre": "Nadie te dice qué hacer", "voz": ["Tres.", "No soportas que te digan qué hacer."], "sub_desde": 1},
+  {"grafico": "s_dinero", "nombre": "Obsesión por el dinero", "voz": ["Cuatro.", "Estabas obsesionado con hacer dinero de pequeño."], "sub_desde": 1},
+  {"grafico": "s_forma", "nombre": "Todo a tu manera", "voz": ["Cinco.", "Siempre encuentras tu forma de hacer las cosas."], "sub_desde": 1},
+  {"grafico": "s_rutina", "nombre": "La rutina te aburre", "voz": ["Seis.", "Te aburres rapidísimo cuando tienes que hacer lo mismo todos los días."], "sub_desde": 1},
+  {"grafico": "s_riesgo", "nombre": "Riesgo antes que vida normal", "voz": ["Siete.", "Prefieres arriesgarte y fracasar a tener una vida normal."], "sub_desde": 1},
+  {"grafico": "s_porque", "nombre": "Preguntas el porqué", "voz": ["Ocho.", "Siempre te has preguntado por qué las cosas se hacen de cierta manera."], "sub_desde": 1},
+  {"grafico": "s_ideas", "nombre": "Ideas todo el tiempo", "voz": ["Nueve.", "No puedes dejar de pensar en ideas nuevas."], "sub_desde": 1},
+  {"grafico": "s_grande", "nombre": "Hecho para algo grande", "voz": ["Diez.", "Siempre has sentido que estás hecho para algo grande."], "sub_desde": 1}
+ ]
+}

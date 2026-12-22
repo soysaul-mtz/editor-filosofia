@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 37.745,
+ "puntos": [
+  {
+   "grafico": "f085_erizo",
+   "a": 0.0,
+   "m": 4.055,
+   "b": 6.515,
+   "subs": [
+    [
+     "El dilema del erizo",
+     0.0
+    ],
+    [
+     "en invierno se juntan",
+     1.14
+    ],
+    [
+     "para no tener frío",
+     2.096
+    ],
+    [
+     "pero se pinchan",
+     2.961
+    ],
+    [
+     "Así somos",
+     4.055
+    ],
+    [
+     "buscamos la distancia justa",
+     4.8
+    ]
+   ]
+  },
+  {
+   "grafico": "f085_pendulo",
+   "a": 6.629,
+   "m": 11.069,
+   "b": 11.069,
+   "subs": [
+    [
+     "El péndulo",
+     6.629
+    ],
+    [
+     "la vida va y viene entre",
+     7.453
+    ],
+    [
+     "el dolor de desear y el aburrimiento",
+     8.471
+    ],
+    [
+     "de tener",
+     10.46
+    ]
+   ]
+  },
+  {
+   "grafico": "f085_falta",
+   "a": 11.182,
+   "m": 15.217,
+   "b": 15.217,
+   "subs": [
+    [
+     "Lo que te falta",
+     11.182
+    ],
+    [
+     "casi nunca pensamos en lo que tenemos",
+     12.031
+    ],
+    [
+     "sino siempre en lo que nos falta",
+     13.656
+    ]
+   ]
+  },
+  {
+   "grafico": "f085_leer",
+   "a": 15.33,
+   "m": 18.636,
+   "b": 20.899,
+   "subs": [
+    [
+     "Leer es pensar con otro",
+     15.33
+    ],
+    [
+     "cuando lees",
+     16.872
+    ],
+    [
+     "otro piensa por ti",
+     17.499
+    ],
+    [
+     "Por eso",
+     18.636
+    ],
+    [
+     "además de leer",
+     18.952
+    ],
+    [
+     "piensa por tu cuenta",
+     19.624
+    ]
+   ]
+  },
+  {
+   "grafico": "f085_genio",
+   "a": 21.012,
+   "m": 25.978,
+   "b": 25.978,
+   "subs": [
+    [
+     "Talento y genio",
+     21.012
+    ],
+    [
+     "el talento le pega a un blanco",
+     22.087
+    ],
+    [
+     "que nadie alcanza",
+     23.467
+    ],
+    [
+     "el genio",
+     24.363
+    ],
+    [
+     "a uno que nadie ve",
+     25.039
+    ]
+   ]
+  },
+  {
+   "grafico": "f085_vision",
+   "a": 26.092,
+   "m": 30.821,
+   "b": 30.821,
+   "subs": [
+    [
+     "Tu campo de visión",
+     26.092
+    ],
+    [
+     "cada quien confunde los límites",
+     27.677
+    ],
+    [
+     "de lo que ve con los límites",
+     28.98
+    ],
+    [
+     "del mundo",
+     30.229
+    ]
+   ]
+  },
+  {
+   "grafico": "f085_salud",
+   "a": 30.935,
+   "m": 35.61,
+   "b": 37.745,
+   "subs": [
+    [
+     "La salud",
+     30.935
+    ],
+    [
+     "Schopenhauer calculaba",
+     31.445
+    ],
+    [
+     "que nueve décimas partes",
+     32.571
+    ],
+    [
+     "de tu felicidad dependen de ella",
+     33.545
+    ],
+    [
+     "Sin salud",
+     35.61
+    ],
+    [
+     "lo demás se disfruta poco",
+     36.236
+    ]
+   ]
+  }
+ ]
+}

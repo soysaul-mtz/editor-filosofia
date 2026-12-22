@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "6 emociones explicadas",
+  "por la filosofía"
+ ],
+ "referencia": "",
+ "archivo": "166 - 6 emociones explicadas por la filosofía.mp4",
+ "dice": {
+  "Cacioppo": "Cachópo"
+ },
+ "puntos": [
+  {
+   "grafico": "f166_envidia",
+   "nombre": "La envidia",
+   "voz": [
+    "La envidia: Aristóteles notó que no envidias a quien está muy lejos de ti, sino a quien se parece a ti.",
+    "El alfarero envidia al alfarero."
+   ]
+  },
+  {
+   "grafico": "f166_culpa",
+   "nombre": "La culpa",
+   "voz": [
+    "La culpa dice «hice algo malo»; la vergüenza dice «soy malo».",
+    "La culpa te lleva a reparar; la vergüenza, a esconderte."
+   ]
+  },
+  {
+   "grafico": "f166_miedo",
+   "nombre": "El miedo",
+   "voz": [
+    "El miedo: Séneca escribió que sufrimos más en la imaginación que en la realidad.",
+    "Quien sufre antes de tiempo, sufre más de lo necesario."
+   ]
+  },
+  {
+   "grafico": "f166_soledad",
+   "nombre": "La soledad",
+   "voz": [
+    "La soledad: el psicólogo John Cacioppo la explicó como el hambre, una señal del cuerpo que te avisa que te falta gente."
+   ]
+  },
+  {
+   "grafico": "f166_nostalgia",
+   "nombre": "La nostalgia",
+   "voz": [
+    "La nostalgia: la palabra se inventó en 1688 para nombrar una enfermedad: el dolor de querer volver a casa."
+   ]
+  },
+  {
+   "grafico": "f166_resentimiento",
+   "nombre": "El resentimiento",
+   "voz": [
+    "El resentimiento: la palabra lo dice, re-sentir.",
+    "Volver a sentir la misma herida una y otra vez."
+   ]
+  }
+ ]
+}

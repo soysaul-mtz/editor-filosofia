@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 33.619,
+ "puntos": [
+  {
+   "grafico": "f156_conocete",
+   "a": 0.0,
+   "m": 5.275,
+   "b": 5.275,
+   "subs": [
+    [
+     "Conoce y conócete",
+     0.0
+    ],
+    [
+     "si conoces a tu enemigo",
+     1.13
+    ],
+    [
+     "y te conoces a ti mismo",
+     2.072
+    ],
+    [
+     "no temerás el resultado",
+     3.134
+    ],
+    [
+     "de cien batallas",
+     4.175
+    ]
+   ]
+  },
+  {
+   "grafico": "f156_sinpelear",
+   "a": 5.388,
+   "m": 9.33,
+   "b": 9.33,
+   "subs": [
+    [
+     "Ganar sin pelear",
+     5.388
+    ],
+    [
+     "la mejor victoria es la que no necesita",
+     6.227
+    ],
+    [
+     "una sola batalla",
+     8.221
+    ]
+   ]
+  },
+  {
+   "grafico": "f156_aparenta",
+   "a": 9.443,
+   "m": 12.622,
+   "b": 14.236,
+   "subs": [
+    [
+     "Aparenta debilidad",
+     9.443
+    ],
+    [
+     "si eres fuerte",
+     10.473
+    ],
+    [
+     "muéstrate débil",
+     11.309
+    ],
+    [
+     "Que nadie vea todo lo que tienes",
+     12.622
+    ]
+   ]
+  },
+  {
+   "grafico": "f156_agua",
+   "a": 14.35,
+   "m": 17.598,
+   "b": 17.598,
+   "subs": [
+    [
+     "Sé como el agua",
+     14.35
+    ],
+    [
+     "no tiene forma fija y se adapta",
+     15.324
+    ],
+    [
+     "a cualquier terreno",
+     16.683
+    ]
+   ]
+  },
+  {
+   "grafico": "f156_antes",
+   "a": 17.711,
+   "m": 23.44,
+   "b": 23.44,
+   "subs": [
+    [
+     "Gana antes de pelear",
+     17.711
+    ],
+    [
+     "el que vence",
+     18.706
+    ],
+    [
+     "primero gana y luego",
+     19.364
+    ],
+    [
+     "pelea",
+     20.207
+    ],
+    [
+     "el que pierde",
+     20.65
+    ],
+    [
+     "primero pelea y luego",
+     21.342
+    ],
+    [
+     "busca ganar",
+     22.579
+    ]
+   ]
+  },
+  {
+   "grafico": "f156_salida",
+   "a": 23.554,
+   "m": 26.645,
+   "b": 28.987,
+   "subs": [
+    [
+     "Deja una salida",
+     23.554
+    ],
+    [
+     "acorralado",
+     24.459
+    ],
+    [
+     "cualquiera pelea hasta",
+     25.007
+    ],
+    [
+     "el final",
+     26.048
+    ],
+    [
+     "Al rival rodeado",
+     26.645
+    ],
+    [
+     "déjale por dónde irse",
+     27.6
+    ]
+   ]
+  },
+  {
+   "grafico": "f156_larga",
+   "a": 29.1,
+   "m": 33.619,
+   "b": 33.619,
+   "subs": [
+    [
+     "Guerra larga",
+     29.1
+    ],
+    [
+     "nadie gana",
+     29.865
+    ],
+    [
+     "ningún país se ha beneficiado",
+     30.71
+    ],
+    [
+     "nunca de una guerra prolongada",
+     31.969
+    ]
+   ]
+  }
+ ]
+}

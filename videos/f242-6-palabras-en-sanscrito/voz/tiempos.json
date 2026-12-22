@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 37.094,
+ "puntos": [
+  {
+   "grafico": "f242_karma",
+   "a": 0.0,
+   "m": 2.635,
+   "b": 6.086,
+   "subs": [
+    [
+     "Karma",
+     0.0
+    ],
+    [
+     "en sánscrito solo significa",
+     0.398
+    ],
+    [
+     "acción",
+     1.962
+    ],
+    [
+     "No es suerte ni castigo",
+     2.635
+    ],
+    [
+     "cada cosa que haces deja",
+     4.049
+    ],
+    [
+     "una semilla",
+     5.331
+    ]
+   ]
+  },
+  {
+   "grafico": "f242_yoga",
+   "a": 6.2,
+   "m": 9.748,
+   "b": 12.751,
+   "subs": [
+    [
+     "Yoga",
+     6.2
+    ],
+    [
+     "viene de la misma raíz",
+     6.615
+    ],
+    [
+     "que yugo",
+     7.524
+    ],
+    [
+     "la pieza que une a dos bueyes",
+     8.102
+    ],
+    [
+     "Significa unir",
+     9.748
+    ],
+    [
+     "juntar el cuerpo con la mente",
+     10.947
+    ]
+   ]
+  },
+  {
+   "grafico": "f242_mantra",
+   "a": 12.864,
+   "m": 16.059,
+   "b": 18.812,
+   "subs": [
+    [
+     "Mantra",
+     12.864
+    ],
+    [
+     "man es mente y tra es instrumento",
+     13.414
+    ],
+    [
+     "Una herramienta para la mente",
+     16.059
+    ],
+    [
+     "lo que repites te da forma",
+     17.473
+    ]
+   ]
+  },
+  {
+   "grafico": "f242_nirvana",
+   "a": 18.925,
+   "m": 22.057,
+   "b": 24.344,
+   "subs": [
+    [
+     "Nirvana",
+     18.925
+    ],
+    [
+     "significa apagarse",
+     19.536
+    ],
+    [
+     "como una vela cuando la soplas",
+     20.642
+    ],
+    [
+     "Para el budismo",
+     22.057
+    ],
+    [
+     "es apagar el fuego del deseo",
+     22.77
+    ]
+   ]
+  },
+  {
+   "grafico": "f242_avatar",
+   "a": 24.457,
+   "m": 29.254,
+   "b": 31.918,
+   "subs": [
+    [
+     "Avatar",
+     24.457
+    ],
+    [
+     "significa descenso",
+     25.062
+    ],
+    [
+     "Así se llamaba cuando un dios",
+     26.619
+    ],
+    [
+     "bajaba a la tierra en otra forma",
+     27.726
+    ],
+    [
+     "Hoy es la figura que te representa",
+     29.254
+    ],
+    [
+     "en una pantalla",
+     30.963
+    ]
+   ]
+  },
+  {
+   "grafico": "f242_guru",
+   "a": 32.031,
+   "m": 34.031,
+   "b": 37.094,
+   "subs": [
+    [
+     "Gurú",
+     32.031
+    ],
+    [
+     "significa pesado, de peso",
+     32.419
+    ],
+    [
+     "Viene de la misma raíz",
+     34.031
+    ],
+    [
+     "que grave",
+     34.929
+    ],
+    [
+     "el maestro es el que tiene peso",
+     35.404
+    ]
+   ]
+  }
+ ]
+}

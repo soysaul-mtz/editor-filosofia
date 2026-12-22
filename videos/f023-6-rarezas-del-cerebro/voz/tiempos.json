@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 35.447,
+ "puntos": [
+  {
+   "grafico": "f023_placebo",
+   "a": 0.0,
+   "m": 4.103,
+   "b": 5.913,
+   "subs": [
+    [
+     "El efecto placebo",
+     0.0
+    ],
+    [
+     "una pastilla de azúcar",
+     1.226
+    ],
+    [
+     "te alivia si crees que es medicina",
+     2.124
+    ],
+    [
+     "¿Te curó la pastilla",
+     4.103
+    ],
+    [
+     "o tu mente?",
+     5.172
+    ]
+   ]
+  },
+  {
+   "grafico": "f023_fantasma",
+   "a": 6.026,
+   "m": 10.447,
+   "b": 11.94,
+   "subs": [
+    [
+     "El miembro fantasma",
+     6.026
+    ],
+    [
+     "muchos que perdieron",
+     7.254
+    ],
+    [
+     "un brazo lo siguen sintiendo",
+     8.053
+    ],
+    [
+     "y hasta les duele",
+     9.482
+    ],
+    [
+     "¿Dónde está lo que sienten?",
+     10.447
+    ]
+   ]
+  },
+  {
+   "grafico": "f023_puntociego",
+   "a": 12.053,
+   "m": 16.336,
+   "b": 18.361,
+   "subs": [
+    [
+     "El hueco en tu ojo",
+     12.053
+    ],
+    [
+     "cada ojo tiene un punto",
+     13.249
+    ],
+    [
+     "que no ve",
+     14.344
+    ],
+    [
+     "y tu cerebro lo rellena",
+     14.791
+    ],
+    [
+     "Parte de lo que ves lo pone",
+     16.336
+    ],
+    [
+     "tu cerebro",
+     17.654
+    ]
+   ]
+  },
+  {
+   "grafico": "f023_cosquillas",
+   "a": 18.474,
+   "m": 22.09,
+   "b": 23.978,
+   "subs": [
+    [
+     "Las cosquillas",
+     18.474
+    ],
+    [
+     "no puedes hacértelas",
+     19.323
+    ],
+    [
+     "tú",
+     20.057
+    ],
+    [
+     "porque tu cerebro ya sabe",
+     20.231
+    ],
+    [
+     "qué vas a hacer",
+     21.326
+    ],
+    [
+     "Solo te sorprende lo que no esperas",
+     22.09
+    ]
+   ]
+  },
+  {
+   "grafico": "f023_espejo",
+   "a": 24.092,
+   "m": 27.915,
+   "b": 29.593,
+   "subs": [
+    [
+     "Tus ojos en el espejo",
+     24.092
+    ],
+    [
+     "mira un ojo y luego el otro",
+     25.195
+    ],
+    [
+     "y nunca los verás moverse",
+     26.454
+    ],
+    [
+     "Tu cerebro borra esos",
+     27.915
+    ],
+    [
+     "instantes",
+     28.887
+    ]
+   ]
+  },
+  {
+   "grafico": "f023_stratton",
+   "a": 29.706,
+   "m": 33.598,
+   "b": 35.447,
+   "subs": [
+    [
+     "Los lentes de Stratton",
+     29.706
+    ],
+    [
+     "un psicólogo usó lentes",
+     31.056
+    ],
+    [
+     "que volteaban el mundo",
+     32.096
+    ],
+    [
+     "de cabeza",
+     33.006
+    ],
+    [
+     "En unos días su cerebro",
+     33.598
+    ],
+    [
+     "se acostumbró",
+     34.809
+    ]
+   ]
+  }
+ ]
+}

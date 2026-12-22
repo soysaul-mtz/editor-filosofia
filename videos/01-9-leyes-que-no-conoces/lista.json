@@ -1,0 +1,16 @@
+{
+ "titulo": ["Las 9 leyes", "que NO conoces"],
+ "referencia": "https://www.instagram.com/reel/DfQGcPbufmr/",
+ "archivo": "1 - Las 9 leyes que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "peter", "nombre": "Principio de Peter", "voz": ["Principio de Peter: la gente asciende hasta un puesto en el que ya no sabe hacer bien su trabajo, y ahí se queda."]},
+  {"grafico": "chesterton", "nombre": "La cerca de Chesterton", "voz": ["La cerca de Chesterton: no destruyas algo sin antes saber por qué se construyó."]},
+  {"grafico": "hanlon", "nombre": "Navaja de Hanlon", "voz": ["Navaja de Hanlon: nunca atribuyas a la malicia lo que se explica bien con la torpeza o la distracción."]},
+  {"grafico": "parkinson", "nombre": "Ley de Parkinson", "voz": ["Ley de Parkinson: el trabajo se expande hasta llenar el tiempo que le des."]},
+  {"grafico": "dunning", "nombre": "Efecto Dunning-Kruger", "voz": ["Efecto Dunning-Kruger: cuanto menos sabes, más sobreestimas lo que sabes."]},
+  {"grafico": "hick", "nombre": "Ley de Hick", "voz": ["Ley de Hick: cuantas más opciones, más lento tomas las decisiones.", "Recorta el menú y decidirás más rápido."]},
+  {"grafico": "goodhart", "nombre": "Ley de Goodhart", "voz": ["Ley de Goodhart: cuando una medida se convierte en el objetivo, deja de ser una buena medida."]},
+  {"grafico": "ockham", "nombre": "Navaja de Ockham", "voz": ["Navaja de Ockham: la explicación más sencilla suele ser la correcta."]},
+  {"grafico": "brooks", "nombre": "Ley de Brooks", "voz": ["Ley de Brooks: si metes más gente en un proyecto que ya va atrasado, se va a atrasar aún más, porque subestimamos el tiempo de coordinar."]}
+ ]
+}

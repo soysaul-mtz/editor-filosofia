@@ -1,0 +1,12 @@
+{
+ "titulo": ["5 leyes universales", "tiempo y esfuerzo"],
+ "referencia": "https://www.instagram.com/reel/DfDR_YbOYCc/",
+ "archivo": "3 - 5 leyes universales (tiempo y esfuerzo).mp4",
+ "puntos": [
+  {"grafico": "illich", "nombre": "Ley de Illich", "voz": ["Ley de Illich: a partir de cierto punto, cuantas más horas le echas, peor lo haces.", "Reventarte a trabajar no es disciplina, es no saber parar a tiempo."]},
+  {"grafico": "carlson", "nombre": "Ley de Carlson", "voz": ["Ley de Carlson: un trabajo interrumpido cuesta muchísimo más que uno hecho de corrido.", "Cada vez que miras el celular no pierdes 2 minutos, pierdes los 20 que tardas en volver a concentrarte."]},
+  {"grafico": "pareto", "nombre": "Ley de Pareto", "voz": ["Ley de Pareto: el 80% de tus resultados sale del 20% de lo que haces.", "El resto del día te lo pasas ocupado en lo que no cambia nada."]},
+  {"grafico": "moore", "nombre": "Ley de Moore", "voz": ["Ley de Moore: la potencia de los chips se duplica cada 2 años, sin que se note el cambio.", "Igual que tú: mejoras un poco cada día y al año no te reconoces."]},
+  {"grafico": "hofstadter", "nombre": "Ley de Hofstadter", "voz": ["Ley de Hofstadter: todo tarda más de lo que crees, incluso contando con que va a tardar más.", "Y por eso abandonas: porque esperas en una semana lo que se cocina en un año entero."]}
+ ]
+}

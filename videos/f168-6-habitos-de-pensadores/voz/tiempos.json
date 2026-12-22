@@ -1,0 +1,174 @@
+{
+ "boceto": false,
+ "voz_s": 34.359,
+ "puntos": [
+  {
+   "grafico": "f168_darwin",
+   "a": 0.0,
+   "m": 5.815,
+   "b": 5.815,
+   "subs": [
+    [
+     "La regla de oro de Darwin",
+     0.0
+    ],
+    [
+     "cada dato que iba contra",
+     1.235
+    ],
+    [
+     "su idea lo anotaba en ese",
+     2.286
+    ],
+    [
+     "momento",
+     3.524
+    ],
+    [
+     "porque esos se olvidan primero",
+     3.991
+    ]
+   ]
+  },
+  {
+   "grafico": "f168_franklin",
+   "a": 5.928,
+   "m": 12.156,
+   "b": 12.156,
+   "subs": [
+    [
+     "El álgebra de Franklin",
+     5.928
+    ],
+    [
+     "para decidir",
+     7.445
+    ],
+    [
+     "anotaba pros y contras",
+     8.097
+    ],
+    [
+     "varios días y tachaba",
+     9.138
+    ],
+    [
+     "los que pesaban igual",
+     10.316
+    ],
+    [
+     "de cada lado",
+     11.334
+    ]
+   ]
+  },
+  {
+   "grafico": "f168_feynman",
+   "a": 12.269,
+   "m": 15.024,
+   "b": 16.867,
+   "subs": [
+    [
+     "Técnica Feynman",
+     12.269
+    ],
+    [
+     "explica algo como a un niño",
+     13.457
+    ],
+    [
+     "Donde te trabas",
+     15.024
+    ],
+    [
+     "ahí no lo entiendes",
+     15.848
+    ]
+   ]
+  },
+  {
+   "grafico": "f168_leonardo",
+   "a": 16.98,
+   "m": 22.002,
+   "b": 23.872,
+   "subs": [
+    [
+     "Las libretas de Da Vinci",
+     16.98
+    ],
+    [
+     "apuntaba preguntas por resolver",
+     18.302
+    ],
+    [
+     "como describir la lengua",
+     19.907
+    ],
+    [
+     "del pájaro carpintero",
+     20.805
+    ],
+    [
+     "Su curiosidad tenía lista",
+     22.002
+    ],
+    [
+     "de pendientes",
+     23.152
+    ]
+   ]
+  },
+  {
+   "grafico": "f168_descartes",
+   "a": 23.985,
+   "m": 28.732,
+   "b": 28.732,
+   "subs": [
+    [
+     "La regla de Descartes",
+     23.985
+    ],
+    [
+     "divide cada problema",
+     25.38
+    ],
+    [
+     "en tantas partes como puedas",
+     26.015
+    ],
+    [
+     "y empieza por la más sencilla",
+     27.257
+    ]
+   ]
+  },
+  {
+   "grafico": "f168_socrates",
+   "a": 28.845,
+   "m": 34.359,
+   "b": 34.359,
+   "subs": [
+    [
+     "El método socrático",
+     28.845
+    ],
+    [
+     "Sócrates no daba respuestas",
+     30.019
+    ],
+    [
+     "preguntaba hasta que el otro",
+     31.38
+    ],
+    [
+     "encontraba sus propias",
+     32.344
+    ],
+    [
+     "contradicciones",
+     33.439
+    ]
+   ]
+  }
+ ]
+}

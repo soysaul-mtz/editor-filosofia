@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 37.279,
+ "puntos": [
+  {
+   "grafico": "betteridge",
+   "a": 0.0,
+   "m": 3.887,
+   "b": 7.164,
+   "subs": [
+    [
+     "Ley de Betteridge",
+     0.0
+    ],
+    [
+     "todo titular que acaba",
+     0.985
+    ],
+    [
+     "con una interrogación",
+     1.86
+    ],
+    [
+     "se responde con un no",
+     2.748
+    ],
+    [
+     "Si tuvieran la prueba",
+     3.887
+    ],
+    [
+     "te lo afirmarían",
+     4.687
+    ],
+    [
+     "al preguntarlo",
+     5.618
+    ],
+    [
+     "te venden humo",
+     6.352
+    ]
+   ]
+  },
+  {
+   "grafico": "brandolini",
+   "a": 7.277,
+   "m": 11.329,
+   "b": 14.34,
+   "subs": [
+    [
+     "Ley de Brandolini",
+     7.277
+    ],
+    [
+     "desmontar una mentira",
+     8.332
+    ],
+    [
+     "cuesta 10 veces más que soltarla",
+     9.242
+    ],
+    [
+     "Por eso el mundo está",
+     11.329
+    ],
+    [
+     "lleno de tonterías que nadie",
+     12.003
+    ],
+    [
+     "se molesta en debatir",
+     13.198
+    ]
+   ]
+  },
+  {
+   "grafico": "cunningham",
+   "a": 14.454,
+   "m": 19.29,
+   "b": 22.794,
+   "subs": [
+    [
+     "Ley de Cunningham",
+     14.454
+    ],
+    [
+     "la mejor forma de conseguir",
+     15.565
+    ],
+    [
+     "una respuesta no es preguntar",
+     16.508
+    ],
+    [
+     "es decir algo mal",
+     17.927
+    ],
+    [
+     "Nadie corre para ayudarte",
+     19.29
+    ],
+    [
+     "pero todos corren como pirañas",
+     20.563
+    ],
+    [
+     "para corregirte",
+     21.954
+    ]
+   ]
+  },
+  {
+   "grafico": "segal",
+   "a": 22.907,
+   "m": 27.547,
+   "b": 30.488,
+   "subs": [
+    [
+     "Ley de Segal",
+     22.907
+    ],
+    [
+     "el que tiene un reloj",
+     23.865
+    ],
+    [
+     "sabe la hora",
+     24.778
+    ],
+    [
+     "el que tiene dos nunca",
+     25.509
+    ],
+    [
+     "está seguro",
+     26.692
+    ],
+    [
+     "Demasiadas opiniones",
+     27.547
+    ],
+    [
+     "no te dan claridad",
+     28.5
+    ],
+    [
+     "te dan parálisis",
+     29.34
+    ]
+   ]
+  },
+  {
+   "grafico": "hutber",
+   "a": 30.602,
+   "m": 33.92,
+   "b": 37.279,
+   "subs": [
+    [
+     "Ley de Hutber",
+     30.602
+    ],
+    [
+     "casi toda mejora esconde",
+     31.518
+    ],
+    [
+     "un empeoramiento",
+     32.888
+    ],
+    [
+     "Cuando algo se vuelve",
+     33.92
+    ],
+    [
+     "más cómodo",
+     34.778
+    ],
+    [
+     "pregúntate qué estás",
+     35.383
+    ],
+    [
+     "dando a cambio",
+     36.412
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 33.769,
+ "puntos": [
+  {
+   "grafico": "f153_paja",
+   "a": 0.0,
+   "m": 4.165,
+   "b": 4.165,
+   "subs": [
+    [
+     "Hombre de paja",
+     0.0
+    ],
+    [
+     "deformas lo que dijo",
+     0.967
+    ],
+    [
+     "el otro para atacar una versión",
+     1.734
+    ],
+    [
+     "más fácil de tumbar",
+     2.96
+    ]
+   ]
+  },
+  {
+   "grafico": "f153_hominem",
+   "a": 4.279,
+   "m": 7.476,
+   "b": 7.476,
+   "subs": [
+    [
+     "Ad hominem",
+     4.279
+    ],
+    [
+     "atacas a la persona en vez",
+     5.016
+    ],
+    [
+     "de responder a lo que dijo",
+     6.265
+    ]
+   ]
+  },
+  {
+   "grafico": "f153_dilema",
+   "a": 7.589,
+   "m": 9.668,
+   "b": 11.617,
+   "subs": [
+    [
+     "Falso dilema",
+     7.589
+    ],
+    [
+     "o estás conmigo o contra mí",
+     8.308
+    ],
+    [
+     "Como si solo existieran",
+     9.668
+    ],
+    [
+     "dos caminos",
+     10.796
+    ]
+   ]
+  },
+  {
+   "grafico": "f153_pendiente",
+   "a": 11.731,
+   "m": 16.719,
+   "b": 16.719,
+   "subs": [
+    [
+     "Pendiente resbaladiza",
+     11.731
+    ],
+    [
+     "juras que un pasito lleva",
+     13.15
+    ],
+    [
+     "sin remedio al desastre",
+     14.311
+    ],
+    [
+     "sin una sola prueba",
+     15.655
+    ]
+   ]
+  },
+  {
+   "grafico": "f153_populum",
+   "a": 16.832,
+   "m": 19.813,
+   "b": 21.505,
+   "subs": [
+    [
+     "Ad populum",
+     16.832
+    ],
+    [
+     "algo es verdad porque",
+     17.764
+    ],
+    [
+     "mucha gente lo cree",
+     18.728
+    ],
+    [
+     "Millones pueden estar",
+     19.813
+    ],
+    [
+     "equivocados",
+     20.789
+    ]
+   ]
+  },
+  {
+   "grafico": "f153_posthoc",
+   "a": 21.618,
+   "m": 24.501,
+   "b": 27.529,
+   "subs": [
+    [
+     "Post hoc",
+     21.618
+    ],
+    [
+     "pasó después",
+     22.359
+    ],
+    [
+     "entonces fue por eso",
+     23.126
+    ],
+    [
+     "Te pusiste esa camisa",
+     24.501
+    ],
+    [
+     "y ganó tu equipo",
+     25.575
+    ],
+    [
+     "no fue la camisa",
+     26.613
+    ]
+   ]
+  },
+  {
+   "grafico": "f153_quoque",
+   "a": 27.642,
+   "m": 31.439,
+   "b": 33.769,
+   "subs": [
+    [
+     "Tu quoque",
+     27.642
+    ],
+    [
+     "rechazas un consejo porque",
+     28.552
+    ],
+    [
+     "quien lo da tampoco lo cumple",
+     29.79
+    ],
+    [
+     "El fumador que te dice",
+     31.439
+    ],
+    [
+     "que no fumes tiene razón",
+     32.359
+    ]
+   ]
+  }
+ ]
+}

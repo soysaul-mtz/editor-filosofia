@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 lecciones de Sun Tzu", "que NO conoces"],
+ "referencia": "",
+ "archivo": "156 - 7 lecciones de Sun Tzu que NO conoces.mp4",
+ "dice": {"Sun Tzu": "Sun Tsu"},
+ "puntos": [
+  {"grafico": "f156_conocete", "nombre": "Conoce y conócete", "voz": ["Conoce y conócete: si conoces a tu enemigo y te conoces a ti mismo, no temerás el resultado de cien batallas."]},
+  {"grafico": "f156_sinpelear", "nombre": "Ganar sin pelear", "voz": ["Ganar sin pelear: la mejor victoria es la que no necesita una sola batalla."]},
+  {"grafico": "f156_aparenta", "nombre": "Aparenta debilidad", "voz": ["Aparenta debilidad: si eres fuerte, muéstrate débil.", "Que nadie vea todo lo que tienes."]},
+  {"grafico": "f156_agua", "nombre": "Sé como el agua", "voz": ["Sé como el agua: no tiene forma fija y se adapta a cualquier terreno."]},
+  {"grafico": "f156_antes", "nombre": "Gana antes de pelear", "voz": ["Gana antes de pelear: el que vence, primero gana y luego pelea; el que pierde, primero pelea y luego busca ganar."]},
+  {"grafico": "f156_salida", "nombre": "Deja una salida", "voz": ["Deja una salida: acorralado, cualquiera pelea hasta el final.", "Al rival rodeado, déjale por dónde irse."]},
+  {"grafico": "f156_larga", "nombre": "Guerra larga, nadie gana", "voz": ["Guerra larga, nadie gana: ningún país se ha beneficiado nunca de una guerra prolongada."]}
+ ]
+}

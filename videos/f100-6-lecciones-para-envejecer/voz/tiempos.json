@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 40.104,
+ "puntos": [
+  {
+   "grafico": "f100_timon",
+   "a": 0.0,
+   "m": 4.218,
+   "b": 6.274,
+   "subs": [
+    [
+     "El timonel",
+     0.0
+    ],
+    [
+     "según Cicerón",
+     0.905
+    ],
+    [
+     "el viejo ya no trepa",
+     1.797
+    ],
+    [
+     "al mástil",
+     2.63
+    ],
+    [
+     "pero lleva el timón",
+     3.155
+    ],
+    [
+     "Vale por su juicio",
+     4.218
+    ],
+    [
+     "no por su fuerza",
+     5.214
+    ]
+   ]
+  },
+  {
+   "grafico": "f100_arboles",
+   "a": 6.387,
+   "m": 10.405,
+   "b": 12.789,
+   "subs": [
+    [
+     "Planta árboles",
+     6.387
+    ],
+    [
+     "Cicerón cita al campesino",
+     7.213
+    ],
+    [
+     "viejo que siembra árboles",
+     8.295
+    ],
+    [
+     "para otra generación",
+     9.326
+    ],
+    [
+     "No los verá crecer",
+     10.405
+    ],
+    [
+     "y aun así los planta",
+     11.303
+    ]
+   ]
+  },
+  {
+   "grafico": "f100_aprender",
+   "a": 12.902,
+   "m": 17.745,
+   "b": 19.98,
+   "subs": [
+    [
+     "Aprende de viejo",
+     12.902
+    ],
+    [
+     "Catón aprendió griego",
+     13.973
+    ],
+    [
+     "ya anciano",
+     14.981
+    ],
+    [
+     "y Sócrates",
+     15.84
+    ],
+    [
+     "a tocar la lira",
+     16.633
+    ],
+    [
+     "La mente se conserva",
+     17.745
+    ],
+    [
+     "si no dejas de estudiar",
+     18.709
+    ]
+   ]
+  },
+  {
+   "grafico": "f100_fruta",
+   "a": 20.094,
+   "m": 24.179,
+   "b": 26.304,
+   "subs": [
+    [
+     "La fruta madura",
+     20.094
+    ],
+    [
+     "la fruta verde hay que arrancarla",
+     21.133
+    ],
+    [
+     "la madura cae sola",
+     22.818
+    ],
+    [
+     "Así veía Cicerón la muerte",
+     24.179
+    ],
+    [
+     "en la vejez",
+     25.564
+    ]
+   ]
+  },
+  {
+   "grafico": "f100_abraza",
+   "a": 26.417,
+   "m": 32.081,
+   "b": 33.908,
+   "subs": [
+    [
+     "Abraza tu vejez",
+     26.417
+    ],
+    [
+     "Séneca reencontró",
+     27.366
+    ],
+    [
+     "ya viejo",
+     28.33
+    ],
+    [
+     "a su amigo de juegos",
+     28.779
+    ],
+    [
+     "de niño",
+     29.786
+    ],
+    [
+     "y escribió",
+     30.257
+    ],
+    [
+     "abracemos la vejez",
+     30.967
+    ],
+    [
+     "Está llena de placer",
+     32.081
+    ],
+    [
+     "si la sabes usar",
+     32.979
+    ]
+   ]
+  },
+  {
+   "grafico": "f100_caracter",
+   "a": 34.021,
+   "m": 40.104,
+   "b": 40.104,
+   "subs": [
+    [
+     "El carácter",
+     34.021
+    ],
+    [
+     "no la edad",
+     34.853
+    ],
+    [
+     "en La República",
+     35.508
+    ],
+    [
+     "el viejo Céfalo dice",
+     36.369
+    ],
+    [
+     "que a quien es sereno",
+     37.597
+    ],
+    [
+     "los años apenas le pesan",
+     38.32
+    ]
+   ]
+  }
+ ]
+}

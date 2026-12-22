@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 ideas de Kierkegaard",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "099 - 6 ideas de Kierkegaard que NO conoces.mp4",
+ "dice": {
+  "Kierkegaard": "Kírkegor"
+ },
+ "puntos": [
+  {
+   "grafico": "f099_payaso",
+   "nombre": "El payaso y el incendio",
+   "voz": [
+    "El payaso y el incendio: un payaso avisó que el teatro se quemaba, y el público aplaudió creyendo que era broma.",
+    "Así acabará el mundo: entre aplausos."
+   ]
+  },
+  {
+   "grafico": "f099_arrepentir",
+   "nombre": "Te vas a arrepentir",
+   "voz": [
+    "Te vas a arrepentir: cásate y te arrepentirás; no te cases y también te arrepentirás.",
+    "Elegir siempre cuesta algo."
+   ]
+  },
+  {
+   "grafico": "f099_multitud",
+   "nombre": "La multitud es mentira",
+   "voz": [
+    "La multitud es la mentira: en grupo, nadie se siente responsable de nada.",
+    "Solo a solas respondes por ti."
+   ]
+  },
+  {
+   "grafico": "f099_lirio",
+   "nombre": "El lirio preocupado",
+   "voz": [
+    "El lirio preocupado: un pajarito le contó a un lirio que había otros más bonitos.",
+    "Se angustió, pidió que lo cambiaran de lugar y se marchitó."
+   ]
+  },
+  {
+   "grafico": "f099_desesperacion",
+   "nombre": "La enfermedad mortal",
+   "voz": [
+    "La enfermedad mortal: así llamó Kierkegaard a la desesperación.",
+    "Y una de sus caras es no querer ser tú mismo."
+   ]
+  },
+  {
+   "grafico": "f099_caminar",
+   "nombre": "No dejes de caminar",
+   "voz": [
+    "No dejes de caminar: le escribió a su sobrina que nunca perdiera las ganas de caminar.",
+    "Así llegó a sus mejores ideas."
+   ]
+  }
+ ]
+}

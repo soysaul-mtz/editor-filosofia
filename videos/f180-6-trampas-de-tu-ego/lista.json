@@ -1,0 +1,55 @@
+{
+ "titulo": [
+  "6 trampas de tu ego",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "180 - 6 trampas de tu ego que NO conoces.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f180_autoservicio",
+   "nombre": "Sesgo de autoservicio",
+   "voz": [
+    "Sesgo de autoservicio: si te va bien, es por tu esfuerzo.",
+    "Si te va mal, fue la suerte o la culpa de otros."
+   ]
+  },
+  {
+   "grafico": "f180_superior",
+   "nombre": "Ilusión de superioridad",
+   "voz": [
+    "Ilusión de superioridad: el 93 % de unos estudiantes de Estados Unidos se creyó mejor conductor que la mayoría."
+   ]
+  },
+  {
+   "grafico": "f180_impacto",
+   "nombre": "Sesgo de impacto",
+   "voz": [
+    "Sesgo de impacto: crees que una mala noticia te va a doler mucho más tiempo del que en verdad te duele."
+   ]
+  },
+  {
+   "grafico": "f180_profundidad",
+   "nombre": "Ilusión de profundidad",
+   "voz": [
+    "Ilusión de profundidad: crees que sabes cómo funciona un cierre, hasta que te piden explicarlo paso a paso."
+   ]
+  },
+  {
+   "grafico": "f180_disonancia",
+   "nombre": "Disonancia cognitiva",
+   "voz": [
+    "Disonancia cognitiva: a unos les pagaron 1 dólar y a otros 20 por decir que una tarea aburrida era divertida.",
+    "Los de 1 dólar acabaron creyéndolo."
+   ]
+  },
+  {
+   "grafico": "f180_fin",
+   "nombre": "El fin de la historia",
+   "voz": [
+    "El fin de la historia: a cualquier edad, crees que ya cambiaste mucho y que ya casi no vas a cambiar."
+   ]
+  }
+ ]
+}

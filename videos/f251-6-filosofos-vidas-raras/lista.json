@@ -1,0 +1,66 @@
+{
+ "titulo": [
+  "6 filósofos con vidas",
+  "más raras que sus ideas"
+ ],
+ "referencia": "",
+ "archivo": "251 - 6 filósofos con vidas más raras que sus ideas.mp4",
+ "dice": {
+  "Montaigne": "Montén",
+  "Descartes": "Decárt",
+  "Rousseau": "Rusó",
+  "Bentham": "Béntam",
+  "Pascal": "Pascál",
+  "Jeremy": "Yéremi"
+ },
+ "puntos": [
+  {
+   "grafico": "f251_tales",
+   "nombre": "Tales de Mileto",
+   "voz": [
+    "Tales de Mileto: por ir mirando las estrellas, se cayó a un pozo.",
+    "Una sirvienta se rió: quería entender el cielo y no veía dónde pisaba."
+   ]
+  },
+  {
+   "grafico": "f251_montaigne",
+   "nombre": "Montaigne",
+   "voz": [
+    "Montaigne: a los 38 años se encerró en la torre de su castillo a escribir sobre sí mismo.",
+    "Así nació el ensayo."
+   ]
+  },
+  {
+   "grafico": "f251_pascal",
+   "nombre": "Pascal",
+   "voz": [
+    "Pascal: a los 19 años inventó una calculadora para ayudarle a su padre con los impuestos.",
+    "La llamaron pascalina."
+   ]
+  },
+  {
+   "grafico": "f251_descartes",
+   "nombre": "Descartes",
+   "voz": [
+    "Descartes: la reina de Suecia le pidió clases a las 5 de la mañana, en pleno invierno.",
+    "Murió de neumonía a los pocos meses."
+   ]
+  },
+  {
+   "grafico": "f251_rousseau",
+   "nombre": "Rousseau",
+   "voz": [
+    "Rousseau: escribió un libro famoso sobre cómo educar a un niño.",
+    "Y a sus cinco hijos los dejó en un orfanato."
+   ]
+  },
+  {
+   "grafico": "f251_bentham",
+   "nombre": "Jeremy Bentham",
+   "voz": [
+    "Jeremy Bentham: pidió que conservaran su cuerpo al morir.",
+    "Su esqueleto, vestido con su ropa, sigue sentado en una vitrina en Londres."
+   ]
+  }
+ ]
+}

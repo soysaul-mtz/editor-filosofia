@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "7 verdades de los hábitos",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "175 - 7 verdades de los hábitos que NO conoces.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f175_piloto",
+   "nombre": "Piloto automático",
+   "voz": [
+    "Piloto automático: casi la mitad de lo que haces cada día lo repites en el mismo lugar y sin pensarlo."
+   ]
+  },
+  {
+   "grafico": "f175_21dias",
+   "nombre": "El mito de los 21 días",
+   "voz": [
+    "El mito de los 21 días: en un estudio, un hábito nuevo tardó unos 66 días en volverse automático."
+   ]
+  },
+  {
+   "grafico": "f175_sientonces",
+   "nombre": "Plan si-entonces",
+   "voz": [
+    "Plan si-entonces: decir «si son las 7, salgo a caminar» funciona mejor que solo decir «voy a hacer ejercicio»."
+   ]
+  },
+  {
+   "grafico": "f175_tanque",
+   "nombre": "¿Se agota la voluntad?",
+   "voz": [
+    "¿Se agota la voluntad? La famosa idea de que se gasta como gasolina no se pudo repetir en 23 laboratorios."
+   ]
+  },
+  {
+   "grafico": "f175_tentacion",
+   "nombre": "Lejos de la tentación",
+   "voz": [
+    "Lejos de la tentación: la gente con más autocontrol no resiste más.",
+    "Se pone menos tentaciones enfrente."
+   ]
+  },
+  {
+   "grafico": "f175_atar",
+   "nombre": "Atar tentaciones",
+   "voz": [
+    "Atar tentaciones: quienes solo podían oír su audiolibro en el gimnasio fueron más a entrenar."
+   ]
+  },
+  {
+   "grafico": "f175_cuenta",
+   "nombre": "Borrón y cuenta nueva",
+   "voz": [
+    "Borrón y cuenta nueva: los lunes, al empezar el mes y después de tu cumpleaños, la gente va más al gimnasio."
+   ]
+  }
+ ]
+}

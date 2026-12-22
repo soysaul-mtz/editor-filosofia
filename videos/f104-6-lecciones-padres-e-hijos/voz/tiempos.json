@@ -1,0 +1,210 @@
+{
+ "boceto": true,
+ "voz_s": 38.605,
+ "puntos": [
+  {
+   "grafico": "f104_arco",
+   "a": 0.0,
+   "m": 4.717,
+   "b": 6.646,
+   "subs": [
+    [
+     "El arco y las flechas",
+     0.0
+    ],
+    [
+     "Khalil Gibran escribió",
+     1.092
+    ],
+    [
+     "que tus hijos no son",
+     2.234
+    ],
+    [
+     "tuyos",
+     3.277
+    ],
+    [
+     "son hijos de la vida",
+     3.625
+    ],
+    [
+     "Tú eres el arco",
+     4.717
+    ],
+    [
+     "ellos",
+     5.561
+    ],
+    [
+     "las flechas",
+     5.909
+    ]
+   ]
+  },
+  {
+   "grafico": "f104_buena",
+   "a": 6.759,
+   "m": 10.582,
+   "b": 12.263,
+   "subs": [
+    [
+     "Suficientemente buena",
+     6.759
+    ],
+    [
+     "para Winnicott",
+     7.852
+    ],
+    [
+     "un niño no necesita una madre",
+     8.646
+    ],
+    [
+     "perfecta",
+     10.086
+    ],
+    [
+     "sino una suficientemente buena",
+     10.582
+    ]
+   ]
+  },
+  {
+   "grafico": "f104_comer",
+   "a": 12.376,
+   "m": 16.2,
+   "b": 19.221,
+   "subs": [
+    [
+     "Más que darles de comer",
+     12.376
+    ],
+    [
+     "Confucio decía que alimentar",
+     13.618
+    ],
+    [
+     "a los padres no basta",
+     15.058
+    ],
+    [
+     "eso se hace hasta con un caballo",
+     16.2
+    ],
+    [
+     "Lo que falta es respeto",
+     17.888
+    ]
+   ]
+  },
+  {
+   "grafico": "f104_familias",
+   "a": 19.334,
+   "m": 22.115,
+   "b": 26.129,
+   "subs": [
+    [
+     "Familias felices",
+     19.334
+    ],
+    [
+     "así empieza Ana Karenina",
+     20.228
+    ],
+    [
+     "de Tolstói",
+     21.519
+    ],
+    [
+     "todas las familias felices",
+     22.115
+    ],
+    [
+     "se parecen",
+     23.455
+    ],
+    [
+     "cada familia infeliz",
+     24.051
+    ],
+    [
+     "lo es a su manera",
+     25.094
+    ]
+   ]
+  },
+  {
+   "grafico": "f104_querer",
+   "a": 26.242,
+   "m": 31.853,
+   "b": 32.839,
+   "subs": [
+    [
+     "Dos formas de querer",
+     26.242
+    ],
+    [
+     "para Séneca",
+     27.335
+    ],
+    [
+     "la madre quiere a sus hijos",
+     27.98
+    ],
+    [
+     "en su regazo",
+     29.37
+    ],
+    [
+     "el padre",
+     30.066
+    ],
+    [
+     "que madruguen a estudiar",
+     30.562
+    ],
+    [
+     "Las dos son amor",
+     31.853
+    ]
+   ]
+  },
+  {
+   "grafico": "f104_generar",
+   "a": 32.952,
+   "m": 37.52,
+   "b": 38.605,
+   "subs": [
+    [
+     "Generatividad",
+     32.952
+    ],
+    [
+     "para Erik Erikson",
+     33.697
+    ],
+    [
+     "pasados los 40",
+     34.64
+    ],
+    [
+     "tu gran tarea es cuidar",
+     35.434
+    ],
+    [
+     "a los que vienen",
+     36.626
+    ],
+    [
+     "Si no",
+     37.52
+    ],
+    [
+     "te estancas",
+     37.867
+    ]
+   ]
+  }
+ ]
+}

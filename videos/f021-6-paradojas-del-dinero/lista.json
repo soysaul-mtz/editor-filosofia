@@ -1,0 +1,64 @@
+{
+ "titulo": [
+  "6 paradojas del dinero",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "021 - 6 paradojas del dinero que NO conoces.mp4",
+ "dice": {
+  "Easterlin": "Ísterlin",
+  "Gresham": "Gréscham",
+  "Veblen": "Béblen",
+  "Diderot": "Didró"
+ },
+ "puntos": [
+  {
+   "grafico": "f021_easterlin",
+   "nombre": "Paradoja de Easterlin",
+   "voz": [
+    "La paradoja de Easterlin: en un país, los ricos son más felices que los pobres.",
+    "Pero si todo el país se enriquece, la felicidad casi no sube."
+   ]
+  },
+  {
+   "grafico": "f021_gresham",
+   "nombre": "La ley de Gresham",
+   "voz": [
+    "La ley de Gresham: la moneda mala saca a la buena.",
+    "Si valen lo mismo, guardas la de plata y gastas la otra."
+   ]
+  },
+  {
+   "grafico": "f021_veblen",
+   "nombre": "El efecto Veblen",
+   "voz": [
+    "El efecto Veblen: hay cosas que se venden más cuando suben de precio.",
+    "Lo que se presume es lo caro."
+   ]
+  },
+  {
+   "grafico": "f021_diderot",
+   "nombre": "El efecto Diderot",
+   "voz": [
+    "El efecto Diderot: le regalaron una bata elegante y su cuarto viejo empezó a desentonar.",
+    "Acabó cambiando todos los muebles."
+   ]
+  },
+  {
+   "grafico": "f021_mental",
+   "nombre": "La contabilidad mental",
+   "voz": [
+    "La contabilidad mental: si pierdes un billete, 9 de cada 10 igual compran la entrada al teatro.",
+    "Si pierdes la entrada, menos de la mitad compra otra."
+   ]
+  },
+  {
+   "grafico": "f021_petersburgo",
+   "nombre": "Paradoja de San Petersburgo",
+   "voz": [
+    "La paradoja de San Petersburgo: tiras una moneda y el premio se duplica cada vez que sale cara.",
+    "En teoría vale infinito, y nadie pagaría más que unos pesos."
+   ]
+  }
+ ]
+}

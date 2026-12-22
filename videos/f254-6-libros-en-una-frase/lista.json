@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "6 libros de filosofía",
+  "explicados en una frase"
+ ],
+ "referencia": "",
+ "archivo": "254 - 6 libros de filosofía explicados en una frase.mp4",
+ "dice": {
+  "Thoreau": "Toró",
+  "John Stuart Mill": "Yon Stuart Mil"
+ },
+ "puntos": [
+  {
+   "grafico": "f254_republica",
+   "nombre": "La República",
+   "voz": [
+    "La República, de Platón: la ciudad justa la gobierna quien ama la sabiduría, no el poder.",
+    "El mejor gobernante es el que no quiere gobernar."
+   ]
+  },
+  {
+   "grafico": "f254_utopia",
+   "nombre": "Utopía",
+   "voz": [
+    "Utopía, de Tomás Moro: una isla donde todo funciona perfecto.",
+    "El truco está en el nombre: utopía quiere decir «ningún lugar»."
+   ]
+  },
+  {
+   "grafico": "f254_locura",
+   "nombre": "Elogio de la locura",
+   "voz": [
+    "Elogio de la locura, de Erasmo: la Locura da un discurso y presume que sin ella nadie se casaría ni tendría hijos."
+   ]
+  },
+  {
+   "grafico": "f254_ortega",
+   "nombre": "Meditaciones del Quijote",
+   "voz": [
+    "Meditaciones del Quijote, de Ortega y Gasset: «Yo soy yo y mi circunstancia».",
+    "Si no salvas lo que te rodea, no te salvas tú."
+   ]
+  },
+  {
+   "grafico": "f254_mill",
+   "nombre": "Sobre la libertad",
+   "voz": [
+    "Sobre la libertad, de John Stuart Mill: haz con tu vida lo que quieras, mientras no dañes a nadie más."
+   ]
+  },
+  {
+   "grafico": "f254_walden",
+   "nombre": "Walden",
+   "voz": [
+    "Walden, de Thoreau: vivió dos años en una cabaña junto a un lago, para descubrir qué necesita una vida."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "boceto": false,
+ "voz_s": 31.603,
+ "puntos": [
+  {
+   "grafico": "f236_zeitgeist",
+   "a": 0.0,
+   "m": 2.356,
+   "b": 5.045,
+   "subs": [
+    [
+     "Zeitgeist",
+     0.0
+    ],
+    [
+     "el espíritu de una época",
+     0.671
+    ],
+    [
+     "Hegel decía que nadie",
+     2.356
+    ],
+    [
+     "puede saltar por encima",
+     3.2
+    ],
+    [
+     "de su propio tiempo",
+     4.142
+    ]
+   ]
+  },
+  {
+   "grafico": "f236_weltschmerz",
+   "a": 5.159,
+   "m": 6.986,
+   "b": 9.364,
+   "subs": [
+    [
+     "Weltschmerz",
+     5.159
+    ],
+    [
+     "el dolor del mundo",
+     5.943
+    ],
+    [
+     "La tristeza de ver que el mundo",
+     6.986
+    ],
+    [
+     "no es como debería ser",
+     8.126
+    ]
+   ]
+  },
+  {
+   "grafico": "f236_schadenfreude",
+   "a": 9.477,
+   "m": 13.234,
+   "b": 15.581,
+   "subs": [
+    [
+     "Schadenfreude",
+     9.477
+    ],
+    [
+     "la alegría escondida",
+     10.305
+    ],
+    [
+     "cuando a otro le va mal",
+     11.685
+    ],
+    [
+     "Todos la hemos sentido",
+     13.234
+    ],
+    [
+     "casi nadie lo admite",
+     14.425
+    ]
+   ]
+  },
+  {
+   "grafico": "f236_sehnsucht",
+   "a": 15.694,
+   "m": 18.675,
+   "b": 20.55,
+   "subs": [
+    [
+     "Sehnsucht",
+     15.694
+    ],
+    [
+     "un anhelo profundo por algo",
+     16.45
+    ],
+    [
+     "que no sabes nombrar",
+     17.557
+    ],
+    [
+     "Es extrañar algo que nunca",
+     18.675
+    ],
+    [
+     "has tenido",
+     19.968
+    ]
+   ]
+  },
+  {
+   "grafico": "f236_torschluss",
+   "a": 20.663,
+   "m": 23.636,
+   "b": 27.439,
+   "subs": [
+    [
+     "Torschlusspanik",
+     20.663
+    ],
+    [
+     "el pánico de la puerta",
+     21.681
+    ],
+    [
+     "que se cierra",
+     22.895
+    ],
+    [
+     "Las ciudades con muralla",
+     23.636
+    ],
+    [
+     "cerraban al anochecer",
+     24.633
+    ],
+    [
+     "es el miedo a que se te acabe",
+     25.695
+    ],
+    [
+     "el tiempo",
+     26.856
+    ]
+   ]
+  },
+  {
+   "grafico": "f236_kummerspeck",
+   "a": 27.552,
+   "m": 29.363,
+   "b": 31.603,
+   "subs": [
+    [
+     "Kummerspeck",
+     27.552
+    ],
+    [
+     "grasa de pena",
+     28.329
+    ],
+    [
+     "Los kilos que subes por comer",
+     29.363
+    ],
+    [
+     "cuando estás triste",
+     30.623
+    ]
+   ]
+  }
+ ]
+}

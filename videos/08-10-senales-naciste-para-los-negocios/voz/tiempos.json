@@ -1,0 +1,178 @@
+{
+ "boceto": false,
+ "voz_s": 30.371,
+ "puntos": [
+  {
+   "grafico": "s_colegio",
+   "a": 2.143,
+   "m": 2.508,
+   "b": 3.475,
+   "subs": [
+    [
+     "Odiabas el colegio",
+     2.508
+    ]
+   ]
+  },
+  {
+   "grafico": "s_amigo",
+   "a": 3.588,
+   "m": 3.96,
+   "b": 6.908,
+   "subs": [
+    [
+     "Eras amigo de todo el mundo",
+     3.96
+    ],
+    [
+     "pero no encajabas del todo",
+     5.205
+    ],
+    [
+     "en ningún grupo",
+     6.212
+    ]
+   ]
+  },
+  {
+   "grafico": "s_mandan",
+   "a": 7.022,
+   "m": 7.539,
+   "b": 9.126,
+   "subs": [
+    [
+     "No soportas que te digan",
+     7.539
+    ],
+    [
+     "qué hacer",
+     8.557
+    ]
+   ]
+  },
+  {
+   "grafico": "s_dinero",
+   "a": 9.239,
+   "m": 9.718,
+   "b": 11.946,
+   "subs": [
+    [
+     "Estabas obsesionado con hacer",
+     9.718
+    ],
+    [
+     "dinero de pequeño",
+     10.999
+    ]
+   ]
+  },
+  {
+   "grafico": "s_forma",
+   "a": 12.059,
+   "m": 12.558,
+   "b": 14.51,
+   "subs": [
+    [
+     "Siempre encuentras tu forma",
+     12.558
+    ],
+    [
+     "de hacer las cosas",
+     13.598
+    ]
+   ]
+  },
+  {
+   "grafico": "s_rutina",
+   "a": 14.624,
+   "m": 15.039,
+   "b": 18.331,
+   "subs": [
+    [
+     "Te aburres rapidísimo",
+     15.039
+    ],
+    [
+     "cuando tienes que hacer",
+     16.201
+    ],
+    [
+     "lo mismo todos los días",
+     16.923
+    ]
+   ]
+  },
+  {
+   "grafico": "s_riesgo",
+   "a": 18.444,
+   "m": 18.89,
+   "b": 21.323,
+   "subs": [
+    [
+     "Prefieres arriesgarte",
+     18.89
+    ],
+    [
+     "y fracasar a tener una vida",
+     19.766
+    ],
+    [
+     "normal",
+     20.894
+    ]
+   ]
+  },
+  {
+   "grafico": "s_porque",
+   "a": 21.436,
+   "m": 21.891,
+   "b": 25.155,
+   "subs": [
+    [
+     "Siempre te has preguntado",
+     21.891
+    ],
+    [
+     "por qué las cosas se hacen",
+     22.877
+    ],
+    [
+     "de cierta manera",
+     24.202
+    ]
+   ]
+  },
+  {
+   "grafico": "s_ideas",
+   "a": 25.268,
+   "m": 25.711,
+   "b": 27.435,
+   "subs": [
+    [
+     "No puedes dejar de pensar",
+     25.711
+    ],
+    [
+     "en ideas nuevas",
+     26.62
+    ]
+   ]
+  },
+  {
+   "grafico": "s_grande",
+   "a": 27.549,
+   "m": 27.925,
+   "b": 30.371,
+   "subs": [
+    [
+     "Siempre has sentido que estás",
+     27.925
+    ],
+    [
+     "hecho para algo grande",
+     29.218
+    ]
+   ]
+  }
+ ]
+}

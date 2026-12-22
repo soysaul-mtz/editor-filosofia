@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 41.326,
+ "puntos": [
+  {
+   "grafico": "f243_arendt",
+   "a": 0.0,
+   "m": 5.365,
+   "b": 7.688,
+   "subs": [
+    [
+     "La banalidad del mal",
+     0.0
+    ],
+    [
+     "Hannah Arendt vio juzgar",
+     1.21
+    ],
+    [
+     "a un nazi y no halló",
+     2.34
+    ],
+    [
+     "un monstruo",
+     3.272
+    ],
+    [
+     "sino un burócrata obediente",
+     3.918
+    ],
+    [
+     "El peor mal lo hace gente",
+     5.365
+    ],
+    [
+     "que deja de pensar",
+     6.558
+    ]
+   ]
+  },
+  {
+   "grafico": "f243_gata",
+   "a": 7.799,
+   "m": 12.534,
+   "b": 13.677,
+   "subs": [
+    [
+     "La gata de Montaigne",
+     7.799
+    ],
+    [
+     "cuando juego con mi gata",
+     9.085
+    ],
+    [
+     "¿quién sabe si ella se divierte",
+     10.051
+    ],
+    [
+     "más conmigo que yo con ella?",
+     11.147
+    ],
+    [
+     "No eres el centro",
+     12.534
+    ]
+   ]
+  },
+  {
+   "grafico": "f243_jardin",
+   "a": 13.788,
+   "m": 16.905,
+   "b": 19.834,
+   "subs": [
+    [
+     "Cultiva tu jardín",
+     13.788
+    ],
+    [
+     "así termina Cándido",
+     14.712
+    ],
+    [
+     "de Voltaire",
+     15.973
+    ],
+    [
+     "Deja de pelear con el mundo",
+     16.905
+    ],
+    [
+     "y cuida lo que está en tus manos",
+     18.156
+    ]
+   ]
+  },
+  {
+   "grafico": "f243_belleza",
+   "a": 19.945,
+   "m": 25.152,
+   "b": 27.293,
+   "subs": [
+    [
+     "Belleza en quien mira",
+     19.945
+    ],
+    [
+     "para Hume",
+     21.094
+    ],
+    [
+     "la belleza no está en las cosas",
+     21.726
+    ],
+    [
+     "sino en la mente que las contempla",
+     23.437
+    ],
+    [
+     "Por eso a ti te encanta",
+     25.152
+    ],
+    [
+     "y a otro no",
+     26.508
+    ]
+   ]
+  },
+  {
+   "grafico": "f243_vejez",
+   "a": 27.404,
+   "m": 32.895,
+   "b": 32.895,
+   "subs": [
+    [
+     "La vejez con sentido",
+     27.404
+    ],
+    [
+     "según Simone de Beauvoir",
+     28.545
+    ],
+    [
+     "para no envejecer como una parodia",
+     29.764
+    ],
+    [
+     "de ti mismo",
+     31.108
+    ],
+    [
+     "sigue persiguiendo metas",
+     31.707
+    ]
+   ]
+  },
+  {
+   "grafico": "f243_escarabajo",
+   "a": 33.006,
+   "m": 38.231,
+   "b": 41.326,
+   "subs": [
+    [
+     "El escarabajo en la caja",
+     33.006
+    ],
+    [
+     "Wittgenstein imaginó",
+     34.156
+    ],
+    [
+     "que cada quien tiene",
+     35.333
+    ],
+    [
+     "una caja con su escarabajo",
+     35.935
+    ],
+    [
+     "y nadie ve la del otro",
+     37.178
+    ],
+    [
+     "Así es tu dolor",
+     38.231
+    ],
+    [
+     "todos lo nombran",
+     39.335
+    ],
+    [
+     "nadie lo ve",
+     40.535
+    ]
+   ]
+  }
+ ]
+}

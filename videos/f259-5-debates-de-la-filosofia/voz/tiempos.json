@@ -1,0 +1,186 @@
+{
+ "boceto": true,
+ "voz_s": 36.165,
+ "puntos": [
+  {
+   "grafico": "f259_atenas",
+   "a": 0.0,
+   "m": 5.561,
+   "b": 8.88,
+   "subs": [
+    [
+     "Platón contra Aristóteles",
+     0.0
+    ],
+    [
+     "para uno",
+     1.341
+    ],
+    [
+     "la verdad está en un mundo",
+     1.837
+    ],
+    [
+     "de ideas",
+     3.178
+    ],
+    [
+     "para el otro",
+     3.674
+    ],
+    [
+     "en las cosas que tocas",
+     4.369
+    ],
+    [
+     "Rafael los pintó así",
+     5.561
+    ],
+    [
+     "uno señala al cielo y el otro",
+     6.653
+    ],
+    [
+     "a la tierra",
+     8.143
+    ]
+   ]
+  },
+  {
+   "grafico": "f259_medida",
+   "a": 8.994,
+   "m": 12.618,
+   "b": 14.845,
+   "subs": [
+    [
+     "Protágoras contra Sócrates",
+     8.994
+    ],
+    [
+     "«el hombre es la medida",
+     10.384
+    ],
+    [
+     "de todas las cosas»",
+     11.575
+    ],
+    [
+     "Sócrates preguntó",
+     12.618
+    ],
+    [
+     "¿y por qué no un cerdo?",
+     13.562
+    ]
+   ]
+  },
+  {
+   "grafico": "f259_lobo",
+   "a": 14.958,
+   "m": 18.384,
+   "b": 21.406,
+   "subs": [
+    [
+     "Hobbes contra Rousseau",
+     14.958
+    ],
+    [
+     "para Hobbes",
+     16.001
+    ],
+    [
+     "sin leyes seríamos lobos",
+     16.597
+    ],
+    [
+     "unos de otros",
+     17.689
+    ],
+    [
+     "Para Rousseau",
+     18.384
+    ],
+    [
+     "nacemos buenos y la sociedad",
+     19.079
+    ],
+    [
+     "nos echa a perder",
+     20.42
+    ]
+   ]
+  },
+  {
+   "grafico": "f259_sentidos",
+   "a": 21.519,
+   "m": 26.236,
+   "b": 28.612,
+   "subs": [
+    [
+     "Sentidos contra razón",
+     21.519
+    ],
+    [
+     "Locke decía que nada",
+     22.611
+    ],
+    [
+     "hay en la mente que no haya",
+     23.654
+    ],
+    [
+     "pasado por los sentidos",
+     24.995
+    ],
+    [
+     "Leibniz respondió",
+     26.236
+    ],
+    [
+     "«excepto la mente misma»",
+     27.179
+    ]
+   ]
+  },
+  {
+   "grafico": "f259_atizador",
+   "a": 28.725,
+   "m": 33.144,
+   "b": 36.165,
+   "subs": [
+    [
+     "El atizador",
+     28.725
+    ],
+    [
+     "en 1946",
+     29.37
+    ],
+    [
+     "Wittgenstein discutió",
+     29.817
+    ],
+    [
+     "con Popper agitando un atizador",
+     30.91
+    ],
+    [
+     "de chimenea",
+     32.499
+    ],
+    [
+     "La pelea duró diez minutos",
+     33.144
+    ],
+    [
+     "y todavía se discute",
+     34.534
+    ],
+    [
+     "qué pasó",
+     35.577
+    ]
+   ]
+  }
+ ]
+}

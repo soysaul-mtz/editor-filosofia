@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 42.052,
+ "puntos": [
+  {
+   "grafico": "f016_oficial",
+   "a": 0.0,
+   "m": 5.283,
+   "b": 8.503,
+   "subs": [
+    [
+     "El oficial valiente",
+     0.0
+    ],
+    [
+     "un general recuerda cuando fue",
+     1.296
+    ],
+    [
+     "oficial",
+     2.895
+    ],
+    [
+     "y el oficial",
+     3.49
+    ],
+    [
+     "al niño que fue",
+     4.294
+    ],
+    [
+     "El general no recuerda",
+     5.283
+    ],
+    [
+     "al niño",
+     6.532
+    ],
+    [
+     "¿Son la misma persona?",
+     7.078
+    ]
+   ]
+  },
+  {
+   "grafico": "f016_hm",
+   "a": 8.617,
+   "m": 11.714,
+   "b": 14.859,
+   "subs": [
+    [
+     "El paciente H.M",
+     8.617
+    ],
+    [
+     "no podía guardar recuerdos nuevos",
+     9.914
+    ],
+    [
+     "pero aprendió a dibujar",
+     11.714
+    ],
+    [
+     "en un espejo sin acordarse",
+     12.634
+    ],
+    [
+     "de practicar",
+     14.036
+    ]
+   ]
+  },
+  {
+   "grafico": "f016_falsos",
+   "a": 14.972,
+   "m": 19.439,
+   "b": 22.016,
+   "subs": [
+    [
+     "Los falsos recuerdos",
+     14.972
+    ],
+    [
+     "les dijeron a unos adultos",
+     16.374
+    ],
+    [
+     "que de niños se perdieron",
+     17.481
+    ],
+    [
+     "en una plaza",
+     18.761
+    ],
+    [
+     "Nunca pasó",
+     19.439
+    ],
+    [
+     "y uno de cada cuatro",
+     20.369
+    ],
+    [
+     "lo recordó",
+     21.322
+    ]
+   ]
+  },
+  {
+   "grafico": "f016_mandela",
+   "a": 22.129,
+   "m": 26.704,
+   "b": 28.534,
+   "subs": [
+    [
+     "El efecto Mandela",
+     22.129
+    ],
+    [
+     "mucha gente recuerda",
+     23.207
+    ],
+    [
+     "que Darth Vader dice",
+     24.01
+    ],
+    [
+     "«Luke",
+     25.195
+    ],
+    [
+     "yo soy tu padre»",
+     25.696
+    ],
+    [
+     "En la película nunca lo dice",
+     26.704
+    ]
+   ]
+  },
+  {
+   "grafico": "f016_pico",
+   "a": 28.648,
+   "m": 33.825,
+   "b": 35.785,
+   "subs": [
+    [
+     "El pico y el final",
+     28.648
+    ],
+    [
+     "un minuto en agua helada",
+     29.955
+    ],
+    [
+     "o minuto y medio con un final",
+     31.209
+    ],
+    [
+     "menos frío",
+     33.027
+    ],
+    [
+     "La mayoría eligió repetir",
+     33.825
+    ],
+    [
+     "el más largo",
+     35.03
+    ]
+   ]
+  },
+  {
+   "grafico": "f016_infantil",
+   "a": 35.899,
+   "m": 39.559,
+   "b": 42.052,
+   "subs": [
+    [
+     "La amnesia infantil",
+     35.899
+    ],
+    [
+     "casi nadie recuerda nada",
+     37.392
+    ],
+    [
+     "antes de los 3 años",
+     38.345
+    ],
+    [
+     "Aprendiste a caminar",
+     39.559
+    ],
+    [
+     "y a hablar",
+     40.556
+    ],
+    [
+     "y no te acuerdas",
+     41.163
+    ]
+   ]
+  }
+ ]
+}

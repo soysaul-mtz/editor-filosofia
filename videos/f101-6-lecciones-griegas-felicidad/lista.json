@@ -1,0 +1,60 @@
+{
+ "titulo": [
+  "6 lecciones griegas",
+  "para ser feliz"
+ ],
+ "referencia": "",
+ "archivo": "101 - 6 lecciones griegas para ser feliz.mp4",
+ "dice": {
+  "Aristipo": "Arístipo"
+ },
+ "puntos": [
+  {
+   "grafico": "f101_tengo",
+   "nombre": "Lo tengo, no me tiene",
+   "voz": [
+    "Lo tengo, no me tiene: Aristipo vivía para el placer del momento, pero sin ser su esclavo.",
+    "«Yo lo tengo; él no me tiene»."
+   ]
+  },
+  {
+   "grafico": "f101_verduras",
+   "nombre": "Verduras o reyes",
+   "voz": [
+    "Verduras o reyes: Diógenes, lavando verduras, le dijo a Aristipo: si comieras esto, no adularías al rey.",
+    "Y él: si supieras tratar reyes, no comerías esto."
+   ]
+  },
+  {
+   "grafico": "f101_cerdito",
+   "nombre": "El cerdito de Pirrón",
+   "voz": [
+    "El cerdito de Pirrón: en una tormenta, todos en el barco gritaban, y un cerdito seguía comiendo.",
+    "Así de sereno debe estar el sabio."
+   ]
+  },
+  {
+   "grafico": "f101_esponja",
+   "nombre": "La esponja de Apeles",
+   "voz": [
+    "La esponja de Apeles: un pintor no lograba pintar la espuma de un caballo y, furioso, aventó la esponja.",
+    "La mancha fue la espuma perfecta."
+   ]
+  },
+  {
+   "grafico": "f101_reia",
+   "nombre": "El filósofo que reía",
+   "voz": [
+    "El filósofo que reía: ante el mismo mundo, Heráclito lloraba y Demócrito reía.",
+    "Él buscaba el buen ánimo."
+   ]
+  },
+  {
+   "grafico": "f101_mercado",
+   "nombre": "Lo que no necesito",
+   "voz": [
+    "Lo que no necesito: Sócrates paseaba por el mercado y decía: ¡cuántas cosas que no necesito!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "titulo": [
+  "6 verdades de la motivación",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "178 - 6 verdades de la motivación que NO conoces.mp4",
+ "dice": {
+  "Deci": "Dési",
+  "Ryan": "Ráian"
+ },
+ "puntos": [
+  {
+   "grafico": "f178_tres",
+   "nombre": "Las tres necesidades",
+   "voz": [
+    "Las tres necesidades: según Deci y Ryan, te motiva decidir, sentirte capaz y sentirte cerca de otros."
+   ]
+  },
+  {
+   "grafico": "f178_premio",
+   "nombre": "El premio que apaga",
+   "voz": [
+    "El premio que apaga: a niños que les gustaba dibujar les prometieron un diploma por hacerlo.",
+    "Después dibujaron menos por gusto."
+   ]
+  },
+  {
+   "grafico": "f178_planta",
+   "nombre": "La planta del asilo",
+   "voz": [
+    "La planta del asilo: los residentes a quienes dejaron cuidar una planta y decidir su día estuvieron más activos y contentos."
+   ]
+  },
+  {
+   "grafico": "f178_progreso",
+   "nombre": "El principio del progreso",
+   "voz": [
+    "El principio del progreso: en casi 12 mil diarios de trabajo, los mejores días fueron los de un pequeño avance en algo que importa."
+   ]
+  },
+  {
+   "grafico": "f178_vocacion",
+   "nombre": "Trabajo o vocación",
+   "voz": [
+    "Trabajo o vocación: el mismo puesto se vive distinto según cómo lo ves.",
+    "En un hospital, unos afanadores se sentían parte de curar a los enfermos."
+   ]
+  },
+  {
+   "grafico": "f178_metas",
+   "nombre": "Metas claras",
+   "voz": [
+    "Metas claras: «da lo mejor de ti» rinde menos que una meta concreta y difícil."
+   ]
+  }
+ ]
+}

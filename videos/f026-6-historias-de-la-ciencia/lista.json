@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "Las 6 historias de la ciencia",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "026 - Las 6 historias de la ciencia que NO conoces.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f026_eureka",
+   "nombre": "El eureka de Arquímedes",
+   "voz": [
+    "El eureka de Arquímedes: vio subir el agua de su tina y gritó «¡eureka!».",
+    "Lo contó un romano casi dos siglos después."
+   ]
+  },
+  {
+   "grafico": "f026_eratostenes",
+   "nombre": "La sombra de Eratóstenes",
+   "voz": [
+    "La sombra de Eratóstenes: al mediodía, en una ciudad no había sombra y en otra sí.",
+    "Con esa diferencia midió la Tierra."
+   ]
+  },
+  {
+   "grafico": "f026_manzana",
+   "nombre": "La manzana de Newton",
+   "voz": [
+    "La manzana de Newton: nunca le cayó en la cabeza.",
+    "La vio caer en su huerto y se preguntó por qué siempre cae derecho."
+   ]
+  },
+  {
+   "grafico": "f026_papalote",
+   "nombre": "El papalote de Franklin",
+   "voz": [
+    "El papalote de Franklin: en una tormenta, la llave del hilo soltó chispas: el rayo era electricidad.",
+    "Otro científico murió al intentar algo parecido."
+   ]
+  },
+  {
+   "grafico": "f026_pinzones",
+   "nombre": "Los pinzones de Darwin",
+   "voz": [
+    "Los pinzones de Darwin: trajo de las Galápagos pájaros que creyó distintos.",
+    "Un experto le dijo que todos eran pinzones."
+   ]
+  },
+  {
+   "grafico": "f026_kekule",
+   "nombre": "El sueño de Kekulé",
+   "voz": [
+    "El sueño de Kekulé: medio dormido, vio una serpiente que se mordía la cola.",
+    "Así entendió que el benceno es un anillo."
+   ]
+  }
+ ]
+}

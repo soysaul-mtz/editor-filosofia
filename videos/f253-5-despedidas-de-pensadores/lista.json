@@ -1,0 +1,54 @@
+{
+ "titulo": [
+  "Cómo se despidieron",
+  "5 grandes pensadores"
+ ],
+ "referencia": "",
+ "archivo": "253 - Cómo se despidieron 5 grandes pensadores.mp4",
+ "dice": {
+  "Wittgenstein": "Vítguenshtain",
+  "Chéjov": "Chéjof"
+ },
+ "puntos": [
+  {
+   "grafico": "f253_socrates",
+   "nombre": "Sócrates",
+   "voz": [
+    "Sócrates: ya con la cicuta en el cuerpo, dijo: «Critón, le debemos un gallo a Asclepio, no lo olvides».",
+    "Era lo que se le ofrecía al dios de la medicina al curarse."
+   ]
+  },
+  {
+   "grafico": "f253_seneca",
+   "nombre": "Séneca",
+   "voz": [
+    "Séneca: Nerón lo obligó a quitarse la vida, y él les dijo a sus amigos:",
+    "«Les dejo lo único y lo más hermoso que tengo: la imagen de mi vida»."
+   ]
+  },
+  {
+   "grafico": "f253_kant",
+   "nombre": "Kant",
+   "voz": [
+    "Kant: a los 79 años, muy débil, probó un poco de vino con agua y dijo: «Está bien».",
+    "Fueron sus últimas palabras."
+   ]
+  },
+  {
+   "grafico": "f253_chejov",
+   "nombre": "Chéjov",
+   "voz": [
+    "Chéjov: el médico le sirvió una copa de champán.",
+    "Dijo: «Hace mucho que no tomaba champán», se lo bebió, se acostó y se fue en silencio."
+   ]
+  },
+  {
+   "grafico": "f253_wittgenstein",
+   "nombre": "Wittgenstein",
+   "voz": [
+    "Wittgenstein: vivió atormentado por sus dudas, pero antes de morir se despidió así:",
+    "«Díganles que tuve una vida maravillosa»."
+   ]
+  }
+ ]
+}

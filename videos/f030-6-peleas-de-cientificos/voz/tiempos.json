@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 38.661,
+ "puntos": [
+  {
+   "grafico": "f030_dados",
+   "a": 0.0,
+   "m": 3.147,
+   "b": 5.874,
+   "subs": [
+    [
+     "Einstein contra Bohr",
+     0.0
+    ],
+    [
+     "Einstein decía que Dios",
+     1.031
+    ],
+    [
+     "no juega a los dados",
+     2.093
+    ],
+    [
+     "Bohr defendía el azar",
+     3.147
+    ],
+    [
+     "y los experimentos le dan",
+     4.127
+    ],
+    [
+     "la razón",
+     5.291
+    ]
+   ]
+  },
+  {
+   "grafico": "f030_calculo",
+   "a": 5.987,
+   "m": 9.349,
+   "b": 11.758,
+   "subs": [
+    [
+     "Newton contra Leibniz",
+     5.987
+    ],
+    [
+     "los dos inventaron el cálculo",
+     7.253
+    ],
+    [
+     "y se acusaron de robo",
+     8.405
+    ],
+    [
+     "El informe a favor de Newton",
+     9.349
+    ],
+    [
+     "lo escribió Newton",
+     10.422
+    ]
+   ]
+  },
+  {
+   "grafico": "f030_corriente",
+   "a": 11.872,
+   "m": 14.69,
+   "b": 17.502,
+   "subs": [
+    [
+     "Edison contra Tesla",
+     11.872
+    ],
+    [
+     "corriente directa contra alterna",
+     13.019
+    ],
+    [
+     "Ganó la alterna",
+     14.69
+    ],
+    [
+     "aunque la directa volvió",
+     15.568
+    ],
+    [
+     "en tus cargadores",
+     16.531
+    ]
+   ]
+  },
+  {
+   "grafico": "f030_bigbang",
+   "a": 17.615,
+   "m": 21.605,
+   "b": 23.642,
+   "subs": [
+    [
+     "Hoyle contra el Big Bang",
+     17.615
+    ],
+    [
+     "negaba que el universo",
+     18.863
+    ],
+    [
+     "tuviera inicio",
+     19.684
+    ],
+    [
+     "y él le puso el nombre",
+     20.445
+    ],
+    [
+     "El nombre se quedó",
+     21.605
+    ],
+    [
+     "y la teoría también",
+     22.409
+    ]
+   ]
+  },
+  {
+   "grafico": "f030_huesos",
+   "a": 23.755,
+   "m": 28.023,
+   "b": 29.922,
+   "subs": [
+    [
+     "La guerra de los huesos",
+     23.755
+    ],
+    [
+     "Cope y Marsh rompían",
+     24.689
+    ],
+    [
+     "fósiles para que el otro",
+     25.996
+    ],
+    [
+     "no los tuviera",
+     27.135
+    ],
+    [
+     "Aun así",
+     28.023
+    ],
+    [
+     "hallaron decenas de dinosaurios",
+     28.395
+    ]
+   ]
+  },
+  {
+   "grafico": "f030_atomos",
+   "a": 30.035,
+   "m": 34.578,
+   "b": 38.661,
+   "subs": [
+    [
+     "Boltzmann contra Mach",
+     30.035
+    ],
+    [
+     "Boltzmann defendía los átomos",
+     31.416
+    ],
+    [
+     "Mach decía que nadie",
+     32.698
+    ],
+    [
+     "los había visto",
+     33.772
+    ],
+    [
+     "En 1905",
+     34.578
+    ],
+    [
+     "Einstein los usó para explicar",
+     35.743
+    ],
+    [
+     "el polvo que tiembla",
+     37.155
+    ],
+    [
+     "en el agua",
+     38.108
+    ]
+   ]
+  }
+ ]
+}

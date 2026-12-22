@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 42.996,
+ "puntos": [
+  {
+   "grafico": "f019_penicilina",
+   "a": 0.0,
+   "m": 5.697,
+   "b": 7.819,
+   "subs": [
+    [
+     "La penicilina",
+     0.0
+    ],
+    [
+     "en 1928",
+     0.853
+    ],
+    [
+     "Fleming vio que un hongo",
+     2.057
+    ],
+    [
+     "había matado las bacterias",
+     3.141
+    ],
+    [
+     "de una placa sin lavar",
+     4.357
+    ],
+    [
+     "Ese descuido salvó millones",
+     5.697
+    ],
+    [
+     "de vidas",
+     7.263
+    ]
+   ]
+  },
+  {
+   "grafico": "f019_rayosx",
+   "a": 7.932,
+   "m": 14.104,
+   "b": 16.577,
+   "subs": [
+    [
+     "Los rayos X",
+     7.932
+    ],
+    [
+     "en 1895",
+     9.011
+    ],
+    [
+     "Röntgen vio brillar una pantalla",
+     10.611
+    ],
+    [
+     "aunque su tubo estaba tapado",
+     12.333
+    ],
+    [
+     "Luego fotografió los huesos",
+     14.104
+    ],
+    [
+     "de la mano de su esposa",
+     15.463
+    ]
+   ]
+  },
+  {
+   "grafico": "f019_microondas",
+   "a": 16.69,
+   "m": 22.032,
+   "b": 23.875,
+   "subs": [
+    [
+     "El microondas",
+     16.69
+    ],
+    [
+     "a Percy Spencer se le derritió",
+     17.581
+    ],
+    [
+     "un chocolate en el bolsillo",
+     19.102
+    ],
+    [
+     "junto a un aparato de radar",
+     20.351
+    ],
+    [
+     "Luego probó con maíz",
+     22.032
+    ],
+    [
+     "palomitas",
+     23.12
+    ]
+   ]
+  },
+  {
+   "grafico": "f019_sacarina",
+   "a": 23.988,
+   "m": 29.094,
+   "b": 30.283,
+   "subs": [
+    [
+     "La sacarina",
+     23.988
+    ],
+    [
+     "en 1879",
+     24.747
+    ],
+    [
+     "un químico cenó sin lavarse",
+     26.117
+    ],
+    [
+     "las manos y el pan le supo dulce",
+     27.267
+    ],
+    [
+     "Venía del laboratorio",
+     29.094
+    ]
+   ]
+  },
+  {
+   "grafico": "f019_teflon",
+   "a": 30.397,
+   "m": 35.294,
+   "b": 36.979,
+   "subs": [
+    [
+     "El teflón",
+     30.397
+    ],
+    [
+     "Roy Plunkett abrió un tanque",
+     31.117
+    ],
+    [
+     "de gas que parecía vacío",
+     32.578
+    ],
+    [
+     "y halló un polvo resbaloso",
+     33.828
+    ],
+    [
+     "Hoy está en tu sartén",
+     35.294
+    ]
+   ]
+  },
+  {
+   "grafico": "f019_postit",
+   "a": 37.093,
+   "m": 40.779,
+   "b": 42.996,
+   "subs": [
+    [
+     "El Post-it",
+     37.093
+    ],
+    [
+     "buscaban un pegamento",
+     37.887
+    ],
+    [
+     "fuerte y salió uno que apenas",
+     38.741
+    ],
+    [
+     "pegaba",
+     40.307
+    ],
+    [
+     "Un colega lo usó para marcar",
+     40.779
+    ],
+    [
+     "su libro de cantos",
+     41.962
+    ]
+   ]
+  }
+ ]
+}

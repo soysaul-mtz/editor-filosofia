@@ -1,0 +1,15 @@
+{
+ "titulo": ["Los 7 modelos mentales", "que NO conoces"],
+ "referencia": "",
+ "archivo": "165 - Los 7 modelos mentales que NO conoces.mp4",
+ "dice": {"Pre-mortem": "Pre mórtem", "Chesterton": "Chésterton"},
+ "puntos": [
+  {"grafico": "f165_segundo", "nombre": "Pensamiento de segundo orden", "voz": ["Pensamiento de segundo orden: no preguntes solo qué pasa si haces algo, sino qué pasa después."]},
+  {"grafico": "f165_inversion", "nombre": "Inversión", "voz": ["Inversión: en vez de preguntar cómo tener una buena vida, pregunta qué te la arruinaría, y evítalo."]},
+  {"grafico": "f165_principios", "nombre": "Primeros principios", "voz": ["Primeros principios: desarma un problema hasta lo que sabes que es cierto, y ármalo desde ahí."]},
+  {"grafico": "f165_circulo", "nombre": "Círculo de competencia", "voz": ["Círculo de competencia: no importa qué tan grande sea lo que sabes, sino saber dónde termina."]},
+  {"grafico": "f165_premortem", "nombre": "Pre-mortem", "voz": ["Pre-mortem: antes de empezar algo, imagina que ya salió mal y pregúntate por qué."]},
+  {"grafico": "f165_mapa", "nombre": "El mapa no es el territorio", "voz": ["El mapa no es el territorio: lo que piensas de algo nunca es la cosa misma.", "Tu idea de una persona no es la persona."]},
+  {"grafico": "f165_valla", "nombre": "Valla de Chesterton", "voz": ["Valla de Chesterton: si encuentras una cerca en el camino, no la quites hasta saber por qué la pusieron."]}
+ ]
+}

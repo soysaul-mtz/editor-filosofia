@@ -1,0 +1,58 @@
+{
+ "titulo": [
+  "6 ideas de Platón",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "230 - 6 ideas de Platón que NO conoces.mp4",
+ "puntos": [
+  {
+   "grafico": "f230_ideas",
+   "nombre": "El mundo de las ideas",
+   "voz": [
+    "El mundo de las ideas: ningún círculo que dibujes es perfecto, pero sabes cómo sería uno perfecto.",
+    "Para Platón, esa idea es más real que el dibujo."
+   ]
+  },
+  {
+   "grafico": "f230_atlantida",
+   "nombre": "La Atlántida",
+   "voz": [
+    "La Atlántida: aparece por primera vez en dos diálogos de Platón.",
+    "Una isla poderosa que el mar se tragó en un día y una noche."
+   ]
+  },
+  {
+   "grafico": "f230_carro",
+   "nombre": "El carro alado",
+   "voz": [
+    "El carro alado: tu alma es un cochero con dos caballos, uno noble y otro rebelde.",
+    "Vivir bien es aprender a llevar las riendas."
+   ]
+  },
+  {
+   "grafico": "f230_mitad",
+   "nombre": "Tu otra mitad",
+   "voz": [
+    "Tu otra mitad: en El Banquete, Platón cuenta que los humanos eran dobles y Zeus los partió en dos.",
+    "Desde entonces, cada quien busca su otra mitad."
+   ]
+  },
+  {
+   "grafico": "f230_platonico",
+   "nombre": "El amor platónico",
+   "voz": [
+    "El amor platónico: no era un amor imposible.",
+    "Era una escalera: del amor a una persona, al amor por la belleza misma."
+   ]
+  },
+  {
+   "grafico": "f230_recordar",
+   "nombre": "Aprender es recordar",
+   "voz": [
+    "Aprender es recordar: Platón creía que el alma ya lo sabía todo antes de nacer.",
+    "Aprender es solo acordarte."
+   ]
+  }
+ ]
+}

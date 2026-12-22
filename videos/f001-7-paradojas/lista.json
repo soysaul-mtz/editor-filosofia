@@ -1,0 +1,14 @@
+{
+ "titulo": ["Las 7 paradojas", "que NO conoces"],
+ "referencia": "https://www.instagram.com/reel/Dgf0VlTqGfG/",
+ "archivo": "1 - Las 7 paradojas que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "p_teseo", "nombre": "El barco de Teseo", "voz": ["El barco de Teseo: si cambias cada tabla de un barco, una por una, ¿sigue siendo el mismo barco?", "Tú tampoco eres el de hace diez años, y aun así dices yo."]},
+  {"grafico": "p_tolerancia", "nombre": "Paradoja de la tolerancia", "voz": ["Paradoja de la tolerancia: si toleras todo, incluso al intolerante, la tolerancia termina destruida."]},
+  {"grafico": "p_socrates", "nombre": "Paradoja socrática", "voz": ["Paradoja socrática: solo sé que no sé nada.", "Cuanto más aprendes, más grande ves lo que te falta."]},
+  {"grafico": "p_hedonismo", "nombre": "Paradoja del hedonismo", "voz": ["Paradoja del hedonismo: cuanto más persigues el placer, menos lo encuentras."]},
+  {"grafico": "p_buridan", "nombre": "El asno de Buridán", "voz": ["El asno de Buridán: un burro entre dos montones de heno iguales se muere de hambre por no saber cuál elegir."]},
+  {"grafico": "p_aquiles", "nombre": "Aquiles y la tortuga", "voz": ["Aquiles y la tortuga: Aquiles nunca alcanza a la tortuga, porque primero tiene que llegar a donde ella estaba, y ella ya avanzó."]},
+  {"grafico": "p_mentiroso", "nombre": "Paradoja del mentiroso", "voz": ["Paradoja del mentiroso: esta frase es falsa.", "Si es verdad, es mentira; y si es mentira, es verdad."]}
+ ]
+}

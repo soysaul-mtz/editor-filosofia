@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "6 formas en que el grupo",
+  "te cambia sin notarlo"
+ ],
+ "referencia": "",
+ "archivo": "179 - 6 formas en que el grupo te cambia sin notarlo.mp4",
+ "dice": {
+  "Kennedy": "Kénedi",
+  "Tajfel": "Táifel"
+ },
+ "puntos": [
+  {
+   "grafico": "f179_pensamiento",
+   "nombre": "Pensamiento de grupo",
+   "voz": [
+    "Pensamiento de grupo: los asesores de Kennedy callaron sus dudas para no romper el acuerdo.",
+    "Y la invasión de Bahía de Cochinos fracasó."
+   ]
+  },
+  {
+   "grafico": "f179_polar",
+   "nombre": "Polarización de grupo",
+   "voz": [
+    "Polarización de grupo: si piensan parecido, después de platicarlo el grupo sale más extremo."
+   ]
+  },
+  {
+   "grafico": "f179_consenso",
+   "nombre": "Falso consenso",
+   "voz": [
+    "Falso consenso: quienes aceptaron pasear con un letrero creían que la mayoría aceptaría.",
+    "Quienes se negaron, que la mayoría se negaría."
+   ]
+  },
+  {
+   "grafico": "f179_minimo",
+   "nombre": "Grupo mínimo",
+   "voz": [
+    "Grupo mínimo: Tajfel dividió a unos muchachos por el pintor que preferían, y en seguida favorecieron a su equipo."
+   ]
+  },
+  {
+   "grafico": "f179_cueva",
+   "nombre": "La cueva de los ladrones",
+   "voz": [
+    "La cueva de los ladrones: en un campamento, dos grupos de niños se volvieron enemigos.",
+    "Los unió una tarea que solo podían lograr juntos."
+   ]
+  },
+  {
+   "grafico": "f179_facilita",
+   "nombre": "Facilitación social",
+   "voz": [
+    "Facilitación social: con gente mirando, haces mejor lo que dominas y peor lo que apenas estás aprendiendo."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 39.623,
+ "puntos": [
+  {
+   "grafico": "f237_libertad",
+   "a": 0.0,
+   "m": 4.897,
+   "b": 6.809,
+   "subs": [
+    [
+     "La última libertad",
+     0.0
+    ],
+    [
+     "Frankl sobrevivió a Auschwitz",
+     0.879
+    ],
+    [
+     "y vio que te pueden quitar",
+     2.482
+    ],
+    [
+     "todo",
+     3.457
+    ],
+    [
+     "menos una cosa",
+     3.863
+    ],
+    [
+     "Elegir tu actitud ante",
+     4.897
+    ],
+    [
+     "lo que te pasa",
+     6.09
+    ]
+   ]
+  },
+  {
+   "grafico": "f237_voluntad",
+   "a": 6.923,
+   "m": 10.302,
+   "b": 12.351,
+   "subs": [
+    [
+     "Voluntad de sentido",
+     6.923
+    ],
+    [
+     "lo que más te mueve no es el placer",
+     8.071
+    ],
+    [
+     "ni el poder",
+     9.594
+    ],
+    [
+     "Es encontrarle un sentido",
+     10.302
+    ],
+    [
+     "a tu vida",
+     11.72
+    ]
+   ]
+  },
+  {
+   "grafico": "f237_caminos",
+   "a": 12.464,
+   "m": 15.003,
+   "b": 17.723,
+   "subs": [
+    [
+     "Tres caminos al sentido",
+     12.464
+    ],
+    [
+     "crear algo",
+     13.697
+    ],
+    [
+     "amar a alguien",
+     14.357
+    ],
+    [
+     "y la actitud que tomas",
+     15.003
+    ],
+    [
+     "ante lo que no puedes cambiar",
+     16.099
+    ]
+   ]
+  },
+  {
+   "grafico": "f237_domingo",
+   "a": 17.837,
+   "m": 21.764,
+   "b": 23.44,
+   "subs": [
+    [
+     "Neurosis del domingo",
+     17.837
+    ],
+    [
+     "el vacío que sientes",
+     19.052
+    ],
+    [
+     "cuando se acaba la prisa",
+     20.038
+    ],
+    [
+     "de la semana",
+     21.166
+    ],
+    [
+     "Sin ruido",
+     21.764
+    ],
+    [
+     "se nota lo que falta",
+     22.291
+    ]
+   ]
+  },
+  {
+   "grafico": "f237_paradojica",
+   "a": 23.553,
+   "m": 27.525,
+   "b": 29.549,
+   "subs": [
+    [
+     "Intención paradójica",
+     23.553
+    ],
+    [
+     "si no puedes dormir",
+     24.672
+    ],
+    [
+     "intenta quedarte despierto",
+     25.522
+    ],
+    [
+     "a propósito",
+     26.705
+    ],
+    [
+     "Lo que temes pierde fuerza",
+     27.525
+    ],
+    [
+     "cuando lo buscas",
+     28.698
+    ]
+   ]
+  },
+  {
+   "grafico": "f237_dolor",
+   "a": 29.662,
+   "m": 36.081,
+   "b": 39.623,
+   "subs": [
+    [
+     "El dolor con sentido",
+     29.662
+    ],
+    [
+     "un médico no superaba",
+     30.989
+    ],
+    [
+     "la muerte de su esposa",
+     32.039
+    ],
+    [
+     "y Frankl le preguntó",
+     33.171
+    ],
+    [
+     "¿y si usted hubiera muerto primero?",
+     34.303
+    ],
+    [
+     "Ella habría sufrido eso",
+     36.081
+    ],
+    [
+     "Su dolor era el precio",
+     37.57
+    ],
+    [
+     "de ahorrárselo",
+     38.775
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "titulo": [
+  "7 palabras que usas",
+  "sin saber su historia"
+ ],
+ "referencia": "",
+ "archivo": "245 - 7 palabras que usas sin saber su historia.mp4",
+ "dice": {
+  "scholé": "skolé",
+  "tripalium": "tripálium"
+ },
+ "puntos": [
+  {
+   "grafico": "f245_entusiasmo",
+   "nombre": "Entusiasmo",
+   "voz": [
+    "Entusiasmo: en griego significaba tener un dios por dentro.",
+    "Por eso se nota desde fuera."
+   ]
+  },
+  {
+   "grafico": "f245_idiota",
+   "nombre": "Idiota",
+   "voz": [
+    "Idiota: en Grecia era el que solo se ocupaba de lo suyo, y no de su ciudad.",
+    "Lo contrario de un ciudadano."
+   ]
+  },
+  {
+   "grafico": "f245_escuela",
+   "nombre": "Escuela",
+   "voz": [
+    "Escuela: viene del griego scholé, que significaba tiempo libre.",
+    "Aprender era lo que hacías cuando no tenías que trabajar."
+   ]
+  },
+  {
+   "grafico": "f245_trabajo",
+   "nombre": "Trabajo",
+   "voz": [
+    "Trabajo: viene del latín tripalium, un instrumento de tortura hecho con tres palos."
+   ]
+  },
+  {
+   "grafico": "f245_candidato",
+   "nombre": "Candidato",
+   "voz": [
+    "Candidato: en Roma, quien pedía un cargo vestía una toga blanqueada.",
+    "Cándido quiere decir blanco."
+   ]
+  },
+  {
+   "grafico": "f245_desastre",
+   "nombre": "Desastre",
+   "voz": [
+    "Desastre: viene de des y astro.",
+    "Nacer bajo una mala estrella."
+   ]
+  },
+  {
+   "grafico": "f245_crisis",
+   "nombre": "Crisis",
+   "voz": [
+    "Crisis: en griego, krísis era separar y decidir.",
+    "Una crisis es el momento en que te toca elegir."
+   ]
+  }
+ ]
+}

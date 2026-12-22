@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 39.588,
+ "puntos": [
+  {
+   "grafico": "f098_conatus",
+   "a": 0.0,
+   "m": 4.004,
+   "b": 5.93,
+   "subs": [
+    [
+     "Conatus",
+     0.0
+    ],
+    [
+     "para Spinoza",
+     0.648
+    ],
+    [
+     "cada cosa se esfuerza",
+     1.381
+    ],
+    [
+     "por seguir siendo lo que es",
+     2.608
+    ],
+    [
+     "Una flor busca la luz",
+     4.004
+    ],
+    [
+     "aunque la pises",
+     5.044
+    ]
+   ]
+  },
+  {
+   "grafico": "f098_piedra",
+   "a": 6.043,
+   "m": 10.914,
+   "b": 14.244,
+   "subs": [
+    [
+     "La piedra que se cree",
+     6.043
+    ],
+    [
+     "libre",
+     7.062
+    ],
+    [
+     "si una piedra lanzada",
+     7.485
+    ],
+    [
+     "pudiera pensar",
+     8.481
+    ],
+    [
+     "creería que vuela porque quiere",
+     9.335
+    ],
+    [
+     "Así nosotros",
+     10.914
+    ],
+    [
+     "sentimos el deseo",
+     11.937
+    ],
+    [
+     "no sus causas",
+     13.155
+    ]
+   ]
+  },
+  {
+   "grafico": "f098_afecto",
+   "a": 14.357,
+   "m": 19.386,
+   "b": 21.241,
+   "subs": [
+    [
+     "Un afecto vence a otro",
+     14.357
+    ],
+    [
+     "un sentimiento no se quita",
+     15.922
+    ],
+    [
+     "con razones",
+     16.951
+    ],
+    [
+     "solo con otro más fuerte",
+     17.663
+    ],
+    [
+     "Al miedo lo vence algo",
+     19.386
+    ],
+    [
+     "que amas más",
+     20.536
+    ]
+   ]
+  },
+  {
+   "grafico": "f098_alegria",
+   "a": 21.354,
+   "m": 25.553,
+   "b": 27.004,
+   "subs": [
+    [
+     "La alegría es fuerza",
+     21.354
+    ],
+    [
+     "para Spinoza",
+     22.593
+    ],
+    [
+     "lo que te alegra aumenta",
+     23.262
+    ],
+    [
+     "tu poder de actuar",
+     24.422
+    ],
+    [
+     "Y la tristeza te lo quita",
+     25.553
+    ]
+   ]
+  },
+  {
+   "grafico": "f098_entender",
+   "a": 27.117,
+   "m": 32.68,
+   "b": 33.537,
+   "subs": [
+    [
+     "Entender",
+     27.117
+    ],
+    [
+     "no juzgar",
+     27.833
+    ],
+    [
+     "Spinoza se propuso no burlarse",
+     28.547
+    ],
+    [
+     "de lo que hace la gente",
+     29.916
+    ],
+    [
+     "ni lamentarlo",
+     30.803
+    ],
+    [
+     "ni odiarlo",
+     31.865
+    ],
+    [
+     "Solo entenderlo",
+     32.68
+    ]
+   ]
+  },
+  {
+   "grafico": "f098_vida",
+   "a": 33.651,
+   "m": 37.242,
+   "b": 39.588,
+   "subs": [
+    [
+     "Meditar la vida",
+     33.651
+    ],
+    [
+     "el hombre libre en nada",
+     34.613
+    ],
+    [
+     "piensa menos que en la muerte",
+     35.599
+    ],
+    [
+     "Su sabiduría es pensar",
+     37.242
+    ],
+    [
+     "en la vida",
+     38.919
+    ]
+   ]
+  }
+ ]
+}

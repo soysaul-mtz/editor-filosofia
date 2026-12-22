@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 40.215,
+ "puntos": [
+  {
+   "grafico": "f003_caverna",
+   "a": 0.0,
+   "m": 4.552,
+   "b": 6.493,
+   "subs": [
+    [
+     "La caverna de Platón",
+     0.0
+    ],
+    [
+     "unos prisioneros solo",
+     1.233
+    ],
+    [
+     "han visto sombras en una pared",
+     2.021
+    ],
+    [
+     "y creen que eso es todo",
+     3.252
+    ],
+    [
+     "Hasta que uno sale y ve el sol",
+     4.552
+    ]
+   ]
+  },
+  {
+   "grafico": "f003_cubeta",
+   "a": 6.606,
+   "m": 12.322,
+   "b": 13.809,
+   "subs": [
+    [
+     "El cerebro en una cubeta",
+     6.606
+    ],
+    [
+     "si tu cerebro estuviera",
+     8.053
+    ],
+    [
+     "en un frasco",
+     8.853
+    ],
+    [
+     "conectado a una máquina",
+     9.508
+    ],
+    [
+     "sentirías lo mismo que ahora",
+     10.65
+    ],
+    [
+     "¿Cómo sabes que no lo está?",
+     12.322
+    ]
+   ]
+  },
+  {
+   "grafico": "f003_mariposa",
+   "a": 13.923,
+   "m": 20.478,
+   "b": 20.478,
+   "subs": [
+    [
+     "La mariposa de Zhuangzi",
+     13.923
+    ],
+    [
+     "soñó que era mariposa",
+     15.336
+    ],
+    [
+     "y al despertar no supo",
+     16.708
+    ],
+    [
+     "si era un hombre o una mariposa",
+     17.837
+    ],
+    [
+     "soñando ser hombre",
+     19.294
+    ]
+   ]
+  },
+  {
+   "grafico": "f003_china",
+   "a": 20.591,
+   "m": 25.483,
+   "b": 28.034,
+   "subs": [
+    [
+     "La habitación china",
+     20.591
+    ],
+    [
+     "alguien que no sabe chino",
+     21.643
+    ],
+    [
+     "contesta en chino perfecto",
+     22.626
+    ],
+    [
+     "siguiendo un manual",
+     24.255
+    ],
+    [
+     "Responder bien no es lo mismo",
+     25.483
+    ],
+    [
+     "que entender",
+     27.214
+    ]
+   ]
+  },
+  {
+   "grafico": "f003_mary",
+   "a": 28.148,
+   "m": 32.721,
+   "b": 34.76,
+   "subs": [
+    [
+     "El cuarto de Mary",
+     28.148
+    ],
+    [
+     "una científica sabe todo",
+     29.15
+    ],
+    [
+     "del color",
+     30.212
+    ],
+    [
+     "pero siempre vivió en un cuarto",
+     30.775
+    ],
+    [
+     "en blanco y negro",
+     31.892
+    ],
+    [
+     "El día que ve el rojo",
+     32.721
+    ],
+    [
+     "¿aprende algo nuevo?",
+     33.73
+    ]
+   ]
+  },
+  {
+   "grafico": "f003_maquina",
+   "a": 34.873,
+   "m": 38.763,
+   "b": 40.215,
+   "subs": [
+    [
+     "La máquina de experiencias",
+     34.873
+    ],
+    [
+     "te conecta a una vida",
+     35.986
+    ],
+    [
+     "perfecta",
+     36.818
+    ],
+    [
+     "pero nada de eso es real",
+     37.311
+    ],
+    [
+     "¿Te conectarías para siempre?",
+     38.763
+    ]
+   ]
+  }
+ ]
+}

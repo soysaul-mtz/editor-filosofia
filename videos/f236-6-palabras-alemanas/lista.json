@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 palabras alemanas", "sin traducción"],
+ "referencia": "",
+ "archivo": "236 - 6 palabras alemanas sin traducción.mp4",
+ "dice": {"Zeitgeist": "Tsáitgaist", "Weltschmerz": "Véltshmerts", "Schadenfreude": "Shádenfroide", "Sehnsucht": "Sénsujt", "Torschlusspanik": "Tórshlus pánik", "Kummerspeck": "Kúmershpek", "Hegel": "Jéguel"},
+ "puntos": [
+  {"grafico": "f236_zeitgeist", "nombre": "Zeitgeist", "voz": ["Zeitgeist: el espíritu de una época.", "Hegel decía que nadie puede saltar por encima de su propio tiempo."]},
+  {"grafico": "f236_weltschmerz", "nombre": "Weltschmerz", "voz": ["Weltschmerz: el dolor del mundo.", "La tristeza de ver que el mundo no es como debería ser."]},
+  {"grafico": "f236_schadenfreude", "nombre": "Schadenfreude", "voz": ["Schadenfreude: la alegría escondida cuando a otro le va mal.", "Todos la hemos sentido; casi nadie lo admite."]},
+  {"grafico": "f236_sehnsucht", "nombre": "Sehnsucht", "voz": ["Sehnsucht: un anhelo profundo por algo que no sabes nombrar.", "Es extrañar algo que nunca has tenido."]},
+  {"grafico": "f236_torschluss", "nombre": "Torschlusspanik", "voz": ["Torschlusspanik: el pánico de la puerta que se cierra.", "Las ciudades con muralla cerraban al anochecer: es el miedo a que se te acabe el tiempo."]},
+  {"grafico": "f236_kummerspeck", "nombre": "Kummerspeck", "voz": ["Kummerspeck: grasa de pena.", "Los kilos que subes por comer cuando estás triste."]}
+ ]
+}

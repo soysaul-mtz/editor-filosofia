@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 39.001,
+ "puntos": [
+  {
+   "grafico": "f255_tlamatini",
+   "a": 0.0,
+   "m": 2.957,
+   "b": 6.442,
+   "subs": [
+    [
+     "Tlamatini",
+     0.0
+    ],
+    [
+     "así llamaban al sabio",
+     0.742
+    ],
+    [
+     "«el que sabe algo»",
+     1.772
+    ],
+    [
+     "Era una luz que no echa",
+     2.957
+    ],
+    [
+     "humo y un espejo para que los demás",
+     3.905
+    ],
+    [
+     "se vieran",
+     5.681
+    ]
+   ]
+  },
+  {
+   "grafico": "f255_rostro",
+   "a": 6.555,
+   "m": 9.637,
+   "b": 12.671,
+   "subs": [
+    [
+     "Rostro y corazón",
+     6.555
+    ],
+    [
+     "así decían «persona»",
+     7.62
+    ],
+    [
+     "en náhuatl",
+     8.748
+    ],
+    [
+     "Educar era formar rostros",
+     9.637
+    ],
+    [
+     "sabios y corazones firmes",
+     11.009
+    ]
+   ]
+  },
+  {
+   "grafico": "f255_flor",
+   "a": 12.784,
+   "m": 15.094,
+   "b": 17.942,
+   "subs": [
+    [
+     "Flor y canto",
+     12.784
+    ],
+    [
+     "así llamaban a la poesía",
+     13.682
+    ],
+    [
+     "Para sus sabios",
+     15.094
+    ],
+    [
+     "tal vez era lo único",
+     15.968
+    ],
+    [
+     "verdadero en la tierra",
+     16.943
+    ]
+   ]
+  },
+  {
+   "grafico": "f255_tinta",
+   "a": 18.056,
+   "m": 20.638,
+   "b": 24.21,
+   "subs": [
+    [
+     "La tinta negra y roja",
+     18.056
+    ],
+    [
+     "con ella pintaban los códices",
+     19.182
+    ],
+    [
+     "Decir «tinta negra y roja»",
+     20.638
+    ],
+    [
+     "era decir sabiduría",
+     22.695
+    ]
+   ]
+  },
+  {
+   "grafico": "f255_nepantla",
+   "a": 24.323,
+   "m": 26.41,
+   "b": 31.641,
+   "subs": [
+    [
+     "Nepantla",
+     24.323
+    ],
+    [
+     "quiere decir «en medio»",
+     25.052
+    ],
+    [
+     "Tras la Conquista",
+     26.41
+    ],
+    [
+     "un indígena le dijo a un fraile",
+     27.104
+    ],
+    [
+     "«todavía estamos nepantla»",
+     28.394
+    ],
+    [
+     "ni en lo de antes ni",
+     30.035
+    ],
+    [
+     "en lo nuevo",
+     31.054
+    ]
+   ]
+  },
+  {
+   "grafico": "f255_resbaladiza",
+   "a": 31.754,
+   "m": 37.331,
+   "b": 39.001,
+   "subs": [
+    [
+     "La tierra resbaladiza",
+     31.754
+    ],
+    [
+     "los ancianos enseñaban",
+     33.118
+    ],
+    [
+     "que en la tierra caminas",
+     34.07
+    ],
+    [
+     "por una cresta",
+     34.957
+    ],
+    [
+     "con un abismo de cada lado",
+     35.722
+    ],
+    [
+     "Solo por en medio se vive",
+     37.331
+    ]
+   ]
+  }
+ ]
+}

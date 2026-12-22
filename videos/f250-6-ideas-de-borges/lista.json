@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas de Borges", "que te rompen la cabeza"],
+ "referencia": "",
+ "archivo": "250 - 6 ideas de Borges que te rompen la cabeza.mp4",
+ "dice": {"Aleph": "Álef"},
+ "puntos": [
+  {"grafico": "f250_funes", "nombre": "Funes el memorioso", "voz": ["Funes el memorioso: un joven que recordaba todo, cada hoja de cada árbol.", "Por eso no podía pensar: pensar es olvidar diferencias."]},
+  {"grafico": "f250_babel", "nombre": "La biblioteca de Babel", "voz": ["La biblioteca de Babel: una biblioteca con todos los libros posibles.", "La respuesta a todo está ahí, perdida entre millones sin sentido."]},
+  {"grafico": "f250_aleph", "nombre": "El Aleph", "voz": ["El Aleph: un punto, en el sótano de una casa, donde se ven todos los lugares del mundo a la vez."]},
+  {"grafico": "f250_ruinas", "nombre": "Las ruinas circulares", "voz": ["Las ruinas circulares: un hombre sueña a otro hasta volverlo real.", "Al final descubre que él también es el sueño de alguien."]},
+  {"grafico": "f250_borgesyyo", "nombre": "Borges y yo", "voz": ["Borges y yo: el hombre que vive y el escritor famoso no son el mismo.", "No sé cuál de los dos escribe esta página."]},
+  {"grafico": "f250_noche", "nombre": "Los libros y la noche", "voz": ["Los libros y la noche: lo nombraron director de la Biblioteca Nacional cuando ya estaba casi ciego.", "Él lo llamó ironía: le dieron a la vez los libros y la noche."]}
+ ]
+}

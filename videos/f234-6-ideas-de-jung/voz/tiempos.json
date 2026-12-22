@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 38.096,
+ "puntos": [
+  {
+   "grafico": "f234_sombra",
+   "a": 0.0,
+   "m": 3.239,
+   "b": 6.145,
+   "subs": [
+    [
+     "La sombra",
+     0.0
+    ],
+    [
+     "lo que no aceptas de ti",
+     0.655
+    ],
+    [
+     "no desaparece",
+     1.662
+    ],
+    [
+     "se esconde",
+     2.56
+    ],
+    [
+     "Muchas veces",
+     3.239
+    ],
+    [
+     "lo que más te molesta",
+     4.04
+    ],
+    [
+     "de otros habla de ti",
+     4.796
+    ]
+   ]
+  },
+  {
+   "grafico": "f234_persona",
+   "a": 6.258,
+   "m": 8.821,
+   "b": 11.764,
+   "subs": [
+    [
+     "La persona",
+     6.258
+    ],
+    [
+     "la máscara que usas frente",
+     6.93
+    ],
+    [
+     "a los demás",
+     8.255
+    ],
+    [
+     "El problema empieza cuando crees",
+     8.821
+    ],
+    [
+     "que tú eres la máscara",
+     10.213
+    ]
+   ]
+  },
+  {
+   "grafico": "f234_intro",
+   "a": 11.878,
+   "m": 15.883,
+   "b": 19.202,
+   "subs": [
+    [
+     "Introvertido y extrovertido",
+     11.878
+    ],
+    [
+     "Jung hizo famosas estas",
+     13.622
+    ],
+    [
+     "dos palabras",
+     15.09
+    ],
+    [
+     "Unos dirigen su energía",
+     15.883
+    ],
+    [
+     "hacia adentro y otros",
+     17.088
+    ],
+    [
+     "hacia afuera",
+     18.485
+    ]
+   ]
+  },
+  {
+   "grafico": "f234_colectivo",
+   "a": 19.316,
+   "m": 23.527,
+   "b": 26.777,
+   "subs": [
+    [
+     "Inconsciente colectivo",
+     19.316
+    ],
+    [
+     "debajo de tu memoria",
+     20.611
+    ],
+    [
+     "hay otra que compartes",
+     21.502
+    ],
+    [
+     "con toda la humanidad",
+     22.398
+    ],
+    [
+     "Por eso pueblos que nunca",
+     23.527
+    ],
+    [
+     "se conocieron cuentan",
+     24.587
+    ],
+    [
+     "mitos parecidos",
+     25.584
+    ]
+   ]
+  },
+  {
+   "grafico": "f234_sincronicidad",
+   "a": 26.89,
+   "m": 30.354,
+   "b": 32.48,
+   "subs": [
+    [
+     "Sincronicidad",
+     26.89
+    ],
+    [
+     "una coincidencia que se siente",
+     27.783
+    ],
+    [
+     "con sentido",
+     29.568
+    ],
+    [
+     "Piensas en alguien y en ese",
+     30.354
+    ],
+    [
+     "momento te llama",
+     31.416
+    ]
+   ]
+  },
+  {
+   "grafico": "f234_individuacion",
+   "a": 32.594,
+   "m": 35.972,
+   "b": 38.096,
+   "subs": [
+    [
+     "Individuación",
+     32.594
+    ],
+    [
+     "la tarea de toda la vida",
+     33.6
+    ],
+    [
+     "es llegar a ser tú",
+     34.432
+    ],
+    [
+     "completo",
+     35.325
+    ],
+    [
+     "Juntar lo que muestras",
+     35.972
+    ],
+    [
+     "y lo que escondes",
+     37.021
+    ]
+   ]
+  }
+ ]
+}

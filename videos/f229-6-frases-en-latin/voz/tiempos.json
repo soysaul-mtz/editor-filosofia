@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 37.354,
+ "puntos": [
+  {
+   "grafico": "f229_amorfati",
+   "a": 0.0,
+   "m": 1.898,
+   "b": 6.295,
+   "subs": [
+    [
+     "Amor fati",
+     0.0
+    ],
+    [
+     "amar tu destino",
+     0.788
+    ],
+    [
+     "Nietzsche lo explicó",
+     1.898
+    ],
+    [
+     "así",
+     2.939
+    ],
+    [
+     "no querer que nada sea",
+     3.144
+    ],
+    [
+     "distinto",
+     3.954
+    ],
+    [
+     "ni hacia atrás ni hacia",
+     4.678
+    ],
+    [
+     "adelante",
+     5.773
+    ]
+   ]
+  },
+  {
+   "grafico": "f229_carpediem",
+   "a": 6.408,
+   "m": 8.098,
+   "b": 11.978,
+   "subs": [
+    [
+     "Carpe diem",
+     6.408
+    ],
+    [
+     "aprovecha el día",
+     7.197
+    ],
+    [
+     "Horacio la terminó así",
+     8.098
+    ],
+    [
+     "y confía lo menos posible",
+     9.299
+    ],
+    [
+     "en el mañana",
+     11.144
+    ]
+   ]
+  },
+  {
+   "grafico": "f229_sapereaude",
+   "a": 12.091,
+   "m": 13.982,
+   "b": 17.482,
+   "subs": [
+    [
+     "Sapere aude",
+     12.091
+    ],
+    [
+     "atrévete a saber",
+     12.928
+    ],
+    [
+     "Kant la volvió el lema",
+     13.982
+    ],
+    [
+     "de la Ilustración",
+     15.154
+    ],
+    [
+     "piensa por ti mismo",
+     16.202
+    ]
+   ]
+  },
+  {
+   "grafico": "f229_festina",
+   "a": 17.595,
+   "m": 19.484,
+   "b": 23.119,
+   "subs": [
+    [
+     "Festina lente",
+     17.595
+    ],
+    [
+     "apresúrate despacio",
+     18.44
+    ],
+    [
+     "El emperador Augusto",
+     19.484
+    ],
+    [
+     "la repetía",
+     20.317
+    ],
+    [
+     "avanza sin prisa",
+     20.989
+    ],
+    [
+     "pero sin parar",
+     22.194
+    ]
+   ]
+  },
+  {
+   "grafico": "f229_alea",
+   "a": 23.232,
+   "m": 25.981,
+   "b": 30.441,
+   "subs": [
+    [
+     "Alea iacta est",
+     23.232
+    ],
+    [
+     "la suerte está echada",
+     24.446
+    ],
+    [
+     "Julio César la dijo al cruzar",
+     25.981
+    ],
+    [
+     "el río Rubicón",
+     27.198
+    ],
+    [
+     "cuando decides",
+     28.106
+    ],
+    [
+     "ya no hay vuelta atrás",
+     29.038
+    ]
+   ]
+  },
+  {
+   "grafico": "f229_menssana",
+   "a": 30.554,
+   "m": 33.404,
+   "b": 37.354,
+   "subs": [
+    [
+     "Mens sana in corpore",
+     30.554
+    ],
+    [
+     "sano",
+     31.474
+    ],
+    [
+     "mente sana en cuerpo sano",
+     31.89
+    ],
+    [
+     "Lo escribió el poeta",
+     33.404
+    ],
+    [
+     "Juvenal",
+     34.554
+    ],
+    [
+     "si descuidas uno",
+     35.139
+    ],
+    [
+     "el otro lo paga",
+     36.144
+    ]
+   ]
+  }
+ ]
+}

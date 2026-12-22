@@ -1,0 +1,64 @@
+{
+ "titulo": [
+  "6 preguntas filosóficas",
+  "que no te dejan dormir"
+ ],
+ "referencia": "",
+ "archivo": "238 - 6 preguntas filosóficas que no te dejan dormir.mp4",
+ "dice": {
+  "Leibniz": "Láibnits",
+  "Locke": "Lok",
+  "Molyneux": "Mólinu",
+  "Berkeley": "Bárkli"
+ },
+ "puntos": [
+  {
+   "grafico": "f238_nada",
+   "nombre": "¿Por qué hay algo?",
+   "voz": [
+    "¿Por qué existe algo, en lugar de nada? Se lo preguntó Leibniz.",
+    "Siglos después, nadie la ha podido responder."
+   ]
+  },
+  {
+   "grafico": "f238_rojo",
+   "nombre": "¿Ves el mismo rojo?",
+   "voz": [
+    "¿El rojo que tú ves es el mismo que veo yo? Se lo preguntó Locke.",
+    "Los dos le decimos rojo, pero nadie puede ver por los ojos del otro."
+   ]
+  },
+  {
+   "grafico": "f238_rio",
+   "nombre": "El mismo río",
+   "voz": [
+    "¿Te puedes bañar dos veces en el mismo río? Heráclito decía que no.",
+    "Ni el río ni tú son los mismos."
+   ]
+  },
+  {
+   "grafico": "f238_ciego",
+   "nombre": "El ciego de Molyneux",
+   "voz": [
+    "El ciego de Molyneux: si un ciego de nacimiento recupera la vista, ¿distinguiría una esfera de un cubo sin tocarlos?",
+    "En 2011 lo probaron con niños operados: al principio, no."
+   ]
+  },
+  {
+   "grafico": "f238_arbol",
+   "nombre": "El árbol que cae",
+   "voz": [
+    "Si un árbol cae en el bosque y nadie lo oye, ¿hace ruido?",
+    "Nace de una idea de Berkeley: ser es ser percibido."
+   ]
+  },
+  {
+   "grafico": "f238_tiempo",
+   "nombre": "¿Qué es el tiempo?",
+   "voz": [
+    "¿Qué es el tiempo? San Agustín escribió: si nadie me lo pregunta, lo sé.",
+    "Si quiero explicarlo, ya no lo sé."
+   ]
+  }
+ ]
+}

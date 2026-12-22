@@ -1,0 +1,70 @@
+{
+ "titulo": [
+  "7 palabras que esconden",
+  "una historia"
+ ],
+ "referencia": "",
+ "archivo": "248 - 7 palabras que esconden una historia.mp4",
+ "dice": {
+  "salarium": "salárium",
+  "calculus": "cálculus"
+ },
+ "puntos": [
+  {
+   "grafico": "f248_salario",
+   "nombre": "Salario",
+   "voz": [
+    "Salario: viene del latín salarium, que viene de sal.",
+    "La sal valía tanto que le dio nombre a la paga."
+   ]
+  },
+  {
+   "grafico": "f248_companero",
+   "nombre": "Compañero",
+   "voz": [
+    "Compañero: viene de con y pan.",
+    "Es aquel con quien compartes el pan en la mesa."
+   ]
+  },
+  {
+   "grafico": "f248_musculo",
+   "nombre": "Músculo",
+   "voz": [
+    "Músculo: en latín significaba ratoncito.",
+    "Al moverse bajo la piel, parecía un ratoncito corriendo."
+   ]
+  },
+  {
+   "grafico": "f248_calculo",
+   "nombre": "Cálculo",
+   "voz": [
+    "Cálculo: viene de calculus, que era una piedrita.",
+    "Con piedritas así se aprendía a contar."
+   ]
+  },
+  {
+   "grafico": "f248_hipocrita",
+   "nombre": "Hipócrita",
+   "voz": [
+    "Hipócrita: en griego era el actor de teatro.",
+    "El que se pone una máscara y finge ser otro."
+   ]
+  },
+  {
+   "grafico": "f248_planeta",
+   "nombre": "Planeta",
+   "voz": [
+    "Planeta: en griego significa errante.",
+    "Eran las pocas estrellas que se movían por el cielo, como si anduvieran perdidas."
+   ]
+  },
+  {
+   "grafico": "f248_mentor",
+   "nombre": "Mentor",
+   "voz": [
+    "Mentor: en la Odisea, Ulises dejó a su hijo al cuidado de su amigo Mentor.",
+    "Su nombre se volvió sinónimo de guía."
+   ]
+  }
+ ]
+}

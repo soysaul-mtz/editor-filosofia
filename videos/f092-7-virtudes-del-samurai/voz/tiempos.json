@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 38.838,
+ "puntos": [
+  {
+   "grafico": "f092_hueso",
+   "a": 0.0,
+   "m": 4.62,
+   "b": 7.956,
+   "subs": [
+    [
+     "Rectitud",
+     0.0
+    ],
+    [
+     "el bushidō",
+     0.614
+    ],
+    [
+     "el código samurái",
+     1.394
+    ],
+    [
+     "la llamaba el hueso que te sostiene",
+     2.498
+    ],
+    [
+     "de pie",
+     4.141
+    ],
+    [
+     "Sin ella",
+     4.62
+    ],
+    [
+     "ni el talento ni el estudio",
+     5.211
+    ],
+    [
+     "hacen a un samurái",
+     6.744
+    ]
+   ]
+  },
+  {
+   "grafico": "f092_valor",
+   "a": 8.069,
+   "m": 11.339,
+   "b": 13.916,
+   "subs": [
+    [
+     "Valor",
+     8.069
+    ],
+    [
+     "ver lo que es justo y no hacerlo",
+     8.55
+    ],
+    [
+     "es falta de valor",
+     10.005
+    ],
+    [
+     "Lo dijo Confucio",
+     11.339
+    ],
+    [
+     "y el samurái lo hizo regla",
+     12.445
+    ]
+   ]
+  },
+  {
+   "grafico": "f092_compasion",
+   "a": 14.029,
+   "m": 17.555,
+   "b": 19.476,
+   "subs": [
+    [
+     "Compasión",
+     14.029
+    ],
+    [
+     "al más fuerte se le exigía",
+     14.973
+    ],
+    [
+     "ser el más compasivo",
+     16.221
+    ],
+    [
+     "La llamaban la ternura",
+     17.555
+    ],
+    [
+     "del guerrero",
+     18.733
+    ]
+   ]
+  },
+  {
+   "grafico": "f092_sombrilla",
+   "a": 19.59,
+   "m": 24.196,
+   "b": 24.196,
+   "subs": [
+    [
+     "Cortesía",
+     19.59
+    ],
+    [
+     "si tú no traías sombrilla",
+     20.282
+    ],
+    [
+     "el samurái cerraba la suya",
+     21.494
+    ],
+    [
+     "para quedarse al sol contigo",
+     22.732
+    ]
+   ]
+  },
+  {
+   "grafico": "f092_palabra",
+   "a": 24.309,
+   "m": 27.22,
+   "b": 29.099,
+   "subs": [
+    [
+     "Sinceridad",
+     24.309
+    ],
+    [
+     "el samurái no necesitaba",
+     25.053
+    ],
+    [
+     "firmar nada",
+     26.302
+    ],
+    [
+     "Bastaba decir «palabra",
+     27.22
+    ],
+    [
+     "de samurái»",
+     28.369
+    ]
+   ]
+  },
+  {
+   "grafico": "f092_arbol",
+   "a": 29.212,
+   "m": 31.965,
+   "b": 33.645,
+   "subs": [
+    [
+     "Honor",
+     29.212
+    ],
+    [
+     "decían que la deshonra",
+     29.649
+    ],
+    [
+     "es como la herida en un árbol",
+     30.612
+    ],
+    [
+     "El tiempo no la borra",
+     31.965
+    ],
+    [
+     "la agranda",
+     32.91
+    ]
+   ]
+  },
+  {
+   "grafico": "f092_calma",
+   "a": 33.758,
+   "m": 36.665,
+   "b": 38.838,
+   "subs": [
+    [
+     "Dominio de sí",
+     33.758
+    ],
+    [
+     "no mostraba en la cara",
+     34.647
+    ],
+    [
+     "ni el enojo ni la alegría",
+     35.425
+    ],
+    [
+     "Sentía todo",
+     36.665
+    ],
+    [
+     "pero no lo mandaba lo que sentía",
+     37.357
+    ]
+   ]
+  }
+ ]
+}

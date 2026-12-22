@@ -1,0 +1,9 @@
+node_modules/
+.navegador/
+.venv/
+__pycache__/
+.DS_Store
+videos/*/salida/
+videos/*/voz/voz_final.wav
+referencias/*/ref.*
+referencias/*/audio.wav

@@ -1,0 +1,14 @@
+{
+ "titulo": ["Las 6 leyes de la felicidad", "que NO conoces"],
+ "referencia": "",
+ "archivo": "167 - Las 6 leyes de la felicidad que NO conoces.mp4",
+ "dice": {"Harvard": "Járvard"},
+ "puntos": [
+  {"grafico": "f167_adaptacion", "nombre": "Adaptación hedónica", "voz": ["Adaptación hedónica: lo nuevo te emociona, pero en unos meses se vuelve normal y regresas a como estabas."]},
+  {"grafico": "f167_gratitud", "nombre": "Efecto de la gratitud", "voz": ["Efecto de la gratitud: en un estudio, quienes anotaban cada semana cosas por agradecer se sentían mejor con su vida."]},
+  {"grafico": "f167_bronce", "nombre": "Bronce contra plata", "voz": ["Bronce contra plata: en las Olimpiadas, los de bronce se ven más felices que los de plata.", "El de plata piensa en el oro; el de bronce, en que casi se queda sin nada."]},
+  {"grafico": "f167_flujo", "nombre": "Estado de flujo", "voz": ["Estado de flujo: eres más feliz cuando un reto está justo a tu medida y se te olvida la hora."]},
+  {"grafico": "f167_dar", "nombre": "Gastar en otros", "voz": ["Gastar en otros: en un experimento, quien gastaba un dinero en alguien más acababa el día más feliz que quien lo gastaba en sí mismo."]},
+  {"grafico": "f167_harvard", "nombre": "El estudio de Harvard", "voz": ["El estudio de Harvard: sigue a cientos de personas desde 1938.", "Lo que más predice una vida feliz y sana son las buenas relaciones."]}
+ ]
+}

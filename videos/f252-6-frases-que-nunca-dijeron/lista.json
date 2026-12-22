@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 frases famosas",
+  "que nunca dijeron"
+ ],
+ "referencia": "",
+ "archivo": "252 - 6 frases famosas que nunca dijeron.mp4",
+ "dice": {
+  "Evelyn Hall": "Évelin Jol",
+  "Leon Megginson": "León Méguinson",
+  "Voltaire": "Voltér",
+  "Rousseau": "Rusó"
+ },
+ "puntos": [
+  {
+   "grafico": "f252_voltaire",
+   "nombre": "Voltaire",
+   "voz": [
+    "Voltaire: «Defenderé hasta la muerte tu derecho a decirlo» no es suya.",
+    "La escribió Evelyn Hall en 1906, para resumir lo que él pensaba."
+   ]
+  },
+  {
+   "grafico": "f252_cervantes",
+   "nombre": "Cervantes",
+   "voz": [
+    "Cervantes: «Ladran, Sancho, señal que cabalgamos» no aparece en ninguna página del Quijote."
+   ]
+  },
+  {
+   "grafico": "f252_antonieta",
+   "nombre": "María Antonieta",
+   "voz": [
+    "María Antonieta: «Que coman pasteles» lo contó Rousseau de «una gran princesa».",
+    "Ella era una niña y todavía vivía en Austria."
+   ]
+  },
+  {
+   "grafico": "f252_maquiavelo",
+   "nombre": "Maquiavelo",
+   "voz": [
+    "Maquiavelo: «El fin justifica los medios» no está en El príncipe.",
+    "Lo más cercano: en los príncipes, se mira el resultado."
+   ]
+  },
+  {
+   "grafico": "f252_darwin",
+   "nombre": "Darwin",
+   "voz": [
+    "Darwin: «No sobrevive el más fuerte, sino el que mejor se adapta».",
+    "Es de un profesor, Leon Megginson, en 1963."
+   ]
+  },
+  {
+   "grafico": "f252_einstein",
+   "nombre": "Einstein",
+   "voz": [
+    "Einstein: «Locura es hacer lo mismo y esperar resultados distintos».",
+    "Aparece en los años 80, cuando él llevaba casi 30 años muerto."
+   ]
+  }
+ ]
+}

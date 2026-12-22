@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 35.491,
+ "puntos": [
+  {
+   "grafico": "f176_cambio",
+   "a": 0.0,
+   "m": 4.356,
+   "b": 5.507,
+   "subs": [
+    [
+     "Ceguera al cambio",
+     0.0
+    ],
+    [
+     "mientras alguien daba",
+     0.824
+    ],
+    [
+     "una dirección",
+     1.481
+    ],
+    [
+     "pasó una puerta y cambiaron",
+     2.187
+    ],
+    [
+     "a quien preguntaba",
+     3.425
+    ],
+    [
+     "La mitad no lo notó",
+     4.356
+    ]
+   ]
+  },
+  {
+   "grafico": "f176_coctel",
+   "a": 5.62,
+   "m": 11.131,
+   "b": 12.902,
+   "subs": [
+    [
+     "Efecto cóctel",
+     5.62
+    ],
+    [
+     "en una fiesta con ruido",
+     6.814
+    ],
+    [
+     "sigues una sola plática",
+     7.712
+    ],
+    [
+     "pero si alguien dice",
+     8.708
+    ],
+    [
+     "tu nombre",
+     9.771
+    ],
+    [
+     "puedes oírlo",
+     10.329
+    ],
+    [
+     "Tu mente vigilaba lo que no escuchabas",
+     11.131
+    ]
+   ]
+  },
+  {
+   "grafico": "f176_divaga",
+   "a": 13.015,
+   "m": 16.599,
+   "b": 18.092,
+   "subs": [
+    [
+     "Mente que divaga",
+     13.015
+    ],
+    [
+     "casi la mitad del tiempo",
+     13.954
+    ],
+    [
+     "estás pensando en otra cosa",
+     15.114
+    ],
+    [
+     "Y eso te hace menos feliz",
+     16.599
+    ]
+   ]
+  },
+  {
+   "grafico": "f176_multitarea",
+   "a": 18.205,
+   "m": 24.877,
+   "b": 24.877,
+   "subs": [
+    [
+     "El mito de la multitarea",
+     18.205
+    ],
+    [
+     "tu mente no atiende dos",
+     19.625
+    ],
+    [
+     "cosas difíciles a la vez",
+     20.632
+    ],
+    [
+     "brinca de una a otra",
+     22.028
+    ],
+    [
+     "y en cada brinco pierde tiempo",
+     23.012
+    ]
+   ]
+  },
+  {
+   "grafico": "f176_frecuencia",
+   "a": 24.99,
+   "m": 29.036,
+   "b": 30.877,
+   "subs": [
+    [
+     "Ilusión de frecuencia",
+     24.99
+    ],
+    [
+     "te compras un coche y de pronto",
+     26.423
+    ],
+    [
+     "lo ves en todas partes",
+     27.793
+    ],
+    [
+     "No hay más",
+     29.036
+    ],
+    [
+     "ahora te fijas",
+     29.759
+    ]
+   ]
+  },
+  {
+   "grafico": "f176_arma",
+   "a": 30.99,
+   "m": 35.491,
+   "b": 35.491,
+   "subs": [
+    [
+     "Foco en el arma",
+     30.99
+    ],
+    [
+     "en un asalto",
+     31.805
+    ],
+    [
+     "los testigos miran la pistola",
+     32.436
+    ],
+    [
+     "y después no recuerdan",
+     33.822
+    ],
+    [
+     "bien la cara",
+     34.871
+    ]
+   ]
+  }
+ ]
+}

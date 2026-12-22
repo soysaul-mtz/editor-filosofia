@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 lecciones de la naturaleza",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "027 - 6 lecciones de la naturaleza que NO conoces.mp4",
+ "dice": {
+  "Yellowstone": "Yélouston",
+  "Frisch": "Frish"
+ },
+ "puntos": [
+  {
+   "grafico": "f027_lobos",
+   "nombre": "Los lobos de Yellowstone",
+   "voz": [
+    "Los lobos de Yellowstone: en 1995 volvieron los lobos, los ciervos dejaron de comerse las orillas y volvieron los árboles.",
+    "Un cambio lo movió todo."
+   ]
+  },
+  {
+   "grafico": "f027_hormiguero",
+   "nombre": "El hormiguero",
+   "voz": [
+    "El hormiguero: la reina no da órdenes y ninguna hormiga conoce el plan.",
+    "Juntas piensan como una mente."
+   ]
+  },
+  {
+   "grafico": "f027_pulpo",
+   "nombre": "El pulpo",
+   "voz": [
+    "El pulpo: dos tercios de sus neuronas están en sus brazos.",
+    "Cada brazo explora por su cuenta."
+   ]
+  },
+  {
+   "grafico": "f027_moho",
+   "nombre": "El moho y los trenes",
+   "voz": [
+    "El moho y los trenes: un moho sin cerebro, entre avena puesta como el mapa de Tokio, tejió una red casi igual a sus trenes."
+   ]
+  },
+  {
+   "grafico": "f027_abejas",
+   "nombre": "La danza de las abejas",
+   "voz": [
+    "La danza de las abejas: bailando, una abeja les dice a las demás dónde están las flores.",
+    "Von Frisch ganó el Nobel por descifrarla."
+   ]
+  },
+  {
+   "grafico": "f027_medusa",
+   "nombre": "La medusa inmortal",
+   "voz": [
+    "La medusa inmortal: herida o vieja, puede volver a ser joven.",
+    "¿Y si tú pudieras empezar de nuevo?"
+   ]
+  }
+ ]
+}

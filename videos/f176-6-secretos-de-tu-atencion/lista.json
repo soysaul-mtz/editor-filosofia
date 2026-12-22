@@ -1,0 +1,57 @@
+{
+ "titulo": [
+  "6 secretos de tu atención",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "176 - 6 secretos de tu atención que NO conoces.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f176_cambio",
+   "nombre": "Ceguera al cambio",
+   "voz": [
+    "Ceguera al cambio: mientras alguien daba una dirección, pasó una puerta y cambiaron a quien preguntaba.",
+    "La mitad no lo notó."
+   ]
+  },
+  {
+   "grafico": "f176_coctel",
+   "nombre": "Efecto cóctel",
+   "voz": [
+    "Efecto cóctel: en una fiesta con ruido sigues una sola plática, pero si alguien dice tu nombre, puedes oírlo.",
+    "Tu mente vigilaba lo que no escuchabas."
+   ]
+  },
+  {
+   "grafico": "f176_divaga",
+   "nombre": "Mente que divaga",
+   "voz": [
+    "Mente que divaga: casi la mitad del tiempo estás pensando en otra cosa.",
+    "Y eso te hace menos feliz."
+   ]
+  },
+  {
+   "grafico": "f176_multitarea",
+   "nombre": "El mito de la multitarea",
+   "voz": [
+    "El mito de la multitarea: tu mente no atiende dos cosas difíciles a la vez; brinca de una a otra y en cada brinco pierde tiempo."
+   ]
+  },
+  {
+   "grafico": "f176_frecuencia",
+   "nombre": "Ilusión de frecuencia",
+   "voz": [
+    "Ilusión de frecuencia: te compras un coche y de pronto lo ves en todas partes.",
+    "No hay más: ahora te fijas."
+   ]
+  },
+  {
+   "grafico": "f176_arma",
+   "nombre": "Foco en el arma",
+   "voz": [
+    "Foco en el arma: en un asalto, los testigos miran la pistola y después no recuerdan bien la cara."
+   ]
+  }
+ ]
+}

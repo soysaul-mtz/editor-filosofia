@@ -1,0 +1,178 @@
+{
+ "boceto": false,
+ "voz_s": 37.856,
+ "puntos": [
+  {
+   "grafico": "f004_tranvia",
+   "a": 0.0,
+   "m": 5.577,
+   "b": 6.274,
+   "subs": [
+    [
+     "El dilema del tranvía",
+     0.0
+    ],
+    [
+     "un tranvía va a atropellar",
+     1.182
+    ],
+    [
+     "a cinco personas",
+     2.19
+    ],
+    [
+     "si jalas una palanca",
+     3.049
+    ],
+    [
+     "se desvía y mata a una",
+     4.002
+    ],
+    [
+     "¿La jalas?",
+     5.577
+    ]
+   ]
+  },
+  {
+   "grafico": "f004_velo",
+   "a": 6.387,
+   "m": 11.38,
+   "b": 13.139,
+   "subs": [
+    [
+     "El velo de la ignorancia",
+     6.387
+    ],
+    [
+     "haz las reglas de la sociedad",
+     7.691
+    ],
+    [
+     "sin saber si vas a nacer",
+     9.285
+    ],
+    [
+     "rico o pobre",
+     10.359
+    ],
+    [
+     "Así descubres qué es justo",
+     11.38
+    ]
+   ]
+  },
+  {
+   "grafico": "f004_giges",
+   "a": 13.253,
+   "m": 16.046,
+   "b": 18.357,
+   "subs": [
+    [
+     "El anillo de Giges",
+     13.253
+    ],
+    [
+     "un anillo te vuelve invisible",
+     14.54
+    ],
+    [
+     "Si nadie te viera nunca",
+     16.046
+    ],
+    [
+     "¿seguirías siendo honesto?",
+     17.045
+    ]
+   ]
+  },
+  {
+   "grafico": "f004_nino",
+   "a": 18.47,
+   "m": 22.964,
+   "b": 25.825,
+   "subs": [
+    [
+     "El niño que se ahoga",
+     18.47
+    ],
+    [
+     "salvarías a un niño en un estanque",
+     19.701
+    ],
+    [
+     "aunque se arruinen tus zapatos",
+     21.377
+    ],
+    [
+     "Peter Singer pregunta",
+     22.964
+    ],
+    [
+     "por qué no ayudas igual",
+     23.862
+    ],
+    [
+     "a quien está lejos",
+     24.782
+    ]
+   ]
+  },
+  {
+   "grafico": "f004_heinz",
+   "a": 25.938,
+   "m": 30.295,
+   "b": 31.208,
+   "subs": [
+    [
+     "El dilema de Heinz",
+     25.938
+    ],
+    [
+     "su esposa se está muriendo",
+     27.218
+    ],
+    [
+     "y él no puede pagar la medicina",
+     28.763
+    ],
+    [
+     "¿Está bien que la robe?",
+     30.295
+    ]
+   ]
+  },
+  {
+   "grafico": "f004_prisionero",
+   "a": 31.322,
+   "m": 34.723,
+   "b": 37.856,
+   "subs": [
+    [
+     "El dilema del prisionero",
+     31.322
+    ],
+    [
+     "dos detenidos pueden",
+     32.687
+    ],
+    [
+     "callar o delatar al otro",
+     33.531
+    ],
+    [
+     "Si cada uno piensa solo",
+     34.723
+    ],
+    [
+     "en sí mismo",
+     35.763
+    ],
+    [
+     "los dos terminan peor",
+     36.478
+    ]
+   ]
+  }
+ ]
+}

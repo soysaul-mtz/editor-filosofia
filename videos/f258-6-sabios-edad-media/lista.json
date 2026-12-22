@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "6 sabios de la Edad Media",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "258 - 6 sabios de la Edad Media que NO conoces.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f258_peras",
+   "nombre": "Las peras de Agustín",
+   "voz": [
+    "Las peras de Agustín: de joven robó peras que ni se comió; se las tiró a los cerdos.",
+    "Le gustaba hacer lo prohibido."
+   ]
+  },
+  {
+   "grafico": "f258_volante",
+   "nombre": "El hombre volante",
+   "voz": [
+    "El hombre volante: Avicena imaginó a un hombre flotando, con los ojos tapados y sin tocar nada.",
+    "Aun sin sentir su cuerpo, sabría que existe."
+   ]
+  },
+  {
+   "grafico": "f258_comentador",
+   "nombre": "El Comentador",
+   "voz": [
+    "El Comentador: así llamaban en Europa a Averroes, por explicar a Aristóteles.",
+    "Para él, la verdad no contradice a la verdad."
+   ]
+  },
+  {
+   "grafico": "f258_escalera",
+   "nombre": "La escalera de Maimónides",
+   "voz": [
+    "La escalera de Maimónides: ocho grados de ayudar.",
+    "El más alto es ayudar a alguien a valerse por sí mismo."
+   ]
+  },
+  {
+   "grafico": "f258_sino",
+   "nombre": "Sí y no",
+   "voz": [
+    "Sí y no: Abelardo mostró dónde se contradecían los sabios.",
+    "Dudando llegamos a preguntar; preguntando, a la verdad."
+   ]
+  },
+  {
+   "grafico": "f258_buey",
+   "nombre": "El buey mudo",
+   "voz": [
+    "El buey mudo: así le decían a Tomás de Aquino, porque casi no hablaba.",
+    "Su maestro dijo: sus mugidos se oirán en el mundo entero."
+   ]
+  }
+ ]
+}

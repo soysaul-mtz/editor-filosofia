@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 36.957,
+ "puntos": [
+  {
+   "grafico": "f157_milgram",
+   "a": 0.0,
+   "m": 5.525,
+   "b": 7.916,
+   "subs": [
+    [
+     "Experimento de Milgram",
+     0.0
+    ],
+    [
+     "casi dos de cada tres",
+     1.118
+    ],
+    [
+     "personas dieron la descarga",
+     1.995
+    ],
+    [
+     "más fuerte solo porque",
+     3.047
+    ],
+    [
+     "una autoridad se lo pidió",
+     4.045
+    ],
+    [
+     "Las descargas eran falsas",
+     5.525
+    ],
+    [
+     "la obediencia, no",
+     6.808
+    ]
+   ]
+  },
+  {
+   "grafico": "f157_asch",
+   "a": 8.029,
+   "m": 14.212,
+   "b": 14.212,
+   "subs": [
+    [
+     "Experimento de Asch",
+     8.029
+    ],
+    [
+     "unos actores elegían",
+     9.057
+    ],
+    [
+     "a propósito la línea",
+     9.845
+    ],
+    [
+     "equivocada",
+     10.699
+    ],
+    [
+     "y tres de cada cuatro",
+     11.271
+    ],
+    [
+     "personas los siguieron",
+     12.257
+    ],
+    [
+     "al menos una vez",
+     13.275
+    ]
+   ]
+  },
+  {
+   "grafico": "f157_malvavisco",
+   "a": 14.325,
+   "m": 19.179,
+   "b": 21.167,
+   "subs": [
+    [
+     "Prueba del malvavisco",
+     14.325
+    ],
+    [
+     "a unos niños les prometían",
+     15.64
+    ],
+    [
+     "dos malvaviscos si aguantaban",
+     16.768
+    ],
+    [
+     "sin comerse el primero",
+     18.152
+    ],
+    [
+     "Algunos se tapaban los ojos",
+     19.179
+    ],
+    [
+     "para resistir",
+     20.34
+    ]
+   ]
+  },
+  {
+   "grafico": "f157_harlow",
+   "a": 21.28,
+   "m": 26.245,
+   "b": 26.245,
+   "subs": [
+    [
+     "Monos de Harlow",
+     21.28
+    ],
+    [
+     "las crías preferían una mamá",
+     22.601
+    ],
+    [
+     "de trapo suave a una de alambre",
+     23.784
+    ],
+    [
+     "que les daba leche",
+     25.369
+    ]
+   ]
+  },
+  {
+   "grafico": "f157_gorila",
+   "a": 26.358,
+   "m": 31.084,
+   "b": 31.084,
+   "subs": [
+    [
+     "Gorila invisible",
+     26.358
+    ],
+    [
+     "contando pases de balón",
+     27.238
+    ],
+    [
+     "la mitad no vio a alguien",
+     28.439
+    ],
+    [
+     "disfrazado de gorila",
+     29.37
+    ],
+    [
+     "cruzar en medio",
+     30.247
+    ]
+   ]
+  },
+  {
+   "grafico": "f157_samaritano",
+   "a": 31.197,
+   "m": 36.957,
+   "b": 36.957,
+   "subs": [
+    [
+     "El buen samaritano",
+     31.197
+    ],
+    [
+     "estudiantes con prisa",
+     32.286
+    ],
+    [
+     "por dar una plática sobre",
+     33.163
+    ],
+    [
+     "ayudar al prójimo pasaron",
+     34.094
+    ],
+    [
+     "de largo junto a un hombre tirado",
+     35.187
+    ]
+   ]
+  }
+ ]
+}

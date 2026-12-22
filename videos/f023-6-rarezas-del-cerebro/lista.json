@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 rarezas de tu cerebro",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "023 - 6 rarezas de tu cerebro que NO conoces.mp4",
+ "dice": {
+  "Stratton": "Strátton"
+ },
+ "puntos": [
+  {
+   "grafico": "f023_placebo",
+   "nombre": "El efecto placebo",
+   "voz": [
+    "El efecto placebo: una pastilla de azúcar te alivia si crees que es medicina.",
+    "¿Te curó la pastilla o tu mente?"
+   ]
+  },
+  {
+   "grafico": "f023_fantasma",
+   "nombre": "El miembro fantasma",
+   "voz": [
+    "El miembro fantasma: muchos que perdieron un brazo lo siguen sintiendo, y hasta les duele.",
+    "¿Dónde está lo que sienten?"
+   ]
+  },
+  {
+   "grafico": "f023_puntociego",
+   "nombre": "El hueco en tu ojo",
+   "voz": [
+    "El hueco en tu ojo: cada ojo tiene un punto que no ve, y tu cerebro lo rellena.",
+    "Parte de lo que ves lo pone tu cerebro."
+   ]
+  },
+  {
+   "grafico": "f023_cosquillas",
+   "nombre": "Las cosquillas",
+   "voz": [
+    "Las cosquillas: no puedes hacértelas tú, porque tu cerebro ya sabe qué vas a hacer.",
+    "Solo te sorprende lo que no esperas."
+   ]
+  },
+  {
+   "grafico": "f023_espejo",
+   "nombre": "Tus ojos en el espejo",
+   "voz": [
+    "Tus ojos en el espejo: mira un ojo y luego el otro, y nunca los verás moverse.",
+    "Tu cerebro borra esos instantes."
+   ]
+  },
+  {
+   "grafico": "f023_stratton",
+   "nombre": "Los lentes de Stratton",
+   "voz": [
+    "Los lentes de Stratton: un psicólogo usó lentes que volteaban el mundo de cabeza.",
+    "En unos días su cerebro se acostumbró."
+   ]
+  }
+ ]
+}

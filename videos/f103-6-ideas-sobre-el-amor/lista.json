@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas sobre el amor", "que NO conoces"],
+ "referencia": "",
+ "archivo": "103 - 6 ideas sobre el amor que NO conoces.mp4",
+ "dice": {"Stendhal": "Estendal", "Saint-Exupéry": "Sent Exuperí", "Rilke": "Rílke", "Russell": "Rásel", "Gasset": "Gasét"},
+ "puntos": [
+  {"grafico": "f103_cristal", "nombre": "La cristalización", "voz": ["La cristalización: Stendhal contó que una rama seca, echada en una mina de sal, sale cubierta de cristales.", "Así llenas de brillos a quien amas."]},
+  {"grafico": "f103_atencion", "nombre": "Cosa de atención", "voz": ["Cosa de atención: para Ortega y Gasset, enamorarse es fijar la atención en una sola persona,", "hasta que lo demás desaparece."]},
+  {"grafico": "f103_direccion", "nombre": "La misma dirección", "voz": ["La misma dirección: Saint-Exupéry escribió que amar no es mirarse el uno al otro,", "sino mirar juntos en la misma dirección."]},
+  {"grafico": "f103_soledades", "nombre": "Dos soledades", "voz": ["Dos soledades: para Rilke, el amor son dos soledades que se cuidan, se tocan y se saludan."]},
+  {"grafico": "f103_amable", "nombre": "Para ser amado", "voz": ["Para ser amado: Ovidio lo escribió hace dos mil años:", "si quieres que te amen, sé amable."]},
+  {"grafico": "f103_cautela", "nombre": "Cuidarte de más", "voz": ["Cuidarte de más: Bertrand Russell escribió que la cautela en el amor es quizá lo más fatal para la felicidad."]}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "titulo": ["7 locuras de Diógenes", "que NO conoces"],
+ "referencia": "",
+ "archivo": "084 - 7 locuras de Diógenes que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "f084_sol", "nombre": "Quítate de mi sol", "voz": ["Quítate de mi sol: Alejandro Magno le ofreció lo que quisiera.", "Diógenes le pidió que se moviera, porque le tapaba el sol."]},
+  {"grafico": "f084_lampara", "nombre": "La lámpara", "voz": ["La lámpara: caminaba de día con una lámpara encendida.", "Decía que andaba buscando un hombre."]},
+  {"grafico": "f084_vaso", "nombre": "El vaso", "voz": ["El vaso: vio a un niño beber agua con las manos y tiró su único vaso.", "Un niño me ganó en sencillez, dijo."]},
+  {"grafico": "f084_pollo", "nombre": "El hombre de Platón", "voz": ["El hombre de Platón: Platón dijo que el hombre era un bípedo sin plumas.", "Diógenes desplumó un pollo y lo llevó a su escuela."]},
+  {"grafico": "f084_mundo", "nombre": "Ciudadano del mundo", "voz": ["Ciudadano del mundo: le preguntaron de dónde era y contestó que del mundo."]},
+  {"grafico": "f084_estatua", "nombre": "Pedirle a una estatua", "voz": ["Pedirle a una estatua: le pedía limosna a las estatuas.", "Así se entrenaba para que le dijeran que no."]},
+  {"grafico": "f084_amo", "nombre": "Véndeme a ese", "voz": ["Véndeme a ese: lo iban a vender como esclavo.", "Señaló a un rico y dijo: véndanme a ese, que necesita un amo."]}
+ ]
+}

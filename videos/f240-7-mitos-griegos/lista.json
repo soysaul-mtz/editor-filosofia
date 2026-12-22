@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 mitos griegos", "que explican tu mente"],
+ "referencia": "",
+ "archivo": "240 - 7 mitos griegos que explican tu mente.mp4",
+ "dice": {"Procusto": "Procústo", "Tántalo": "Tántalo"},
+ "puntos": [
+  {"grafico": "f240_narciso", "nombre": "Narciso", "voz": ["Narciso: se enamoró de su reflejo en el agua y no pudo dejar de mirarlo.", "Quien solo se mira a sí mismo, se queda solo."]},
+  {"grafico": "f240_icaro", "nombre": "Ícaro", "voz": ["Ícaro: con alas de cera voló tan cerca del sol que se derritieron.", "La ambición sin medida te tumba."]},
+  {"grafico": "f240_pandora", "nombre": "La caja de Pandora", "voz": ["La caja de Pandora: al abrirla salieron todos los males del mundo.", "Pero adentro se quedó la esperanza."]},
+  {"grafico": "f240_tantalo", "nombre": "Tántalo", "voz": ["Tántalo: el agua y la fruta se alejaban cada vez que quería tomarlas.", "Así se siente desear siempre lo que falta."]},
+  {"grafico": "f240_midas", "nombre": "El rey Midas", "voz": ["El rey Midas: todo lo que tocaba se volvía oro, hasta la comida.", "Lo que más deseas puede ser tu castigo."]},
+  {"grafico": "f240_casandra", "nombre": "Casandra", "voz": ["Casandra: veía el futuro, pero nadie le creía.", "Tener razón no basta si nadie te escucha."]},
+  {"grafico": "f240_procusto", "nombre": "El lecho de Procusto", "voz": ["El lecho de Procusto: estiraba o cortaba a sus huéspedes para que cupieran en su cama.", "Como tú cuando fuerzas la realidad para que quepa en tus ideas."]}
+ ]
+}

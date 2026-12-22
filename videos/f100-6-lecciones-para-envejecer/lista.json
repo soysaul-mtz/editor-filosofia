@@ -1,0 +1,58 @@
+{
+ "titulo": [
+  "6 lecciones de filósofos",
+  "para envejecer bien"
+ ],
+ "referencia": "",
+ "archivo": "100 - 6 lecciones de filósofos para envejecer bien.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f100_timon",
+   "nombre": "El timonel",
+   "voz": [
+    "El timonel: según Cicerón, el viejo ya no trepa al mástil, pero lleva el timón.",
+    "Vale por su juicio, no por su fuerza."
+   ]
+  },
+  {
+   "grafico": "f100_arboles",
+   "nombre": "Planta árboles",
+   "voz": [
+    "Planta árboles: Cicerón cita al campesino viejo que siembra árboles para otra generación.",
+    "No los verá crecer, y aun así los planta."
+   ]
+  },
+  {
+   "grafico": "f100_aprender",
+   "nombre": "Aprende de viejo",
+   "voz": [
+    "Aprende de viejo: Catón aprendió griego ya anciano, y Sócrates, a tocar la lira.",
+    "La mente se conserva si no dejas de estudiar."
+   ]
+  },
+  {
+   "grafico": "f100_fruta",
+   "nombre": "La fruta madura",
+   "voz": [
+    "La fruta madura: la fruta verde hay que arrancarla; la madura cae sola.",
+    "Así veía Cicerón la muerte en la vejez."
+   ]
+  },
+  {
+   "grafico": "f100_abraza",
+   "nombre": "Abraza tu vejez",
+   "voz": [
+    "Abraza tu vejez: Séneca reencontró, ya viejo, a su amigo de juegos de niño, y escribió: abracemos la vejez.",
+    "Está llena de placer si la sabes usar."
+   ]
+  },
+  {
+   "grafico": "f100_caracter",
+   "nombre": "El carácter, no la edad",
+   "voz": [
+    "El carácter, no la edad: en La República, el viejo Céfalo dice que a quien es sereno los años apenas le pesan."
+   ]
+  }
+ ]
+}

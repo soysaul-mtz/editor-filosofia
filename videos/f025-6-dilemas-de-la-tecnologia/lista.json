@@ -1,0 +1,65 @@
+{
+ "titulo": [
+  "6 dilemas de la tecnología",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "025 - 6 dilemas de la tecnología que NO conoces.mp4",
+ "dice": {
+  "Turing": "Túring",
+  "Asimov": "Asímov",
+  "Collingridge": "Cólinrich",
+  "Amara": "Amára",
+  "Bentham": "Béntam"
+ },
+ "puntos": [
+  {
+   "grafico": "f025_turing",
+   "nombre": "La prueba de Turing",
+   "voz": [
+    "La prueba de Turing: platicas por escrito con alguien sin saber si es persona o máquina.",
+    "Si no lo distingues, ¿la máquina piensa?"
+   ]
+  },
+  {
+   "grafico": "f025_valle",
+   "nombre": "El valle inquietante",
+   "voz": [
+    "El valle inquietante: un robot casi, pero no del todo, humano nos da escalofríos.",
+    "Lo casi igual asusta más que lo distinto."
+   ]
+  },
+  {
+   "grafico": "f025_asimov",
+   "nombre": "Las leyes de Asimov",
+   "voz": [
+    "Las leyes de Asimov: un robot no daña a un humano, obedece y se protege.",
+    "Sus cuentos muestran cómo fallan."
+   ]
+  },
+  {
+   "grafico": "f025_panoptico",
+   "nombre": "El panóptico",
+   "voz": [
+    "El panóptico: Bentham imaginó una cárcel donde un guardia ve a todos sin ser visto.",
+    "Así se portan bien aunque nadie mire."
+   ]
+  },
+  {
+   "grafico": "f025_collingridge",
+   "nombre": "Dilema de Collingridge",
+   "voz": [
+    "El dilema de Collingridge: cuando un invento es nuevo, no sabes qué daño hará.",
+    "Cuando ya lo sabes, es tarde para cambiarlo."
+   ]
+  },
+  {
+   "grafico": "f025_amara",
+   "nombre": "La ley de Amara",
+   "voz": [
+    "La ley de Amara: exageramos lo que un invento cambiará pronto,",
+    "y nos quedamos cortos con lo que cambiará a la larga."
+   ]
+  }
+ ]
+}

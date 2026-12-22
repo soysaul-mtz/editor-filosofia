@@ -1,0 +1,182 @@
+{
+ "boceto": true,
+ "voz_s": 36.519,
+ "puntos": [
+  {
+   "grafico": "f178_tres",
+   "a": 0.0,
+   "m": 5.206,
+   "b": 5.206,
+   "subs": [
+    [
+     "Las tres necesidades",
+     0.0
+    ],
+    [
+     "según Deci y Ryan",
+     1.092
+    ],
+    [
+     "te motiva decidir",
+     2.036
+    ],
+    [
+     "sentirte capaz y sentirte",
+     2.979
+    ],
+    [
+     "cerca de otros",
+     4.27
+    ]
+   ]
+  },
+  {
+   "grafico": "f178_premio",
+   "a": 5.319,
+   "m": 9.937,
+   "b": 11.767,
+   "subs": [
+    [
+     "El premio que apaga",
+     5.319
+    ],
+    [
+     "a niños que les gustaba",
+     6.362
+    ],
+    [
+     "dibujar les prometieron",
+     7.554
+    ],
+    [
+     "un diploma por hacerlo",
+     8.745
+    ],
+    [
+     "Después dibujaron menos",
+     9.937
+    ],
+    [
+     "por gusto",
+     11.129
+    ]
+   ]
+  },
+  {
+   "grafico": "f178_planta",
+   "a": 11.88,
+   "m": 18.178,
+   "b": 18.178,
+   "subs": [
+    [
+     "La planta del asilo",
+     11.88
+    ],
+    [
+     "los residentes a quienes",
+     12.923
+    ],
+    [
+     "dejaron cuidar una planta",
+     14.164
+    ],
+    [
+     "y decidir su día estuvieron",
+     15.455
+    ],
+    [
+     "más activos y contentos",
+     16.845
+    ]
+   ]
+  },
+  {
+   "grafico": "f178_progreso",
+   "a": 18.291,
+   "m": 24.937,
+   "b": 24.937,
+   "subs": [
+    [
+     "El principio del progreso",
+     18.291
+    ],
+    [
+     "en casi 12 mil diarios",
+     19.632
+    ],
+    [
+     "de trabajo",
+     20.774
+    ],
+    [
+     "los mejores días fueron",
+     21.37
+    ],
+    [
+     "los de un pequeño avance",
+     22.562
+    ],
+    [
+     "en algo que importa",
+     23.803
+    ]
+   ]
+  },
+  {
+   "grafico": "f178_vocacion",
+   "a": 25.051,
+   "m": 28.626,
+   "b": 32.392,
+   "subs": [
+    [
+     "Trabajo o vocación",
+     25.051
+    ],
+    [
+     "el mismo puesto se vive",
+     26.044
+    ],
+    [
+     "distinto según cómo lo ves",
+     27.235
+    ],
+    [
+     "En un hospital",
+     28.626
+    ],
+    [
+     "unos afanadores se sentían",
+     29.42
+    ],
+    [
+     "parte de curar a los enfermos",
+     30.761
+    ]
+   ]
+  },
+  {
+   "grafico": "f178_metas",
+   "a": 32.505,
+   "m": 36.519,
+   "b": 36.519,
+   "subs": [
+    [
+     "Metas claras",
+     32.505
+    ],
+    [
+     "«da lo mejor de ti» rinde",
+     33.2
+    ],
+    [
+     "menos que una meta concreta",
+     34.491
+    ],
+    [
+     "y difícil",
+     35.881
+    ]
+   ]
+  }
+ ]
+}

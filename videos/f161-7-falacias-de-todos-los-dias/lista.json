@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 falacias que oyes", "todos los días"],
+ "referencia": "",
+ "archivo": "161 - 7 falacias que oyes todos los días.mp4",
+ "dice": {"Texas": "Téjas"},
+ "puntos": [
+  {"grafico": "f161_jugador", "nombre": "Falacia del jugador", "voz": ["Falacia del jugador: si la moneda cayó cinco veces águila, crees que ahora sí toca sol.", "La moneda no tiene memoria."]},
+  {"grafico": "f161_texas", "nombre": "Francotirador de Texas", "voz": ["Francotirador de Texas: disparas a la pared y después pintas el blanco donde hay más balazos.", "Así ves patrones que no existen."]},
+  {"grafico": "f161_escoces", "nombre": "El verdadero escocés", "voz": ["El verdadero escocés: cuando un ejemplo te contradice, cambias la regla para dejarlo fuera."]},
+  {"grafico": "f161_pista", "nombre": "Pista falsa", "voz": ["Pista falsa: cambias de tema para que nadie note que no respondiste."]},
+  {"grafico": "f161_circular", "nombre": "Razonamiento circular", "voz": ["Razonamiento circular: la conclusión ya viene escondida en la premisa.", "«Tengo razón porque nunca me equivoco.»"]},
+  {"grafico": "f161_ignorancia", "nombre": "Apelación a la ignorancia", "voz": ["Apelación a la ignorancia: como nadie ha probado que es falso, das por hecho que es verdad."]},
+  {"grafico": "f161_medio", "nombre": "Falso punto medio", "voz": ["Falso punto medio: crees que la verdad siempre está a la mitad entre dos posturas.", "A veces una de las dos está mal."]}
+ ]
+}

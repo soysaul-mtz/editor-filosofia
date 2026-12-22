@@ -1,0 +1,202 @@
+{
+ "boceto": true,
+ "voz_s": 37.016,
+ "puntos": [
+  {
+   "grafico": "f102_alma",
+   "a": 0.0,
+   "m": 5.852,
+   "b": 5.852,
+   "subs": [
+    [
+     "Un alma en dos cuerpos",
+     0.0
+    ],
+    [
+     "le preguntaron a Aristóteles",
+     1.192
+    ],
+    [
+     "qué es un amigo",
+     2.632
+    ],
+    [
+     "y respondió",
+     3.476
+    ],
+    [
+     "un alma que vive en dos cuerpos",
+     4.121
+    ]
+   ]
+  },
+  {
+   "grafico": "f102_penas",
+   "a": 5.965,
+   "m": 10.136,
+   "b": 12.462,
+   "subs": [
+    [
+     "Alegrías y penas",
+     5.965
+    ],
+    [
+     "Cicerón escribió que la amistad",
+     6.858
+    ],
+    [
+     "hace más brillantes las alegrías",
+     8.447
+    ],
+    [
+     "y más ligeras las penas",
+     10.136
+    ],
+    [
+     "porque se reparten",
+     11.377
+    ]
+   ]
+  },
+  {
+   "grafico": "f102_confia",
+   "a": 12.575,
+   "m": 16.795,
+   "b": 18.774,
+   "subs": [
+    [
+     "Piensa",
+     12.575
+    ],
+    [
+     "luego confía",
+     12.972
+    ],
+    [
+     "Séneca aconsejaba pensar",
+     13.667
+    ],
+    [
+     "mucho si alguien merece",
+     14.909
+    ],
+    [
+     "ser tu amigo",
+     16.1
+    ],
+    [
+     "Ya decidido",
+     16.795
+    ],
+    [
+     "háblale como a ti mismo",
+     17.441
+    ]
+   ]
+  },
+  {
+   "grafico": "f102_saber",
+   "a": 18.887,
+   "m": 22.661,
+   "b": 24.739,
+   "subs": [
+    [
+     "Saber que está",
+     18.887
+    ],
+    [
+     "según Epicuro",
+     19.682
+    ],
+    [
+     "no necesitamos tanto",
+     20.427
+    ],
+    [
+     "la ayuda de los amigos",
+     21.469
+    ],
+    [
+     "como la confianza de que nos",
+     22.661
+    ],
+    [
+     "ayudarían",
+     24.101
+    ]
+   ]
+  },
+  {
+   "grafico": "f102_tambien",
+   "a": 24.852,
+   "m": 28.725,
+   "b": 30.604,
+   "subs": [
+    [
+     "¿Tú también?",
+     24.852
+    ],
+    [
+     "para C",
+     25.498
+    ],
+    [
+     "S",
+     25.895
+    ],
+    [
+     "Lewis",
+     26.044
+    ],
+    [
+     "la amistad nace cuando alguien",
+     26.391
+    ],
+    [
+     "le dice a otro",
+     27.93
+    ],
+    [
+     "¿tú también? Creí que era",
+     28.725
+    ],
+    [
+     "el único",
+     30.016
+    ]
+   ]
+  },
+  {
+   "grafico": "f102_voz",
+   "a": 30.717,
+   "m": 35.236,
+   "b": 37.016,
+   "subs": [
+    [
+     "Pensar en voz alta",
+     30.717
+    ],
+    [
+     "Emerson escribió que un amigo",
+     31.711
+    ],
+    [
+     "es alguien con quien",
+     33.2
+    ],
+    [
+     "puedes ser sincero",
+     34.243
+    ],
+    [
+     "Frente a él",
+     35.236
+    ],
+    [
+     "piensas en voz alta",
+     35.881
+    ]
+   ]
+  }
+ ]
+}

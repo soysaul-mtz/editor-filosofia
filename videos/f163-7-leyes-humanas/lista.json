@@ -1,0 +1,15 @@
+{
+ "titulo": ["Las 7 leyes humanas", "que NO conoces"],
+ "referencia": "",
+ "archivo": "163 - Las 7 leyes humanas que NO conoces.mp4",
+ "dice": {"Yerkes-Dodson": "Yérkes Dódson", "Lindy": "Líndi", "Campbell": "Cámbel", "Sturgeon": "Stúryon", "Weber": "Véber", "Ringelmann": "Ríngelman"},
+ "puntos": [
+  {"grafico": "f163_yerkes", "nombre": "Ley de Yerkes-Dodson", "voz": ["Ley de Yerkes-Dodson: un poco de presión te hace rendir más; demasiada te bloquea."]},
+  {"grafico": "f163_lindy", "nombre": "Efecto Lindy", "voz": ["Efecto Lindy: entre más tiempo lleva un libro o una idea existiendo, más tiempo le queda."]},
+  {"grafico": "f163_campbell", "nombre": "Ley de Campbell", "voz": ["Ley de Campbell: cuanto más se usa un número para decidir, más se tuerce ese número.", "Si a una escuela solo la juzgan por el examen, solo enseña para el examen."]},
+  {"grafico": "f163_peter", "nombre": "Principio de Peter", "voz": ["Principio de Peter: la gente asciende hasta un puesto en el que ya no sabe hacer bien su trabajo, y ahí se queda."]},
+  {"grafico": "f163_sturgeon", "nombre": "Ley de Sturgeon", "voz": ["Ley de Sturgeon: el 90 % de todo es basura.", "Juzga cada cosa por el 10 % que vale la pena."]},
+  {"grafico": "f163_weber", "nombre": "Ley de Weber", "voz": ["Ley de Weber: notas un cambio según cuánto ya tenías.", "Una vela se nota en un cuarto oscuro, no en uno iluminado."]},
+  {"grafico": "f163_ringelmann", "nombre": "Efecto Ringelmann", "voz": ["Efecto Ringelmann: entre más personas jalan una cuerda, menos fuerza pone cada una."]}
+ ]
+}

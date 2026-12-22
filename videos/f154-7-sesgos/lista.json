@@ -1,0 +1,14 @@
+{
+ "titulo": ["Los 7 sesgos", "que te engañan"],
+ "referencia": "",
+ "archivo": "154 - Los 7 sesgos que te engañan.mp4",
+ "puntos": [
+  {"grafico": "f154_confirmacion", "nombre": "Sesgo de confirmación", "voz": ["Sesgo de confirmación: solo buscas lo que confirma lo que ya crees, y lo demás lo ignoras."]},
+  {"grafico": "f154_hundido", "nombre": "Costo hundido", "voz": ["Costo hundido: sigues en algo que ya no sirve solo porque ya le invertiste mucho."]},
+  {"grafico": "f154_halo", "nombre": "Efecto halo", "voz": ["Efecto halo: si alguien te cae bien en una cosa, crees que es bueno en todo lo demás."]},
+  {"grafico": "f154_anclaje", "nombre": "Sesgo de anclaje", "voz": ["Sesgo de anclaje: el primer número que oyes marca todo lo que decides después.", "Por eso te enseñan primero el precio tachado."]},
+  {"grafico": "f154_superviviente", "nombre": "Sesgo del superviviente", "voz": ["Sesgo del superviviente: solo ves a los que lo lograron y olvidas a los miles que se quedaron en el camino."]},
+  {"grafico": "f154_retrospectivo", "nombre": "Sesgo retrospectivo", "voz": ["Sesgo retrospectivo: cuando algo ya pasó, sientes que siempre lo supiste."]},
+  {"grafico": "f154_negatividad", "nombre": "Sesgo de negatividad", "voz": ["Sesgo de negatividad: una sola crítica pesa más que diez halagos."]}
+ ]
+}

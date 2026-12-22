@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 42.96,
+ "puntos": [
+  {
+   "grafico": "f010_galileo",
+   "a": 0.0,
+   "m": 5.341,
+   "b": 7.937,
+   "subs": [
+    [
+     "Las piedras de Galileo",
+     0.0
+    ],
+    [
+     "si lo pesado cae más rápido",
+     1.191
+    ],
+    [
+     "¿una piedra chica amarrada",
+     2.513
+    ],
+    [
+     "a una grande la frena",
+     3.551
+    ],
+    [
+     "o la acelera?",
+     4.588
+    ],
+    [
+     "La salida",
+     5.341
+    ],
+    [
+     "sin aire",
+     6.04
+    ],
+    [
+     "todo cae igual",
+     6.602
+    ]
+   ]
+  },
+  {
+   "grafico": "f010_canon",
+   "a": 8.044,
+   "m": 12.532,
+   "b": 14.747,
+   "subs": [
+    [
+     "El cañón de Newton",
+     8.044
+    ],
+    [
+     "disparas desde una montaña",
+     9.186
+    ],
+    [
+     "cada vez más fuerte y la bala",
+     10.295
+    ],
+    [
+     "cae más lejos",
+     11.602
+    ],
+    [
+     "Con la fuerza justa",
+     12.532
+    ],
+    [
+     "le da la vuelta a la Tierra",
+     13.537
+    ]
+   ]
+  },
+  {
+   "grafico": "f010_rayo",
+   "a": 14.854,
+   "m": 18.534,
+   "b": 20.871,
+   "subs": [
+    [
+     "El rayo de luz de Einstein",
+     14.854
+    ],
+    [
+     "de joven se imaginó corriendo",
+     16.258
+    ],
+    [
+     "junto a un rayo de luz",
+     17.502
+    ],
+    [
+     "¿Lo vería quieto? De ahí",
+     18.534
+    ],
+    [
+     "salió la relatividad",
+     19.631
+    ]
+   ]
+  },
+  {
+   "grafico": "f010_elevador",
+   "a": 20.978,
+   "m": 25.658,
+   "b": 28.394,
+   "subs": [
+    [
+     "El elevador de Einstein",
+     20.978
+    ],
+    [
+     "sin ventanas",
+     22.275
+    ],
+    [
+     "no sabrías si estás en la Tierra",
+     23.01
+    ],
+    [
+     "o en un cohete que acelera",
+     24.264
+    ],
+    [
+     "La gravedad y la aceleración",
+     25.658
+    ],
+    [
+     "se sienten igual",
+     27.057
+    ]
+   ]
+  },
+  {
+   "grafico": "f010_maxwell",
+   "a": 28.502,
+   "m": 33.318,
+   "b": 36.385,
+   "subs": [
+    [
+     "El demonio de Maxwell",
+     28.502
+    ],
+    [
+     "un ser diminuto separa",
+     29.721
+    ],
+    [
+     "las moléculas rápidas",
+     30.592
+    ],
+    [
+     "de las lentas sin gastar nada",
+     31.577
+    ],
+    [
+     "La trampa",
+     33.318
+    ],
+    [
+     "para distinguirlas",
+     33.952
+    ],
+    [
+     "también gasta energía",
+     34.741
+    ]
+   ]
+  },
+  {
+   "grafico": "f010_mono",
+   "a": 36.492,
+   "m": 40.255,
+   "b": 42.96,
+   "subs": [
+    [
+     "El mono infinito",
+     36.492
+    ],
+    [
+     "tecleando al azar para siempre",
+     37.484
+    ],
+    [
+     "escribiría cualquier libro",
+     38.854
+    ],
+    [
+     "Pero ni en toda la edad",
+     40.255
+    ],
+    [
+     "del universo acabaría uno",
+     41.394
+    ]
+   ]
+  }
+ ]
+}

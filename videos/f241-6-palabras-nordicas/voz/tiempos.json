@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 36.382,
+ "puntos": [
+  {
+   "grafico": "f241_hygge",
+   "a": 0.0,
+   "m": 3.844,
+   "b": 5.563,
+   "subs": [
+    [
+     "Hygge",
+     0.0
+    ],
+    [
+     "en danés",
+     0.343
+    ],
+    [
+     "estar a gusto con una vela",
+     0.926
+    ],
+    [
+     "una cobija y la gente",
+     2.054
+    ],
+    [
+     "que quieres",
+     3.237
+    ],
+    [
+     "No se compra, se arma",
+     3.844
+    ]
+   ]
+  },
+  {
+   "grafico": "f241_lagom",
+   "a": 5.676,
+   "m": 8.534,
+   "b": 10.386,
+   "subs": [
+    [
+     "Lagom",
+     5.676
+    ],
+    [
+     "en sueco",
+     6.172
+    ],
+    [
+     "ni mucho ni poco",
+     6.864
+    ],
+    [
+     "lo justo",
+     7.903
+    ],
+    [
+     "Lo suficiente también",
+     8.534
+    ],
+    [
+     "es una forma de tener",
+     9.432
+    ]
+   ]
+  },
+  {
+   "grafico": "f241_fika",
+   "a": 10.499,
+   "m": 13.973,
+   "b": 15.924,
+   "subs": [
+    [
+     "Fika",
+     10.499
+    ],
+    [
+     "en sueco",
+     10.987
+    ],
+    [
+     "parar a tomar un café",
+     11.712
+    ],
+    [
+     "con alguien",
+     12.489
+    ],
+    [
+     "aunque haya trabajo",
+     12.96
+    ],
+    [
+     "No es el café",
+     13.973
+    ],
+    [
+     "es la pausa",
+     14.93
+    ]
+   ]
+  },
+  {
+   "grafico": "f241_sisu",
+   "a": 16.037,
+   "m": 19.69,
+   "b": 21.619,
+   "subs": [
+    [
+     "Sisu",
+     16.037
+    ],
+    [
+     "en finlandés",
+     16.557
+    ],
+    [
+     "la fuerza para seguir",
+     17.623
+    ],
+    [
+     "cuando ya no te queda fuerza",
+     18.423
+    ],
+    [
+     "Empieza donde se acaba",
+     19.69
+    ],
+    [
+     "el valor",
+     21.092
+    ]
+   ]
+  },
+  {
+   "grafico": "f241_friluftsliv",
+   "a": 21.732,
+   "m": 25.26,
+   "b": 27.519,
+   "subs": [
+    [
+     "Friluftsliv",
+     21.732
+    ],
+    [
+     "en noruego",
+     22.442
+    ],
+    [
+     "vida al aire libre",
+     23.122
+    ],
+    [
+     "haga el clima que haga",
+     24.076
+    ],
+    [
+     "La naturaleza no es un paseo",
+     25.26
+    ],
+    [
+     "es tu casa",
+     26.67
+    ]
+   ]
+  },
+  {
+   "grafico": "f241_dostadning",
+   "a": 27.633,
+   "m": 34.493,
+   "b": 36.382,
+   "subs": [
+    [
+     "Döstädning",
+     27.633
+    ],
+    [
+     "en sueco",
+     28.498
+    ],
+    [
+     "la limpieza de la muerte",
+     29.274
+    ],
+    [
+     "Ordenar y regalar tus cosas",
+     30.683
+    ],
+    [
+     "en vida",
+     32.118
+    ],
+    [
+     "para no dejarle esa carga",
+     32.573
+    ],
+    [
+     "a tu familia",
+     33.734
+    ],
+    [
+     "Y de paso",
+     34.493
+    ],
+    [
+     "vivir más ligero",
+     35.193
+    ]
+   ]
+  }
+ ]
+}

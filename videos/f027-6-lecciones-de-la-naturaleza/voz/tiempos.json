@@ -1,0 +1,178 @@
+{
+ "boceto": false,
+ "voz_s": 39.219,
+ "puntos": [
+  {
+   "grafico": "f027_lobos",
+   "a": 0.0,
+   "m": 7.663,
+   "b": 9.35,
+   "subs": [
+    [
+     "Los lobos de Yellowstone",
+     0.0
+    ],
+    [
+     "en 1995 volvieron los lobos",
+     1.475
+    ],
+    [
+     "los ciervos dejaron de comerse",
+     4.08
+    ],
+    [
+     "las orillas y volvieron",
+     5.504
+    ],
+    [
+     "los árboles",
+     6.887
+    ],
+    [
+     "Un cambio lo movió todo",
+     7.663
+    ]
+   ]
+  },
+  {
+   "grafico": "f027_hormiguero",
+   "a": 9.463,
+   "m": 12.989,
+   "b": 14.67,
+   "subs": [
+    [
+     "El hormiguero",
+     9.463
+    ],
+    [
+     "la reina no da órdenes",
+     10.288
+    ],
+    [
+     "y ninguna hormiga conoce el plan",
+     11.208
+    ],
+    [
+     "Juntas piensan como una mente",
+     12.989
+    ]
+   ]
+  },
+  {
+   "grafico": "f027_pulpo",
+   "a": 14.783,
+   "m": 18.546,
+   "b": 20.278,
+   "subs": [
+    [
+     "El pulpo",
+     14.783
+    ],
+    [
+     "dos tercios de sus neuronas",
+     15.593
+    ],
+    [
+     "están en sus brazos",
+     17.138
+    ],
+    [
+     "Cada brazo explora por su cuenta",
+     18.546
+    ]
+   ]
+  },
+  {
+   "grafico": "f027_moho",
+   "a": 20.391,
+   "m": 26.832,
+   "b": 26.832,
+   "subs": [
+    [
+     "El moho y los trenes",
+     20.391
+    ],
+    [
+     "un moho sin cerebro",
+     21.718
+    ],
+    [
+     "entre avena puesta como el mapa",
+     22.956
+    ],
+    [
+     "de Tokio",
+     24.226
+    ],
+    [
+     "tejió una red casi igual",
+     24.799
+    ],
+    [
+     "a sus trenes",
+     26.091
+    ]
+   ]
+  },
+  {
+   "grafico": "f027_abejas",
+   "a": 26.945,
+   "m": 31.432,
+   "b": 33.801,
+   "subs": [
+    [
+     "La danza de las abejas",
+     26.945
+    ],
+    [
+     "bailando",
+     28.209
+    ],
+    [
+     "una abeja les dice a las demás",
+     28.798
+    ],
+    [
+     "dónde están las flores",
+     29.982
+    ],
+    [
+     "Von Frisch ganó el Nobel",
+     31.432
+    ],
+    [
+     "por descifrarla",
+     32.812
+    ]
+   ]
+  },
+  {
+   "grafico": "f027_medusa",
+   "a": 33.914,
+   "m": 37.251,
+   "b": 39.219,
+   "subs": [
+    [
+     "La medusa inmortal",
+     33.914
+    ],
+    [
+     "herida o vieja",
+     35.113
+    ],
+    [
+     "puede volver a ser joven",
+     36.048
+    ],
+    [
+     "¿Y si tú pudieras empezar",
+     37.251
+    ],
+    [
+     "de nuevo?",
+     38.703
+    ]
+   ]
+  }
+ ]
+}

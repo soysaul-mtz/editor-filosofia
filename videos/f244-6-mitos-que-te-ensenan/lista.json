@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 mitos antiguos",
+  "que te enseñan a vivir"
+ ],
+ "referencia": "",
+ "archivo": "244 - 6 mitos antiguos que te enseñan a vivir.mp4",
+ "dice": {
+  "Damocles": "Damócles"
+ },
+ "puntos": [
+  {
+   "grafico": "f244_ulises",
+   "nombre": "Ulises y las sirenas",
+   "voz": [
+    "Ulises y las sirenas: se hizo amarrar al mástil para oír su canto sin lanzarse al mar.",
+    "Amárrate antes de caer."
+   ]
+  },
+  {
+   "grafico": "f244_damocles",
+   "nombre": "La espada de Damocles",
+   "voz": [
+    "La espada de Damocles: envidiaba al rey, y el rey lo sentó en su trono bajo una espada colgada de un pelo.",
+    "Todo poder trae su miedo."
+   ]
+  },
+  {
+   "grafico": "f244_ariadna",
+   "nombre": "El hilo de Ariadna",
+   "voz": [
+    "El hilo de Ariadna: Teseo entró al laberinto soltando un hilo, y así encontró la salida.",
+    "En un problema enredado, no pierdas el hilo."
+   ]
+  },
+  {
+   "grafico": "f244_orfeo",
+   "nombre": "Orfeo",
+   "voz": [
+    "Orfeo: podía sacar a su amada del inframundo si no volteaba atrás. Volteó, y la perdió.",
+    "Dudar en el último paso le costó todo."
+   ]
+  },
+  {
+   "grafico": "f244_prometeo",
+   "nombre": "Prometeo",
+   "voz": [
+    "Prometeo: robó el fuego de los dioses para dárselo a los humanos, y lo encadenaron a una roca.",
+    "Dar luz a otros puede costarte caro."
+   ]
+  },
+  {
+   "grafico": "f244_edipo",
+   "nombre": "Edipo",
+   "voz": [
+    "Edipo: le predijeron una desgracia, y huyendo de ella fue directo a cumplirla.",
+    "A veces lo que temes lo provocas tú."
+   ]
+  }
+ ]
+}

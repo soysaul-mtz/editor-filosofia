@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 34.503,
+ "puntos": [
+  {
+   "grafico": "f088_frontera",
+   "a": 0.0,
+   "m": 3.641,
+   "b": 7.593,
+   "subs": [
+    [
+     "El guardia de la frontera",
+     0.0
+    ],
+    [
+     "cuentan que Lao Tse se iba",
+     1.323
+    ],
+    [
+     "del reino en un búfalo",
+     2.496
+    ],
+    [
+     "El guardia le pidió que dejara",
+     3.641
+    ],
+    [
+     "escrito lo que sabía",
+     4.736
+    ],
+    [
+     "y así nació el Tao Te King",
+     5.774
+    ]
+   ]
+  },
+  {
+   "grafico": "f088_vacio",
+   "a": 7.706,
+   "m": 12.531,
+   "b": 12.531,
+   "subs": [
+    [
+     "Lo útil es el hueco",
+     7.706
+    ],
+    [
+     "un vaso sirve por su vacío",
+     8.86
+    ],
+    [
+     "una casa",
+     10.405
+    ],
+    [
+     "por sus puertas y ventanas",
+     11.006
+    ]
+   ]
+  },
+  {
+   "grafico": "f088_wuwei",
+   "a": 12.644,
+   "m": 16.028,
+   "b": 18.573,
+   "subs": [
+    [
+     "El no hacer",
+     12.644
+    ],
+    [
+     "para Lao Tse",
+     13.433
+    ],
+    [
+     "lo mejor es actuar sin forzar",
+     14.234
+    ],
+    [
+     "Haz lo que toca",
+     16.028
+    ],
+    [
+     "sin pelearte con todo",
+     17.091
+    ]
+   ]
+  },
+  {
+   "grafico": "f088_puntillas",
+   "a": 18.686,
+   "m": 21.775,
+   "b": 23.416,
+   "subs": [
+    [
+     "De puntillas",
+     18.686
+    ],
+    [
+     "el que se pone de puntillas",
+     19.548
+    ],
+    [
+     "no se sostiene",
+     20.797
+    ],
+    [
+     "Quien presume de más",
+     21.775
+    ],
+    [
+     "se tambalea",
+     22.639
+    ]
+   ]
+  },
+  {
+   "grafico": "f088_habla",
+   "a": 23.529,
+   "m": 26.029,
+   "b": 26.029,
+   "subs": [
+    [
+     "El que sabe no habla",
+     23.529
+    ],
+    [
+     "y el que habla no sabe",
+     24.568
+    ]
+   ]
+  },
+  {
+   "grafico": "f088_pez",
+   "a": 26.142,
+   "m": 29.059,
+   "b": 30.609,
+   "subs": [
+    [
+     "El pez pequeño",
+     26.142
+    ],
+    [
+     "gobernar es como freír",
+     27.142
+    ],
+    [
+     "un pez pequeño",
+     28.149
+    ],
+    [
+     "Si lo mueves de más",
+     29.059
+    ],
+    [
+     "se deshace",
+     29.906
+    ]
+   ]
+  },
+  {
+   "grafico": "f088_lider",
+   "a": 30.722,
+   "m": 34.503,
+   "b": 34.503,
+   "subs": [
+    [
+     "El mejor líder",
+     30.722
+    ],
+    [
+     "cuando termina su obra",
+     31.472
+    ],
+    [
+     "la gente dice «lo hicimos",
+     32.557
+    ],
+    [
+     "nosotros»",
+     33.902
+    ]
+   ]
+  }
+ ]
+}

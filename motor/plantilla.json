@@ -1,0 +1,9 @@
+{
+ "titulo": ["Renglón 1 del titular", "renglón 2 (sale en cursiva)"],
+ "referencia": "https://www.instagram.com/reel/…",
+ "archivo": "__ID__.mp4",
+ "puntos": [
+  {"grafico": "tema_uno", "nombre": "Nombre corto 1", "voz": ["Nombre corto 1: lo que dice la voz en este punto."]},
+  {"grafico": "tema_dos", "nombre": "Nombre corto 2", "voz": ["Nombre corto 2: primera frase.", "Segunda frase, si la hay."]}
+ ]
+}

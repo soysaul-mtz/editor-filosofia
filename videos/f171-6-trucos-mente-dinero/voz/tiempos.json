@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 39.012,
+ "puntos": [
+  {
+   "grafico": "f171_precio99",
+   "a": 0.0,
+   "m": 7.286,
+   "b": 7.286,
+   "subs": [
+    [
+     "Precios con 99",
+     0.0
+    ],
+    [
+     "199 pesos se sienten",
+     1.251
+    ],
+    [
+     "mucho más baratos que 200",
+     3.218
+    ],
+    [
+     "porque tu mente se queda",
+     5.018
+    ],
+    [
+     "con el primer número",
+     6.124
+    ]
+   ]
+  },
+  {
+   "grafico": "f171_dotacion",
+   "a": 7.399,
+   "m": 10.426,
+   "b": 14.847,
+   "subs": [
+    [
+     "Efecto dotación",
+     7.399
+    ],
+    [
+     "lo que es tuyo te parece",
+     8.745
+    ],
+    [
+     "que vale más",
+     9.796
+    ],
+    [
+     "En un experimento",
+     10.426
+    ],
+    [
+     "los dueños de una taza",
+     11.259
+    ],
+    [
+     "pedían más del doble",
+     12.266
+    ],
+    [
+     "de lo que otros pagarían",
+     13.219
+    ],
+    [
+     "por ella",
+     14.369
+    ]
+   ]
+  },
+  {
+   "grafico": "f171_descuento",
+   "a": 14.96,
+   "m": 18.907,
+   "b": 21.693,
+   "subs": [
+    [
+     "Descuento hiperbólico",
+     14.96
+    ],
+    [
+     "prefieres 100 pesos hoy",
+     16.101
+    ],
+    [
+     "que 110 mañana",
+     17.218
+    ],
+    [
+     "Pero si es en 30 días",
+     18.907
+    ],
+    [
+     "o en 31",
+     20.024
+    ],
+    [
+     "sí esperas",
+     20.851
+    ]
+   ]
+  },
+  {
+   "grafico": "f171_dolor",
+   "a": 21.806,
+   "m": 25.512,
+   "b": 27.302,
+   "subs": [
+    [
+     "Dolor de pagar",
+     21.806
+    ],
+    [
+     "soltar billetes duele",
+     22.687
+    ],
+    [
+     "pasar la tarjeta, casi no",
+     23.837
+    ],
+    [
+     "Por eso con tarjeta gastas más",
+     25.512
+    ]
+   ]
+  },
+  {
+   "grafico": "f171_senuelo",
+   "a": 27.415,
+   "m": 32.64,
+   "b": 33.983,
+   "subs": [
+    [
+     "Efecto señuelo",
+     27.415
+    ],
+    [
+     "si las palomitas medianas",
+     28.524
+    ],
+    [
+     "cuestan casi lo mismo",
+     29.471
+    ],
+    [
+     "que las grandes",
+     30.39
+    ],
+    [
+     "te llevas las grandes",
+     31.116
+    ],
+    [
+     "La mediana estaba ahí",
+     32.64
+    ],
+    [
+     "para eso",
+     33.505
+    ]
+   ]
+  },
+  {
+   "grafico": "f171_billete",
+   "a": 34.096,
+   "m": 39.012,
+   "b": 39.012,
+   "subs": [
+    [
+     "El billete grande",
+     34.096
+    ],
+    [
+     "un billete de 500 te cuesta",
+     35.209
+    ],
+    [
+     "romperlo",
+     36.402
+    ],
+    [
+     "cinco de 100 se te van",
+     36.987
+    ],
+    [
+     "sin darte cuenta",
+     38.125
+    ]
+   ]
+  }
+ ]
+}

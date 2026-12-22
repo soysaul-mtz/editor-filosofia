@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 35.315,
+ "puntos": [
+  {
+   "grafico": "f078_control",
+   "a": 0.0,
+   "m": 3.408,
+   "b": 4.979,
+   "subs": [
+    [
+     "Dicotomía del control",
+     0.0
+    ],
+    [
+     "hay cosas que dependen",
+     1.237
+    ],
+    [
+     "de ti y cosas que no",
+     2.234
+    ],
+    [
+     "Tu energía va solo a las primeras",
+     3.408
+    ]
+   ]
+  },
+  {
+   "grafico": "f078_premeditatio",
+   "a": 5.092,
+   "m": 8.684,
+   "b": 10.286,
+   "subs": [
+    [
+     "Premeditatio malorum",
+     5.092
+    ],
+    [
+     "Séneca recomendaba imaginar",
+     6.596
+    ],
+    [
+     "lo peor antes de que pase",
+     7.647
+    ],
+    [
+     "Si llega",
+     8.684
+    ],
+    [
+     "ya no te toma por sorpresa",
+     9.161
+    ]
+   ]
+  },
+  {
+   "grafico": "f078_memento",
+   "a": 10.4,
+   "m": 12.497,
+   "b": 14.895,
+   "subs": [
+    [
+     "Memento mori",
+     10.4
+    ],
+    [
+     "recuerda que vas a morir",
+     11.379
+    ],
+    [
+     "No para darte miedo",
+     12.497
+    ],
+    [
+     "sino para que no desperdicies",
+     13.253
+    ],
+    [
+     "el día",
+     14.436
+    ]
+   ]
+  },
+  {
+   "grafico": "f078_arriba",
+   "a": 15.008,
+   "m": 19.854,
+   "b": 21.988,
+   "subs": [
+    [
+     "La vista desde arriba",
+     15.008
+    ],
+    [
+     "Marco Aurelio imaginaba",
+     16.072
+    ],
+    [
+     "el mundo desde lo alto",
+     17.046
+    ],
+    [
+     "con millones de vidas",
+     18.219
+    ],
+    [
+     "a la vez",
+     19.424
+    ],
+    [
+     "Visto así",
+     19.854
+    ],
+    [
+     "tu problema se hace pequeño",
+     20.512
+    ]
+   ]
+  },
+  {
+   "grafico": "f078_obstaculo",
+   "a": 22.101,
+   "m": 25.789,
+   "b": 25.789,
+   "subs": [
+    [
+     "El obstáculo es el camino",
+     22.101
+    ],
+    [
+     "lo que te estorba también",
+     23.726
+    ],
+    [
+     "te entrena",
+     25.036
+    ]
+   ]
+  },
+  {
+   "grafico": "f078_cosas",
+   "a": 25.902,
+   "m": 31.203,
+   "b": 31.203,
+   "subs": [
+    [
+     "No son las cosas",
+     25.902
+    ],
+    [
+     "Epicteto decía que no te altera",
+     26.962
+    ],
+    [
+     "lo que pasa",
+     28.62
+    ],
+    [
+     "sino lo que piensas de lo que pasa",
+     29.267
+    ]
+   ]
+  },
+  {
+   "grafico": "f078_ciudadela",
+   "a": 31.316,
+   "m": 35.315,
+   "b": 35.315,
+   "subs": [
+    [
+     "La ciudadela interior",
+     31.316
+    ],
+    [
+     "dentro de ti hay un lugar",
+     32.42
+    ],
+    [
+     "al que nada de afuera",
+     33.373
+    ],
+    [
+     "entra sin tu permiso",
+     34.107
+    ]
+   ]
+  }
+ ]
+}

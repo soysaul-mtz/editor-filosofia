@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 41.077,
+ "puntos": [
+  {
+   "grafico": "f252_voltaire",
+   "a": 0.0,
+   "m": 4.543,
+   "b": 8.641,
+   "subs": [
+    [
+     "Voltaire",
+     0.0
+    ],
+    [
+     "«Defenderé hasta la muerte",
+     0.612
+    ],
+    [
+     "tu derecho a decirlo»",
+     2.364
+    ],
+    [
+     "no es suya",
+     3.819
+    ],
+    [
+     "La escribió Evelyn Hall",
+     4.543
+    ],
+    [
+     "en 1906",
+     5.627
+    ],
+    [
+     "para resumir lo que él pensaba",
+     6.831
+    ]
+   ]
+  },
+  {
+   "grafico": "f252_cervantes",
+   "a": 8.754,
+   "m": 13.225,
+   "b": 13.225,
+   "subs": [
+    [
+     "Cervantes",
+     8.754
+    ],
+    [
+     "«Ladran",
+     9.407
+    ],
+    [
+     "Sancho",
+     9.834
+    ],
+    [
+     "señal que cabalgamos»",
+     10.305
+    ],
+    [
+     "no aparece en ninguna",
+     11.402
+    ],
+    [
+     "página del Quijote",
+     12.235
+    ]
+   ]
+  },
+  {
+   "grafico": "f252_antonieta",
+   "a": 13.338,
+   "m": 17.941,
+   "b": 20.143,
+   "subs": [
+    [
+     "María Antonieta",
+     13.338
+    ],
+    [
+     "«Que coman pasteles»",
+     14.151
+    ],
+    [
+     "lo contó Rousseau de «una",
+     15.575
+    ],
+    [
+     "gran princesa»",
+     16.914
+    ],
+    [
+     "Ella era una niña y todavía",
+     17.941
+    ],
+    [
+     "vivía en Austria",
+     19.23
+    ]
+   ]
+  },
+  {
+   "grafico": "f252_maquiavelo",
+   "a": 20.256,
+   "m": 23.617,
+   "b": 26.476,
+   "subs": [
+    [
+     "Maquiavelo",
+     20.256
+    ],
+    [
+     "«El fin justifica los medios»",
+     20.937
+    ],
+    [
+     "no está en El príncipe",
+     22.463
+    ],
+    [
+     "Lo más cercano",
+     23.617
+    ],
+    [
+     "en los príncipes",
+     24.362
+    ],
+    [
+     "se mira el resultado",
+     25.291
+    ]
+   ]
+  },
+  {
+   "grafico": "f252_darwin",
+   "a": 26.589,
+   "m": 30.14,
+   "b": 33.799,
+   "subs": [
+    [
+     "Darwin",
+     26.589
+    ],
+    [
+     "«No sobrevive el más fuerte",
+     27.145
+    ],
+    [
+     "sino el que mejor se adapta»",
+     28.743
+    ],
+    [
+     "Es de un profesor",
+     30.14
+    ],
+    [
+     "Leon Megginson, en 1963",
+     31.252
+    ]
+   ]
+  },
+  {
+   "grafico": "f252_einstein",
+   "a": 33.912,
+   "m": 37.529,
+   "b": 41.077,
+   "subs": [
+    [
+     "Einstein",
+     33.912
+    ],
+    [
+     "«Locura es hacer lo mismo",
+     34.413
+    ],
+    [
+     "y esperar resultados",
+     35.858
+    ],
+    [
+     "distintos»",
+     36.887
+    ],
+    [
+     "Aparece en los años 80",
+     37.529
+    ],
+    [
+     "cuando él llevaba casi 30",
+     38.753
+    ],
+    [
+     "años muerto",
+     40.221
+    ]
+   ]
+  }
+ ]
+}

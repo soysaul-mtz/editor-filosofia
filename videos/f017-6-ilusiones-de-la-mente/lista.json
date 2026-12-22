@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 ilusiones de la mente",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "017 - 6 ilusiones de la mente que NO conoces.mp4",
+ "dice": {
+  "Müller-Lyer": "Míler Láier",
+  "Adelson": "Ádelson",
+  "McGurk": "Mac Gúrk"
+ },
+ "puntos": [
+  {
+   "grafico": "f017_mullerlyer",
+   "nombre": "Ilusión de Müller-Lyer",
+   "voz": [
+    "La ilusión de Müller-Lyer: dos líneas iguales, pero la de puntas abiertas se ve más larga.",
+    "Tu cerebro las lee como esquinas de un cuarto."
+   ]
+  },
+  {
+   "grafico": "f017_adelson",
+   "nombre": "El tablero de Adelson",
+   "voz": [
+    "El tablero de Adelson: dos cuadros del mismo gris, pero el de la sombra se ve más claro.",
+    "Tu cerebro corrige la sombra."
+   ]
+  },
+  {
+   "grafico": "f017_mcgurk",
+   "nombre": "El efecto McGurk",
+   "voz": [
+    "El efecto McGurk: suena «ba», pero ves unos labios que dicen «ga», y escuchas «da».",
+    "Tus ojos cambian lo que oyes."
+   ]
+  },
+  {
+   "grafico": "f017_goma",
+   "nombre": "La mano de goma",
+   "voz": [
+    "La mano de goma: escondes tu mano, ponen una de goma enfrente y acarician las dos a la vez.",
+    "En minutos la sientes tuya."
+   ]
+  },
+  {
+   "grafico": "f017_luna",
+   "nombre": "La ilusión de la Luna",
+   "voz": [
+    "La ilusión de la Luna: en el horizonte se ve enorme, pero mide lo mismo que en lo alto.",
+    "Nadie lo ha explicado del todo."
+   ]
+  },
+  {
+   "grafico": "f017_peso",
+   "nombre": "Ilusión de tamaño y peso",
+   "voz": [
+    "La ilusión de tamaño y peso: una caja chica y una grande pesan igual, pero la chica se siente más pesada.",
+    "Tu mano esperaba más de la grande."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "6 lecciones de El principito",
+  "que te cambian la mente"
+ ],
+ "referencia": "",
+ "archivo": "256 - 6 lecciones de El principito que te cambian la mente.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f256_sombrero",
+   "nombre": "El sombrero",
+   "voz": [
+    "El sombrero: de niño dibujó una boa que se había comido un elefante, y los grandes solo veían un sombrero.",
+    "Los grandes nunca entienden nada solos."
+   ]
+  },
+  {
+   "grafico": "f256_bebedor",
+   "nombre": "El bebedor",
+   "voz": [
+    "El bebedor: bebe para olvidar que le da vergüenza beber.",
+    "Un círculo del que no sale."
+   ]
+  },
+  {
+   "grafico": "f256_negocios",
+   "nombre": "El hombre de negocios",
+   "voz": [
+    "El hombre de negocios: cuenta estrellas todo el día porque cree que son suyas.",
+    "Pero él no les sirve de nada a las estrellas."
+   ]
+  },
+  {
+   "grafico": "f256_domesticar",
+   "nombre": "Domesticar",
+   "voz": [
+    "Domesticar: quiere decir crear lazos.",
+    "Te vuelves responsable para siempre de lo que domesticas."
+   ]
+  },
+  {
+   "grafico": "f256_esencial",
+   "nombre": "Lo esencial",
+   "voz": [
+    "Lo esencial: solo se ve bien con el corazón.",
+    "Lo esencial es invisible a los ojos."
+   ]
+  },
+  {
+   "grafico": "f256_rosa",
+   "nombre": "Tu rosa",
+   "voz": [
+    "Tu rosa: en un jardín vio cinco mil rosas iguales a la suya.",
+    "Pero el tiempo que perdiste por tu rosa es lo que la hace tan importante."
+   ]
+  }
+ ]
+}

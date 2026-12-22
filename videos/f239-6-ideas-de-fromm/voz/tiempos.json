@@ -1,0 +1,178 @@
+{
+ "boceto": false,
+ "voz_s": 34.25,
+ "puntos": [
+  {
+   "grafico": "f239_arte",
+   "a": 0.0,
+   "m": 3.348,
+   "b": 5.647,
+   "subs": [
+    [
+     "Amar es un arte",
+     0.0
+    ],
+    [
+     "se aprende y se practica",
+     0.938
+    ],
+    [
+     "como la música",
+     2.459
+    ],
+    [
+     "Casi todos creen que es cuestión",
+     3.348
+    ],
+    [
+     "de suerte",
+     4.979
+    ]
+   ]
+  },
+  {
+   "grafico": "f239_seramado",
+   "a": 5.761,
+   "m": 9.774,
+   "b": 11.335,
+   "subs": [
+    [
+     "Ser amado o saber amar",
+     5.761
+    ],
+    [
+     "casi todos se preocupan",
+     7.574
+    ],
+    [
+     "por cómo ser amados",
+     8.571
+    ],
+    [
+     "Muy pocos",
+     9.774
+    ],
+    [
+     "por aprender a amar",
+     10.369
+    ]
+   ]
+  },
+  {
+   "grafico": "f239_locura",
+   "a": 11.448,
+   "m": 15.457,
+   "b": 17.838,
+   "subs": [
+    [
+     "La locura del principio",
+     11.448
+    ],
+    [
+     "confundimos la intensidad",
+     12.46
+    ],
+    [
+     "del enamoramiento con la prueba",
+     13.632
+    ],
+    [
+     "del amor",
+     15.012
+    ],
+    [
+     "A veces solo mide cuánta",
+     15.457
+    ],
+    [
+     "soledad había antes",
+     16.717
+    ]
+   ]
+  },
+  {
+   "grafico": "f239_maduro",
+   "a": 17.952,
+   "m": 21.371,
+   "b": 24.004,
+   "subs": [
+    [
+     "Amor maduro",
+     17.952
+    ],
+    [
+     "el inmaduro dice",
+     18.769
+    ],
+    [
+     "te amo porque te necesito",
+     19.742
+    ],
+    [
+     "El maduro dice",
+     21.371
+    ],
+    [
+     "te necesito porque te amo",
+     22.232
+    ]
+   ]
+  },
+  {
+   "grafico": "f239_dar",
+   "a": 24.118,
+   "m": 27.383,
+   "b": 29.861,
+   "subs": [
+    [
+     "Dar no es perder",
+     24.118
+    ],
+    [
+     "para Fromm",
+     25.349
+    ],
+    [
+     "dar es la mayor muestra",
+     25.846
+    ],
+    [
+     "de fuerza",
+     26.766
+    ],
+    [
+     "Quien da no se vacía",
+     27.383
+    ],
+    [
+     "se siente vivo",
+     28.747
+    ]
+   ]
+  },
+  {
+   "grafico": "f239_unoydos",
+   "a": 29.974,
+   "m": 33.006,
+   "b": 34.25,
+   "subs": [
+    [
+     "Uno y dos a la vez",
+     29.974
+    ],
+    [
+     "en el amor",
+     31.069
+    ],
+    [
+     "dos personas se vuelven una",
+     31.671
+    ],
+    [
+     "y siguen siendo dos",
+     33.006
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 35.57,
+ "puntos": [
+  {
+   "grafico": "f235_socrates",
+   "a": 0.0,
+   "m": 2.367,
+   "b": 5.751,
+   "subs": [
+    [
+     "Una vida sin examen no merece",
+     0.0
+    ],
+    [
+     "ser vivida",
+     1.424
+    ],
+    [
+     "Sócrates",
+     2.367
+    ],
+    [
+     "Pregúntate de vez en cuando por qué",
+     3.019
+    ],
+    [
+     "vives como vives",
+     4.584
+    ]
+   ]
+  },
+  {
+   "grafico": "f235_rousseau",
+   "a": 5.864,
+   "m": 9.331,
+   "b": 12.522,
+   "subs": [
+    [
+     "El hombre nace libre",
+     5.864
+    ],
+    [
+     "y en todas partes está",
+     7.145
+    ],
+    [
+     "encadenado",
+     8.437
+    ],
+    [
+     "Rousseau",
+     9.331
+    ],
+    [
+     "Las cadenas no vienen",
+     9.723
+    ],
+    [
+     "de nacimiento",
+     10.49
+    ],
+    [
+     "te las pone la sociedad",
+     11.172
+    ]
+   ]
+  },
+  {
+   "grafico": "f235_pascal",
+   "a": 12.635,
+   "m": 15.489,
+   "b": 18.532,
+   "subs": [
+    [
+     "El corazón tiene razones",
+     12.635
+    ],
+    [
+     "que la razón no conoce",
+     14.015
+    ],
+    [
+     "Pascal",
+     15.489
+    ],
+    [
+     "Hay cosas que sabes sin poder",
+     16.125
+    ],
+    [
+     "explicarlas",
+     17.669
+    ]
+   ]
+  },
+  {
+   "grafico": "f235_kierkegaard",
+   "a": 18.645,
+   "m": 22.432,
+   "b": 25.106,
+   "subs": [
+    [
+     "La vida solo se entiende",
+     18.645
+    ],
+    [
+     "mirando hacia atrás",
+     19.555
+    ],
+    [
+     "pero hay que vivirla",
+     20.504
+    ],
+    [
+     "hacia adelante",
+     21.463
+    ],
+    [
+     "Kierkegaard",
+     22.432
+    ],
+    [
+     "No esperes a entenderla",
+     23.087
+    ],
+    [
+     "para vivirla",
+     24.315
+    ]
+   ]
+  },
+  {
+   "grafico": "f235_freud",
+   "a": 25.22,
+   "m": 27.348,
+   "b": 30.048,
+   "subs": [
+    [
+     "El yo no es dueño en su propia",
+     25.22
+    ],
+    [
+     "casa",
+     26.862
+    ],
+    [
+     "Freud",
+     27.348
+    ],
+    [
+     "Mucho de lo que haces",
+     27.691
+    ],
+    [
+     "lo decide tu inconsciente",
+     28.654
+    ]
+   ]
+  },
+  {
+   "grafico": "f235_kant",
+   "a": 30.161,
+   "m": 35.123,
+   "b": 35.57,
+   "subs": [
+    [
+     "Dos cosas me llenan de asombro",
+     30.161
+    ],
+    [
+     "el cielo estrellado sobre",
+     31.804
+    ],
+    [
+     "mí y la ley moral dentro de mí",
+     33.086
+    ],
+    [
+     "Kant",
+     35.123
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 efectos psicológicos", "que NO conoces"],
+ "referencia": "",
+ "archivo": "155 - 7 efectos psicológicos que NO conoces.mp4",
+ "dice": {"Zeigarnik": "Seigárnik", "Barnum": "Bárnum", "Franklin": "Fránklin"},
+ "puntos": [
+  {"grafico": "f155_zeigarnik", "nombre": "Efecto Zeigarnik", "voz": ["Efecto Zeigarnik: recuerdas mucho mejor lo que dejaste a medias que lo que ya terminaste."]},
+  {"grafico": "f155_pigmalion", "nombre": "Efecto Pigmalión", "voz": ["Efecto Pigmalión: la gente rinde más cuando alguien espera mucho de ella."]},
+  {"grafico": "f155_barnum", "nombre": "Efecto Barnum", "voz": ["Efecto Barnum: crees que una descripción vaga, como la de un horóscopo, habla justo de ti."]},
+  {"grafico": "f155_espectador", "nombre": "Efecto espectador", "voz": ["Efecto espectador: entre más gente ve una emergencia, menos probable es que alguien ayude.", "Si necesitas ayuda, señala a una persona."]},
+  {"grafico": "f155_franklin", "nombre": "Efecto Ben Franklin", "voz": ["Efecto Ben Franklin: le caes mejor a alguien después de que él te hace un favor."]},
+  {"grafico": "f155_exposicion", "nombre": "Efecto de mera exposición", "voz": ["Efecto de mera exposición: algo te gusta más solo porque lo has visto muchas veces."]},
+  {"grafico": "f155_reflector", "nombre": "Efecto reflector", "voz": ["Efecto reflector: crees que todos se fijan en ti.", "En realidad, casi nadie lo nota."]}
+ ]
+}

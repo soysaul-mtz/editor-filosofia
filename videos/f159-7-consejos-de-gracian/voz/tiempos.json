@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 32.823,
+ "puntos": [
+  {
+   "grafico": "f159_jefe",
+   "a": 0.0,
+   "m": 3.474,
+   "b": 3.474,
+   "subs": [
+    [
+     "No opaques al jefe",
+     0.0
+    ],
+    [
+     "toda victoria sobre quien",
+     1.105
+    ],
+    [
+     "manda es odiosa",
+     2.388
+    ]
+   ]
+  },
+  {
+   "grafico": "f159_breve",
+   "a": 3.587,
+   "m": 7.769,
+   "b": 7.769,
+   "subs": [
+    [
+     "Lo bueno",
+     3.587
+    ],
+    [
+     "si breve",
+     4.057
+    ],
+    [
+     "dos veces bueno",
+     4.606
+    ],
+    [
+     "no canses a nadie",
+     5.799
+    ],
+    [
+     "di lo importante y termina",
+     6.597
+    ]
+   ]
+  },
+  {
+   "grafico": "f159_hambre",
+   "a": 7.882,
+   "m": 10.829,
+   "b": 12.835,
+   "subs": [
+    [
+     "Deja con hambre",
+     7.882
+    ],
+    [
+     "lo que se da sin medida",
+     8.802
+    ],
+    [
+     "empalaga",
+     10.047
+    ],
+    [
+     "Deja a la gente queriendo",
+     10.829
+    ],
+    [
+     "un poco más",
+     11.979
+    ]
+   ]
+  },
+  {
+   "grafico": "f159_no",
+   "a": 12.949,
+   "m": 18.838,
+   "b": 18.838,
+   "subs": [
+    [
+     "Saber decir no",
+     12.949
+    ],
+    [
+     "no se concede todo ni",
+     14.032
+    ],
+    [
+     "a todos",
+     15.296
+    ],
+    [
+     "y un no bien dicho deja",
+     15.846
+    ],
+    [
+     "más contento que un sí seco",
+     16.952
+    ]
+   ]
+  },
+  {
+   "grafico": "f159_enemigos",
+   "a": 18.952,
+   "m": 22.567,
+   "b": 22.567,
+   "subs": [
+    [
+     "Usa a tus enemigos",
+     18.952
+    ],
+    [
+     "más le sirven al sabio",
+     19.934
+    ],
+    [
+     "sus enemigos que al necio",
+     20.646
+    ],
+    [
+     "sus amigos",
+     21.839
+    ]
+   ]
+  },
+  {
+   "grafico": "f159_olvidar",
+   "a": 22.68,
+   "m": 27.318,
+   "b": 27.318,
+   "subs": [
+    [
+     "Saber olvidar",
+     22.68
+    ],
+    [
+     "casi siempre recuerdas",
+     23.793
+    ],
+    [
+     "justo lo que más te convendría",
+     24.767
+    ],
+    [
+     "olvidar",
+     26.739
+    ]
+   ]
+  },
+  {
+   "grafico": "f159_sol",
+   "a": 27.432,
+   "m": 30.207,
+   "b": 32.823,
+   "subs": [
+    [
+     "Vete a tiempo",
+     27.432
+    ],
+    [
+     "no esperes a ser sol",
+     28.25
+    ],
+    [
+     "que se pone",
+     29.531
+    ],
+    [
+     "Deja las cosas antes",
+     30.207
+    ],
+    [
+     "de que ellas te dejen",
+     31.564
+    ]
+   ]
+  }
+ ]
+}

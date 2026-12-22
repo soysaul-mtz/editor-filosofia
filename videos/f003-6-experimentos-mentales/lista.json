@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 experimentos mentales",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "003 - 6 experimentos mentales que NO conoces.mp4",
+ "dice": {
+  "Zhuangzi": "Chuang Tsi",
+  "Mary": "Méri",
+  "Nozick": "Nósik",
+  "Putnam": "Pútnam"
+ },
+ "puntos": [
+  {
+   "grafico": "f003_caverna",
+   "nombre": "La caverna de Platón",
+   "voz": [
+    "La caverna de Platón: unos prisioneros solo han visto sombras en una pared y creen que eso es todo.",
+    "Hasta que uno sale y ve el sol."
+   ]
+  },
+  {
+   "grafico": "f003_cubeta",
+   "nombre": "El cerebro en una cubeta",
+   "voz": [
+    "El cerebro en una cubeta: si tu cerebro estuviera en un frasco, conectado a una máquina, sentirías lo mismo que ahora.",
+    "¿Cómo sabes que no lo está?"
+   ]
+  },
+  {
+   "grafico": "f003_mariposa",
+   "nombre": "La mariposa de Zhuangzi",
+   "voz": [
+    "La mariposa de Zhuangzi: soñó que era mariposa, y al despertar no supo si era un hombre o una mariposa soñando ser hombre."
+   ]
+  },
+  {
+   "grafico": "f003_china",
+   "nombre": "La habitación china",
+   "voz": [
+    "La habitación china: alguien que no sabe chino contesta en chino perfecto siguiendo un manual.",
+    "Responder bien no es lo mismo que entender."
+   ]
+  },
+  {
+   "grafico": "f003_mary",
+   "nombre": "El cuarto de Mary",
+   "voz": [
+    "El cuarto de Mary: una científica sabe todo del color, pero siempre vivió en un cuarto en blanco y negro.",
+    "El día que ve el rojo, ¿aprende algo nuevo?"
+   ]
+  },
+  {
+   "grafico": "f003_maquina",
+   "nombre": "La máquina de experiencias",
+   "voz": [
+    "La máquina de experiencias: te conecta a una vida perfecta, pero nada de eso es real.",
+    "¿Te conectarías para siempre?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "boceto": false,
+ "voz_s": 42.256,
+ "puntos": [
+  {
+   "grafico": "f_jesus",
+   "a": 0.0,
+   "m": 3.166,
+   "b": 4.025,
+   "subs": [
+    [
+     "¿De qué le sirve al hombre",
+     0.0
+    ],
+    [
+     "ganar el mundo entero",
+     0.909
+    ],
+    [
+     "si se pierde a sí mismo?",
+     1.906
+    ],
+    [
+     "Jesucristo",
+     3.166
+    ]
+   ]
+  },
+  {
+   "grafico": "f_buda",
+   "a": 4.139,
+   "m": 9.242,
+   "b": 9.632,
+   "subs": [
+    [
+     "Un momento puede cambiar",
+     4.139
+    ],
+    [
+     "un día",
+     5.146
+    ],
+    [
+     "un día puede cambiar",
+     5.627
+    ],
+    [
+     "una vida y una vida puede",
+     6.767
+    ],
+    [
+     "cambiar el mundo",
+     8.189
+    ],
+    [
+     "Buda",
+     9.242
+    ]
+   ]
+  },
+  {
+   "grafico": "f_napoleon",
+   "a": 9.745,
+   "m": 12.804,
+   "b": 13.68,
+   "subs": [
+    [
+     "El hombre más peligroso",
+     9.745
+    ],
+    [
+     "es aquel que ya no tiene",
+     10.807
+    ],
+    [
+     "nada que perder",
+     11.75
+    ],
+    [
+     "Napoleón",
+     12.804
+    ]
+   ]
+  },
+  {
+   "grafico": "f_marco",
+   "a": 13.794,
+   "m": 16.284,
+   "b": 17.019,
+   "subs": [
+    [
+     "El alma se tiñe del color",
+     13.794
+    ],
+    [
+     "de sus pensamientos",
+     14.932
+    ],
+    [
+     "Marco Aurelio",
+     16.284
+    ]
+   ]
+  },
+  {
+   "grafico": "f_socrates",
+   "a": 17.132,
+   "m": 19.432,
+   "b": 20.034,
+   "subs": [
+    [
+     "Cuidado con el vacío",
+     17.132
+    ],
+    [
+     "de una vida demasiado ocupada",
+     17.938
+    ],
+    [
+     "Sócrates",
+     19.432
+    ]
+   ]
+  },
+  {
+   "grafico": "f_gandhi",
+   "a": 20.147,
+   "m": 21.621,
+   "b": 22.046,
+   "subs": [
+    [
+     "Sé el cambio que quieres",
+     20.147
+    ],
+    [
+     "ver en el mundo",
+     20.925
+    ],
+    [
+     "Gandhi",
+     21.621
+    ]
+   ]
+  },
+  {
+   "grafico": "f_confucio",
+   "a": 22.159,
+   "m": 25.148,
+   "b": 25.792,
+   "subs": [
+    [
+     "El hombre que mueve una montaña",
+     22.159
+    ],
+    [
+     "comienza cargando pequeñas",
+     23.352
+    ],
+    [
+     "piedras",
+     24.634
+    ],
+    [
+     "Confucio",
+     25.148
+    ]
+   ]
+  },
+  {
+   "grafico": "f_jung",
+   "a": 25.905,
+   "m": 30.554,
+   "b": 31.409,
+   "subs": [
+    [
+     "Hasta que no hagas consciente",
+     25.905
+    ],
+    [
+     "lo inconsciente",
+     27.044
+    ],
+    [
+     "dirigirá tu vida y tú",
+     27.892
+    ],
+    [
+     "lo llamarás destino",
+     29.304
+    ],
+    [
+     "Carl Jung",
+     30.554
+    ]
+   ]
+  },
+  {
+   "grafico": "f_mandela",
+   "a": 31.522,
+   "m": 35.738,
+   "b": 36.7,
+   "subs": [
+    [
+     "Aprendí que el valor",
+     31.522
+    ],
+    [
+     "no es la ausencia de miedo",
+     32.658
+    ],
+    [
+     "sino el triunfo sobre él",
+     34.107
+    ],
+    [
+     "Nelson Mandela",
+     35.738
+    ]
+   ]
+  },
+  {
+   "grafico": "f_einstein",
+   "a": 36.813,
+   "m": 41.212,
+   "b": 42.256,
+   "subs": [
+    [
+     "Si juzgas a un pez por su forma",
+     36.813
+    ],
+    [
+     "de trepar un árbol",
+     38.182
+    ],
+    [
+     "siempre lo vas a considerar",
+     38.995
+    ],
+    [
+     "un inútil",
+     40.358
+    ],
+    [
+     "Albert Einstein",
+     41.212
+    ]
+   ]
+  }
+ ]
+}

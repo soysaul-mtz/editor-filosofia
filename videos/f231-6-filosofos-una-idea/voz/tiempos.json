@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 33.955,
+ "puntos": [
+  {
+   "grafico": "f231_descartes",
+   "a": 0.0,
+   "m": 2.446,
+   "b": 5.49,
+   "subs": [
+    [
+     "Descartes",
+     0.0
+    ],
+    [
+     "dudó de todo hasta encontrar",
+     0.605
+    ],
+    [
+     "lo único seguro",
+     1.657
+    ],
+    [
+     "Si estoy dudando",
+     2.446
+    ],
+    [
+     "estoy pensando",
+     3.306
+    ],
+    [
+     "pienso",
+     4.153
+    ],
+    [
+     "luego existo",
+     4.677
+    ]
+   ]
+  },
+  {
+   "grafico": "f231_hobbes",
+   "a": 5.603,
+   "m": 9.694,
+   "b": 11.957,
+   "subs": [
+    [
+     "Hobbes",
+     5.603
+    ],
+    [
+     "sin reglas",
+     6.03
+    ],
+    [
+     "la vida sería solitaria",
+     6.753
+    ],
+    [
+     "pobre",
+     7.992
+    ],
+    [
+     "brutal y corta",
+     8.421
+    ],
+    [
+     "Por eso aceptamos un poder",
+     9.694
+    ],
+    [
+     "que ponga orden",
+     10.953
+    ]
+   ]
+  },
+  {
+   "grafico": "f231_locke",
+   "a": 12.07,
+   "m": 14.064,
+   "b": 16.221,
+   "subs": [
+    [
+     "Locke",
+     12.07
+    ],
+    [
+     "naces como una hoja en blanco",
+     12.525
+    ],
+    [
+     "Todo lo que sabes te lo escribió",
+     14.064
+    ],
+    [
+     "la experiencia",
+     15.423
+    ]
+   ]
+  },
+  {
+   "grafico": "f231_hume",
+   "a": 16.334,
+   "m": 19.049,
+   "b": 21.484,
+   "subs": [
+    [
+     "Hume",
+     16.334
+    ],
+    [
+     "la razón es esclava de las pasiones",
+     16.811
+    ],
+    [
+     "Primero sientes",
+     19.049
+    ],
+    [
+     "y luego buscas razones",
+     19.859
+    ]
+   ]
+  },
+  {
+   "grafico": "f231_kant",
+   "a": 21.597,
+   "m": 25.544,
+   "b": 27.823,
+   "subs": [
+    [
+     "Kant",
+     21.597
+    ],
+    [
+     "trata a las personas",
+     22.003
+    ],
+    [
+     "siempre como un fin",
+     22.781
+    ],
+    [
+     "nunca solo como un medio",
+     23.972
+    ],
+    [
+     "Usar a alguien es tratarlo",
+     25.544
+    ],
+    [
+     "como una cosa",
+     26.837
+    ]
+   ]
+  },
+  {
+   "grafico": "f231_wittgenstein",
+   "a": 27.936,
+   "m": 31.778,
+   "b": 33.955,
+   "subs": [
+    [
+     "Wittgenstein",
+     27.936
+    ],
+    [
+     "los límites de mi lenguaje",
+     28.887
+    ],
+    [
+     "son los límites de mi mundo",
+     30.071
+    ],
+    [
+     "Cada palabra que aprendes",
+     31.778
+    ],
+    [
+     "agranda tu mundo",
+     32.809
+    ]
+   ]
+  }
+ ]
+}

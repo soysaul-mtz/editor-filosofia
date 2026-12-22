@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 experimentos mentales",
+  "que cambiaron la ciencia"
+ ],
+ "referencia": "",
+ "archivo": "010 - 6 experimentos mentales que cambiaron la ciencia.mp4",
+ "dice": {
+  "Einstein": "Áinstain",
+  "Maxwell": "Máxuel"
+ },
+ "puntos": [
+  {
+   "grafico": "f010_galileo",
+   "nombre": "Las piedras de Galileo",
+   "voz": [
+    "Las piedras de Galileo: si lo pesado cae más rápido, ¿una piedra chica amarrada a una grande la frena o la acelera?",
+    "La salida: sin aire, todo cae igual."
+   ]
+  },
+  {
+   "grafico": "f010_canon",
+   "nombre": "El cañón de Newton",
+   "voz": [
+    "El cañón de Newton: disparas desde una montaña cada vez más fuerte y la bala cae más lejos.",
+    "Con la fuerza justa, le da la vuelta a la Tierra."
+   ]
+  },
+  {
+   "grafico": "f010_rayo",
+   "nombre": "El rayo de luz de Einstein",
+   "voz": [
+    "El rayo de luz de Einstein: de joven se imaginó corriendo junto a un rayo de luz.",
+    "¿Lo vería quieto? De ahí salió la relatividad."
+   ]
+  },
+  {
+   "grafico": "f010_elevador",
+   "nombre": "El elevador de Einstein",
+   "voz": [
+    "El elevador de Einstein: sin ventanas, no sabrías si estás en la Tierra o en un cohete que acelera.",
+    "La gravedad y la aceleración se sienten igual."
+   ]
+  },
+  {
+   "grafico": "f010_maxwell",
+   "nombre": "El demonio de Maxwell",
+   "voz": [
+    "El demonio de Maxwell: un ser diminuto separa las moléculas rápidas de las lentas sin gastar nada.",
+    "La trampa: para distinguirlas, también gasta energía."
+   ]
+  },
+  {
+   "grafico": "f010_mono",
+   "nombre": "El mono infinito",
+   "voz": [
+    "El mono infinito: tecleando al azar para siempre, escribiría cualquier libro.",
+    "Pero ni en toda la edad del universo acabaría uno."
+   ]
+  }
+ ],
+ "tempo": 1.12
+}

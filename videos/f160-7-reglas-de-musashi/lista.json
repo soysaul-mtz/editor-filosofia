@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 reglas de Musashi", "que NO conoces"],
+ "referencia": "",
+ "archivo": "160 - 7 reglas de Musashi que NO conoces.mp4",
+ "dice": {"Musashi": "Musáshi"},
+ "puntos": [
+  {"grafico": "f160_rectitud", "nombre": "Piensa con rectitud", "voz": ["Piensa con rectitud: un pensamiento torcido te lleva por un camino torcido."]},
+  {"grafico": "f160_entrenar", "nombre": "El camino es entrenar", "voz": ["El camino es entrenar: mil días de práctica para forjarte y diez mil para pulirte."]},
+  {"grafico": "f160_artes", "nombre": "Conoce otras artes", "voz": ["Conoce otras artes: Musashi, el gran espadachín, también pintaba y escribía."]},
+  {"grafico": "f160_ganancia", "nombre": "Ganancia y pérdida", "voz": ["Ganancia y pérdida: antes de actuar, distingue bien qué ganas y qué pierdes."]},
+  {"grafico": "f160_noseve", "nombre": "Mira lo que no se ve", "voz": ["Mira lo que no se ve: lo que decide casi nunca está a la vista."]},
+  {"grafico": "f160_pequeno", "nombre": "Cuida lo pequeño", "voz": ["Cuida lo pequeño: pon atención incluso a lo que parece no importar."]},
+  {"grafico": "f160_inutil", "nombre": "Nada inútil", "voz": ["Nada inútil: no hagas nada que no sirva.", "Cada movimiento de más te cuesta."]}
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 39.402,
+ "puntos": [
+  {
+   "grafico": "f013_albedrio",
+   "a": 0.0,
+   "m": 5.281,
+   "b": 7.111,
+   "subs": [
+    [
+     "¿Decides tú? Libet midió",
+     0.0
+    ],
+    [
+     "que el cerebro prepara",
+     1.561
+    ],
+    [
+     "un movimiento antes de que sientas",
+     2.469
+    ],
+    [
+     "que decidiste moverte",
+     4.113
+    ],
+    [
+     "¿Quién decidió",
+     5.281
+    ],
+    [
+     "entonces?",
+     6.296
+    ]
+   ]
+  },
+  {
+   "grafico": "f013_yo",
+   "a": 7.224,
+   "m": 12.251,
+   "b": 13.91,
+   "subs": [
+    [
+     "¿Dónde está tu yo? Hume",
+     7.224
+    ],
+    [
+     "buscó dentro de sí y solo",
+     8.695
+    ],
+    [
+     "encontró pensamientos",
+     9.805
+    ],
+    [
+     "y sensaciones que pasan",
+     10.758
+    ],
+    [
+     "Nunca encontró al que los tiene",
+     12.251
+    ]
+   ]
+  },
+  {
+   "grafico": "f013_numeros",
+   "a": 14.023,
+   "m": 16.496,
+   "b": 20.606,
+   "subs": [
+    [
+     "¿Las matemáticas se inventan",
+     14.023
+    ],
+    [
+     "o se descubren?",
+     15.556
+    ],
+    [
+     "2 más 2 es 4 en todo",
+     16.496
+    ],
+    [
+     "el universo",
+     17.996
+    ],
+    [
+     "pero nadie ha visto nunca",
+     18.631
+    ],
+    [
+     "un número",
+     19.956
+    ]
+   ]
+  },
+  {
+   "grafico": "f013_muerte",
+   "a": 20.719,
+   "m": 22.872,
+   "b": 26.798,
+   "subs": [
+    [
+     "¿Hay que temerle a la muerte?",
+     20.719
+    ],
+    [
+     "Epicuro decía que no",
+     21.78
+    ],
+    [
+     "Mientras tú estás",
+     22.872
+    ],
+    [
+     "ella no está",
+     23.84
+    ],
+    [
+     "y cuando ella llega",
+     24.884
+    ],
+    [
+     "ya no estás tú",
+     25.828
+    ]
+   ]
+  },
+  {
+   "grafico": "f013_mentira",
+   "a": 26.912,
+   "m": 32.222,
+   "b": 33.317,
+   "subs": [
+    [
+     "Un asesino toca tu puerta",
+     26.912
+    ],
+    [
+     "y pregunta dónde está",
+     28.61
+    ],
+    [
+     "tu amigo",
+     30.022
+    ],
+    [
+     "Kant decía que ni así",
+     30.575
+    ],
+    [
+     "se miente",
+     31.713
+    ],
+    [
+     "¿Tú qué harías?",
+     32.222
+    ]
+   ]
+  },
+  {
+   "grafico": "f013_cinco",
+   "a": 33.431,
+   "m": 37.655,
+   "b": 39.402,
+   "subs": [
+    [
+     "Russell propuso que el mundo",
+     33.431
+    ],
+    [
+     "pudo nacer hace 5 minutos",
+     34.609
+    ],
+    [
+     "con todo y tus recuerdos",
+     36.085
+    ],
+    [
+     "Nada de lo que sabes",
+     37.655
+    ],
+    [
+     "lo puede descartar",
+     38.455
+    ]
+   ]
+  }
+ ]
+}

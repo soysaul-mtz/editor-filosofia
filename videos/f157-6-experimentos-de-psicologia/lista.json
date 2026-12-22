@@ -1,0 +1,59 @@
+{
+ "titulo": [
+  "6 experimentos de psicología",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "157 - 6 experimentos de psicología que NO conoces.mp4",
+ "dice": {
+  "Milgram": "Mílgram",
+  "Asch": "Ash",
+  "Harlow": "Járlou"
+ },
+ "puntos": [
+  {
+   "grafico": "f157_milgram",
+   "nombre": "Experimento de Milgram",
+   "voz": [
+    "Experimento de Milgram: casi dos de cada tres personas dieron la descarga más fuerte solo porque una autoridad se lo pidió.",
+    "Las descargas eran falsas; la obediencia, no."
+   ]
+  },
+  {
+   "grafico": "f157_asch",
+   "nombre": "Experimento de Asch",
+   "voz": [
+    "Experimento de Asch: unos actores elegían a propósito la línea equivocada, y tres de cada cuatro personas los siguieron al menos una vez."
+   ]
+  },
+  {
+   "grafico": "f157_malvavisco",
+   "nombre": "Prueba del malvavisco",
+   "voz": [
+    "Prueba del malvavisco: a unos niños les prometían dos malvaviscos si aguantaban sin comerse el primero.",
+    "Algunos se tapaban los ojos para resistir."
+   ]
+  },
+  {
+   "grafico": "f157_harlow",
+   "nombre": "Monos de Harlow",
+   "voz": [
+    "Monos de Harlow: las crías preferían una mamá de trapo suave a una de alambre que les daba leche."
+   ]
+  },
+  {
+   "grafico": "f157_gorila",
+   "nombre": "Gorila invisible",
+   "voz": [
+    "Gorila invisible: contando pases de balón, la mitad no vio a alguien disfrazado de gorila cruzar en medio."
+   ]
+  },
+  {
+   "grafico": "f157_samaritano",
+   "nombre": "El buen samaritano",
+   "voz": [
+    "El buen samaritano: estudiantes con prisa por dar una plática sobre ayudar al prójimo pasaron de largo junto a un hombre tirado."
+   ]
+  }
+ ]
+}

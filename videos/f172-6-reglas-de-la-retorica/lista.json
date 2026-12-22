@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 reglas de la retórica", "para hablar mejor"],
+ "referencia": "",
+ "archivo": "172 - 6 reglas de la retórica para hablar mejor.mp4",
+ "dice": {},
+ "puntos": [
+  {"grafico": "f172_tres", "nombre": "Enseñar, deleitar, mover", "voz": ["Enseñar, deleitar y mover: para Cicerón, un buen orador explica, hace disfrutar y toca el corazón."]},
+  {"grafico": "f172_entrada", "nombre": "La entrada", "voz": ["La entrada: según Cicerón, el inicio sirve para que te escuchen con buena voluntad, atentos y dispuestos a aprender."]},
+  {"grafico": "f172_decoro", "nombre": "El decoro", "voz": ["El decoro: no se habla igual en un funeral que en una boda.", "Lo que dices tiene que quedarle a quien te oye."]},
+  {"grafico": "f172_entender", "nombre": "Imposible no entenderte", "voz": ["Imposible no entenderte: para Quintiliano no basta con que te puedan entender; habla de modo que sea imposible no entenderte."]},
+  {"grafico": "f172_palacio", "nombre": "El palacio de la memoria", "voz": ["El palacio de la memoria: Simónides recordó a cada invitado de un banquete por el lugar donde estaba sentado.", "Guarda cada idea en un cuarto y recórrelo al hablar."]},
+  {"grafico": "f172_accion", "nombre": "La acción", "voz": ["La acción: a Demóstenes le preguntaron qué era lo primero al hablar en público, y dijo: la acción.", "Lo segundo, la acción, y lo tercero, la acción."]}
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 40.104,
+ "puntos": [
+  {
+   "grafico": "f174_apego",
+   "a": 0.0,
+   "m": 5.202,
+   "b": 5.202,
+   "subs": [
+    [
+     "Teoría del apego",
+     0.0
+    ],
+    [
+     "según Bowlby",
+     0.946
+    ],
+    [
+     "cómo te cuidaron de niño",
+     1.769
+    ],
+    [
+     "deja un molde para cómo",
+     2.905
+    ],
+    [
+     "amas de adulto",
+     4.186
+    ]
+   ]
+  },
+  {
+   "grafico": "f174_jinetes",
+   "a": 5.315,
+   "m": 12.708,
+   "b": 14.101,
+   "subs": [
+    [
+     "Los cuatro jinetes",
+     5.315
+    ],
+    [
+     "Gottman vio que la crítica",
+     6.454
+    ],
+    [
+     "el desprecio",
+     8.09
+    ],
+    [
+     "ponerse a la defensiva",
+     9.099
+    ],
+    [
+     "y cerrarse como muro",
+     10.161
+    ],
+    [
+     "anuncian una ruptura",
+     11.377
+    ],
+    [
+     "El peor es el desprecio",
+     12.708
+    ]
+   ]
+  },
+  {
+   "grafico": "f174_llamados",
+   "a": 14.215,
+   "m": 18.209,
+   "b": 24.372,
+   "subs": [
+    [
+     "Los pequeños llamados",
+     14.215
+    ],
+    [
+     "«mira ese pájaro» es una invitación",
+     15.32
+    ],
+    [
+     "a conectar",
+     17.362
+    ],
+    [
+     "Las parejas que duraron",
+     18.209
+    ],
+    [
+     "respondían casi 9 de cada 10",
+     19.375
+    ],
+    [
+     "veces",
+     21.171
+    ],
+    [
+     "las que se separaron",
+     21.769
+    ],
+    [
+     "una de cada 3",
+     22.912
+    ]
+   ]
+  },
+  {
+   "grafico": "f174_proximidad",
+   "a": 24.485,
+   "m": 29.313,
+   "b": 29.313,
+   "subs": [
+    [
+     "Efecto de proximidad",
+     24.485
+    ],
+    [
+     "en un edificio",
+     25.902
+    ],
+    [
+     "la gente se hacía amiga",
+     26.736
+    ],
+    [
+     "sobre todo de sus vecinos",
+     27.656
+    ],
+    [
+     "de puerta",
+     28.784
+    ]
+   ]
+  },
+  {
+   "grafico": "f174_preguntas",
+   "a": 29.426,
+   "m": 35.71,
+   "b": 35.71,
+   "subs": [
+    [
+     "Las 36 preguntas",
+     29.426
+    ],
+    [
+     "dos desconocidos se hacían",
+     30.783
+    ],
+    [
+     "preguntas cada vez más personales",
+     31.769
+    ],
+    [
+     "y en 45 minutos se sentían",
+     33.209
+    ],
+    [
+     "muy cercanos",
+     34.85
+    ]
+   ]
+  },
+  {
+   "grafico": "f174_reciproco",
+   "a": 35.823,
+   "m": 40.104,
+   "b": 40.104,
+   "subs": [
+    [
+     "Agrado recíproco",
+     35.823
+    ],
+    [
+     "si crees que le caes",
+     36.742
+    ],
+    [
+     "bien a alguien",
+     37.4
+    ],
+    [
+     "lo tratas mejor",
+     37.838
+    ],
+    [
+     "y terminas cayéndole bien",
+     38.82
+    ]
+   ]
+  }
+ ]
+}

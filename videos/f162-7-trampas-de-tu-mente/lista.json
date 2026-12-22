@@ -1,0 +1,15 @@
+{
+ "titulo": ["Las 7 trampas de tu mente", "que NO conoces"],
+ "referencia": "",
+ "archivo": "162 - Las 7 trampas de tu mente que NO conoces.mp4",
+ "dice": {"IKEA": "Ikéa", "statu quo": "estatu cuo"},
+ "puntos": [
+  {"grafico": "f162_perdida", "nombre": "Aversión a la pérdida", "voz": ["Aversión a la pérdida: perder 100 pesos te duele más de lo que te alegra ganar 100."]},
+  {"grafico": "f162_disponibilidad", "nombre": "Sesgo de disponibilidad", "voz": ["Sesgo de disponibilidad: crees que algo es más común solo porque lo recuerdas fácil.", "Por eso el avión asusta más que el coche."]},
+  {"grafico": "f162_ikea", "nombre": "Efecto IKEA", "voz": ["Efecto IKEA: valoras más lo que armaste con tus propias manos, aunque haya quedado chueco."]},
+  {"grafico": "f162_encuadre", "nombre": "Efecto de encuadre", "voz": ["Efecto de encuadre: «sobrevive el 90 %» y «muere el 10 %» dicen lo mismo, pero no decides igual."]},
+  {"grafico": "f162_statuquo", "nombre": "Sesgo del statu quo", "voz": ["Sesgo del statu quo: prefieres que todo siga igual, aunque cambiar te convenga."]},
+  {"grafico": "f162_puntociego", "nombre": "Punto ciego del sesgo", "voz": ["Punto ciego del sesgo: ves clarísimos los sesgos de los demás, pero no los tuyos."]},
+  {"grafico": "f162_control", "nombre": "Ilusión de control", "voz": ["Ilusión de control: crees que puedes influir en lo que es puro azar.", "Por eso tiras los dados más fuerte cuando quieres un número alto."]}
+ ]
+}

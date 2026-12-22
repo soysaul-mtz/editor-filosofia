@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 37.688,
+ "puntos": [
+  {
+   "grafico": "f249_neza",
+   "a": 0.0,
+   "m": 7.136,
+   "b": 9.438,
+   "subs": [
+    [
+     "Nezahualcóyotl",
+     0.0
+    ],
+    [
+     "al rey poeta de Texcoco",
+     1.113
+    ],
+    [
+     "se le atribuye este canto",
+     2.526
+    ],
+    [
+     "aunque sea jade se quiebra",
+     4.035
+    ],
+    [
+     "aunque sea oro se rompe",
+     5.406
+    ],
+    [
+     "No para siempre en la tierra",
+     7.136
+    ],
+    [
+     "solo un poco aquí",
+     8.348
+    ]
+   ]
+  },
+  {
+   "grafico": "f249_paz",
+   "a": 9.552,
+   "m": 12.126,
+   "b": 17.245,
+   "subs": [
+    [
+     "Octavio Paz",
+     9.552
+    ],
+    [
+     "en otros países la muerte",
+     10.354
+    ],
+    [
+     "casi no se nombra",
+     11.384
+    ],
+    [
+     "El mexicano la frecuenta",
+     12.126
+    ],
+    [
+     "la burla",
+     13.364
+    ],
+    [
+     "la acaricia y la festeja",
+     13.933
+    ],
+    [
+     "Lo escribió en El laberinto",
+     15.449
+    ],
+    [
+     "de la soledad",
+     16.679
+    ]
+   ]
+  },
+  {
+   "grafico": "f249_vasconcelos",
+   "a": 17.358,
+   "m": 20.992,
+   "b": 22.656,
+   "subs": [
+    [
+     "José Vasconcelos",
+     17.358
+    ],
+    [
+     "como rector",
+     18.386
+    ],
+    [
+     "le dio a la Universidad",
+     19.039
+    ],
+    [
+     "Nacional su lema",
+     19.915
+    ],
+    [
+     "Por mi raza hablará el espíritu",
+     20.992
+    ]
+   ]
+  },
+  {
+   "grafico": "f249_juarez",
+   "a": 22.769,
+   "m": 27.756,
+   "b": 27.756,
+   "subs": [
+    [
+     "Benito Juárez",
+     22.769
+    ],
+    [
+     "entre los individuos",
+     23.678
+    ],
+    [
+     "como entre las naciones",
+     24.641
+    ],
+    [
+     "el respeto al derecho",
+     25.732
+    ],
+    [
+     "ajeno es la paz",
+     26.675
+    ]
+   ]
+  },
+  {
+   "grafico": "f249_marti",
+   "a": 27.869,
+   "m": 30.482,
+   "b": 32.546,
+   "subs": [
+    [
+     "José Martí",
+     27.869
+    ],
+    [
+     "ser culto es el único",
+     28.597
+    ],
+    [
+     "modo de ser libre",
+     29.605
+    ],
+    [
+     "Por eso pedía maestros",
+     30.482
+    ],
+    [
+     "que fueran hasta el campo",
+     31.446
+    ]
+   ]
+  },
+  {
+   "grafico": "f249_gabo",
+   "a": 32.659,
+   "m": 35.015,
+   "b": 37.688,
+   "subs": [
+    [
+     "García Márquez",
+     32.659
+    ],
+    [
+     "la vida no es la que uno vivió",
+     33.58
+    ],
+    [
+     "sino la que uno recuerda",
+     35.015
+    ],
+    [
+     "y cómo la recuerda para contarla",
+     35.991
+    ]
+   ]
+  }
+ ]
+}

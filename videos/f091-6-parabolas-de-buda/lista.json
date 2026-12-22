@@ -1,0 +1,62 @@
+{
+ "titulo": [
+  "Las 6 parábolas de Buda",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "091 - Las 6 parábolas de Buda que NO conoces.mp4",
+ "dice": {
+  "Angulimala": "Angulímala"
+ },
+ "puntos": [
+  {
+   "grafico": "f091_flecha",
+   "nombre": "La flecha envenenada",
+   "voz": [
+    "La flecha envenenada: un herido no dejaba que le sacaran la flecha hasta saber quién la disparó.",
+    "Murió preguntando. Primero lo urgente."
+   ]
+  },
+  {
+   "grafico": "f091_mostaza",
+   "nombre": "La semilla de mostaza",
+   "voz": [
+    "La semilla de mostaza: una madre le pidió a Buda revivir a su hijo. Él le pidió mostaza de una casa donde no hubiera muerto nadie.",
+    "No encontró ninguna."
+   ]
+  },
+  {
+   "grafico": "f091_elefante",
+   "nombre": "El elefante y los ciegos",
+   "voz": [
+    "El elefante y los ciegos: el que tocó la pata dijo que era una columna; el de la cola, una escoba.",
+    "Cada uno tenía un pedazo de verdad."
+   ]
+  },
+  {
+   "grafico": "f091_insulto",
+   "nombre": "El insulto",
+   "voz": [
+    "El insulto: a quien lo insultaba, Buda le preguntó: si no aceptan tu regalo, ¿de quién es?",
+    "«Tu insulto no lo acepto»."
+   ]
+  },
+  {
+   "grafico": "f091_sal",
+   "nombre": "La sal y el río",
+   "voz": [
+    "La sal y el río: un puño de sal amarga un vaso de agua; en un río, ni se nota.",
+    "Lo mismo pesa menos en una mente grande."
+   ]
+  },
+  {
+   "grafico": "f091_detente",
+   "nombre": "Angulimala",
+   "voz": [
+    "Angulimala: un bandido corría tras Buda y, aunque él caminaba despacio, no lo alcanzaba.",
+    "«Yo ya me detuve; detente tú»."
+   ]
+  }
+ ],
+ "tempo": 1.1
+}

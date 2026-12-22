@@ -1,0 +1,174 @@
+{
+ "boceto": true,
+ "voz_s": 34.384,
+ "puntos": [
+  {
+   "grafico": "f256_sombrero",
+   "a": 0.0,
+   "m": 5.313,
+   "b": 7.391,
+   "subs": [
+    [
+     "El sombrero",
+     0.0
+    ],
+    [
+     "de niño dibujó una boa",
+     0.645
+    ],
+    [
+     "que se había comido un elefante",
+     1.787
+    ],
+    [
+     "y los grandes solo veían",
+     3.426
+    ],
+    [
+     "un sombrero",
+     4.667
+    ],
+    [
+     "Los grandes nunca entienden",
+     5.313
+    ],
+    [
+     "nada solos",
+     6.703
+    ]
+   ]
+  },
+  {
+   "grafico": "f256_bebedor",
+   "a": 7.504,
+   "m": 10.334,
+   "b": 11.816,
+   "subs": [
+    [
+     "El bebedor",
+     7.504
+    ],
+    [
+     "bebe para olvidar que le da",
+     8.1
+    ],
+    [
+     "vergüenza beber",
+     9.49
+    ],
+    [
+     "Un círculo del que no sale",
+     10.334
+    ]
+   ]
+  },
+  {
+   "grafico": "f256_negocios",
+   "a": 11.929,
+   "m": 15.852,
+   "b": 18.228,
+   "subs": [
+    [
+     "El hombre de negocios",
+     11.929
+    ],
+    [
+     "cuenta estrellas todo",
+     13.071
+    ],
+    [
+     "el día porque cree que son suyas",
+     14.114
+    ],
+    [
+     "Pero él no les sirve",
+     15.852
+    ],
+    [
+     "de nada a las estrellas",
+     16.895
+    ]
+   ]
+  },
+  {
+   "grafico": "f256_domesticar",
+   "a": 18.341,
+   "m": 20.228,
+   "b": 23.2,
+   "subs": [
+    [
+     "Domesticar",
+     18.341
+    ],
+    [
+     "quiere decir crear lazos",
+     18.937
+    ],
+    [
+     "Te vuelves responsable",
+     20.228
+    ],
+    [
+     "para siempre de lo que domesticas",
+     21.37
+    ]
+   ]
+  },
+  {
+   "grafico": "f256_esencial",
+   "a": 23.313,
+   "m": 25.547,
+   "b": 27.476,
+   "subs": [
+    [
+     "Lo esencial",
+     23.313
+    ],
+    [
+     "solo se ve bien con el corazón",
+     23.958
+    ],
+    [
+     "Lo esencial es invisible",
+     25.547
+    ],
+    [
+     "a los ojos",
+     26.788
+    ]
+   ]
+  },
+  {
+   "grafico": "f256_rosa",
+   "a": 27.589,
+   "m": 30.618,
+   "b": 34.384,
+   "subs": [
+    [
+     "Tu rosa",
+     27.589
+    ],
+    [
+     "en un jardín vio cinco",
+     28.036
+    ],
+    [
+     "mil rosas iguales a la suya",
+     29.178
+    ],
+    [
+     "Pero el tiempo que perdiste",
+     30.618
+    ],
+    [
+     "por tu rosa es lo que la hace",
+     32.008
+    ],
+    [
+     "tan importante",
+     33.498
+    ]
+   ]
+  }
+ ]
+}

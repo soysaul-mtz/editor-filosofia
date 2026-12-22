@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 33.883,
+ "puntos": [
+  {
+   "grafico": "f228_eudaimonia",
+   "a": 0.0,
+   "m": 3.703,
+   "b": 6.195,
+   "subs": [
+    [
+     "Eudaimonía",
+     0.0
+    ],
+    [
+     "no es la felicidad de un rato",
+     0.862
+    ],
+    [
+     "es una vida bien vivida",
+     2.115
+    ],
+    [
+     "Para Aristóteles",
+     3.703
+    ],
+    [
+     "la meta de todo lo que haces",
+     4.605
+    ]
+   ]
+  },
+  {
+   "grafico": "f228_arete",
+   "a": 6.308,
+   "m": 8.613,
+   "b": 12.553,
+   "subs": [
+    [
+     "Areté",
+     6.308
+    ],
+    [
+     "la excelencia de cada cosa",
+     6.915
+    ],
+    [
+     "La de un cuchillo es cortar",
+     8.613
+    ],
+    [
+     "bien",
+     9.796
+    ],
+    [
+     "la tuya",
+     10.282
+    ],
+    [
+     "llegar a lo mejor que puedes ser",
+     10.796
+    ]
+   ]
+  },
+  {
+   "grafico": "f228_kairos",
+   "a": 12.666,
+   "m": 15.264,
+   "b": 17.295,
+   "subs": [
+    [
+     "Kairós",
+     12.666
+    ],
+    [
+     "no es el tiempo del reloj",
+     13.207
+    ],
+    [
+     "es el momento justo",
+     14.248
+    ],
+    [
+     "Si llegas antes o después",
+     15.264
+    ],
+    [
+     "se te va",
+     16.689
+    ]
+   ]
+  },
+  {
+   "grafico": "f228_ataraxia",
+   "a": 17.408,
+   "m": 20.502,
+   "b": 22.479,
+   "subs": [
+    [
+     "Ataraxia",
+     17.408
+    ],
+    [
+     "la paz de una mente que nada",
+     18.283
+    ],
+    [
+     "sacude",
+     19.937
+    ],
+    [
+     "Para Epicuro",
+     20.502
+    ],
+    [
+     "era el placer más alto",
+     21.082
+    ]
+   ]
+  },
+  {
+   "grafico": "f228_fronesis",
+   "a": 22.592,
+   "m": 24.611,
+   "b": 27.96,
+   "subs": [
+    [
+     "Frónesis",
+     22.592
+    ],
+    [
+     "la sabiduría práctica",
+     23.207
+    ],
+    [
+     "No basta con saber qué",
+     24.611
+    ],
+    [
+     "es lo correcto",
+     25.542
+    ],
+    [
+     "hay que saber hacerlo",
+     26.334
+    ],
+    [
+     "en cada caso",
+     27.159
+    ]
+   ]
+  },
+  {
+   "grafico": "f228_filautia",
+   "a": 28.073,
+   "m": 29.594,
+   "b": 33.883,
+   "subs": [
+    [
+     "Filautía",
+     28.073
+    ],
+    [
+     "el amor propio",
+     28.77
+    ],
+    [
+     "Aristóteles distinguía",
+     29.594
+    ],
+    [
+     "el sano",
+     30.383
+    ],
+    [
+     "que te hace mejor",
+     30.853
+    ],
+    [
+     "del egoísta",
+     31.741
+    ],
+    [
+     "que solo toma para sí",
+     32.486
+    ]
+   ]
+  }
+ ]
+}

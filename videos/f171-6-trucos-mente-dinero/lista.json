@@ -1,0 +1,57 @@
+{
+ "titulo": [
+  "6 trucos de tu mente",
+  "con el dinero"
+ ],
+ "referencia": "",
+ "archivo": "171 - 6 trucos de tu mente con el dinero.mp4",
+ "dice": {},
+ "puntos": [
+  {
+   "grafico": "f171_precio99",
+   "nombre": "Precios con 99",
+   "voz": [
+    "Precios con 99: 199 pesos se sienten mucho más baratos que 200, porque tu mente se queda con el primer número."
+   ]
+  },
+  {
+   "grafico": "f171_dotacion",
+   "nombre": "Efecto dotación",
+   "voz": [
+    "Efecto dotación: lo que es tuyo te parece que vale más.",
+    "En un experimento, los dueños de una taza pedían más del doble de lo que otros pagarían por ella."
+   ]
+  },
+  {
+   "grafico": "f171_descuento",
+   "nombre": "Descuento hiperbólico",
+   "voz": [
+    "Descuento hiperbólico: prefieres 100 pesos hoy que 110 mañana.",
+    "Pero si es en 30 días o en 31, sí esperas."
+   ]
+  },
+  {
+   "grafico": "f171_dolor",
+   "nombre": "Dolor de pagar",
+   "voz": [
+    "Dolor de pagar: soltar billetes duele; pasar la tarjeta, casi no.",
+    "Por eso con tarjeta gastas más."
+   ]
+  },
+  {
+   "grafico": "f171_senuelo",
+   "nombre": "Efecto señuelo",
+   "voz": [
+    "Efecto señuelo: si las palomitas medianas cuestan casi lo mismo que las grandes, te llevas las grandes.",
+    "La mediana estaba ahí para eso."
+   ]
+  },
+  {
+   "grafico": "f171_billete",
+   "nombre": "El billete grande",
+   "voz": [
+    "El billete grande: un billete de 500 te cuesta romperlo; cinco de 100 se te van sin darte cuenta."
+   ]
+  }
+ ]
+}

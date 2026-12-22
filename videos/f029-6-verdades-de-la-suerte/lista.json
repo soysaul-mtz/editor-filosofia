@@ -1,0 +1,62 @@
+{
+ "titulo": [
+  "6 verdades sobre la suerte",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "029 - 6 verdades sobre la suerte que NO conoces.mp4",
+ "dice": {
+  "Wiseman": "Uáisman",
+  "Taleb": "Táleb"
+ },
+ "puntos": [
+  {
+   "grafico": "f029_mano",
+   "nombre": "La mano caliente",
+   "voz": [
+    "La mano caliente: se dijo que las rachas en el basquetbol eran ilusión.",
+    "En 2018 hallaron un error: sí existen, pero son chicas."
+   ]
+  },
+  {
+   "grafico": "f029_loteria",
+   "nombre": "El valor esperado",
+   "voz": [
+    "El valor esperado: lo que puedes ganar por la probabilidad de ganarlo.",
+    "En la lotería vale menos que el boleto."
+   ]
+  },
+  {
+   "grafico": "f029_cisne",
+   "nombre": "El cisne negro",
+   "voz": [
+    "El cisne negro: en Europa todos los cisnes eran blancos, hasta que en Australia apareció uno negro.",
+    "Lo que nunca has visto también pasa."
+   ]
+  },
+  {
+   "grafico": "f029_moral",
+   "nombre": "La suerte moral",
+   "voz": [
+    "La suerte moral: dos manejan borrachos y solo uno atropella a alguien.",
+    "Solo a uno lo juzgamos."
+   ]
+  },
+  {
+   "grafico": "f029_resultado",
+   "nombre": "El sesgo de resultado",
+   "voz": [
+    "El sesgo de resultado: juzgas una decisión por cómo salió, no por si era buena.",
+    "Ganar apostando tu casa no la vuelve buena idea."
+   ]
+  },
+  {
+   "grafico": "f029_periodico",
+   "nombre": "El periódico de Wiseman",
+   "voz": [
+    "El periódico de Wiseman: pidió contar las fotos de un periódico; una página decía: deja de contar, hay 43.",
+    "Los que se sentían con suerte la vieron."
+   ]
+  }
+ ]
+}

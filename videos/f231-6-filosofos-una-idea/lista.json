@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 filósofos", "en una sola idea"],
+ "referencia": "",
+ "archivo": "231 - 6 filósofos en una sola idea.mp4",
+ "dice": {"Hobbes": "Jobs", "Locke": "Lok", "Wittgenstein": "Vítguenshtain"},
+ "puntos": [
+  {"grafico": "f231_descartes", "nombre": "René Descartes", "voz": ["Descartes: dudó de todo hasta encontrar lo único seguro.", "Si estoy dudando, estoy pensando: pienso, luego existo."]},
+  {"grafico": "f231_hobbes", "nombre": "Thomas Hobbes", "voz": ["Hobbes: sin reglas, la vida sería solitaria, pobre, brutal y corta.", "Por eso aceptamos un poder que ponga orden."]},
+  {"grafico": "f231_locke", "nombre": "John Locke", "voz": ["Locke: naces como una hoja en blanco.", "Todo lo que sabes te lo escribió la experiencia."]},
+  {"grafico": "f231_hume", "nombre": "David Hume", "voz": ["Hume: la razón es esclava de las pasiones.", "Primero sientes, y luego buscas razones."]},
+  {"grafico": "f231_kant", "nombre": "Immanuel Kant", "voz": ["Kant: trata a las personas siempre como un fin, nunca solo como un medio.", "Usar a alguien es tratarlo como una cosa."]},
+  {"grafico": "f231_wittgenstein", "nombre": "Ludwig Wittgenstein", "voz": ["Wittgenstein: los límites de mi lenguaje son los límites de mi mundo.", "Cada palabra que aprendes agranda tu mundo."]}
+ ]
+}

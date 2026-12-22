@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 41.209,
+ "puntos": [
+  {
+   "grafico": "f012_comunes",
+   "a": 0.0,
+   "m": 3.844,
+   "b": 6.465,
+   "subs": [
+    [
+     "La tragedia de los comunes",
+     0.0
+    ],
+    [
+     "el pasto es de todos",
+     1.294
+    ],
+    [
+     "y cada pastor mete una vaca más",
+     2.192
+    ],
+    [
+     "A cada uno le conviene",
+     3.844
+    ],
+    [
+     "y entre todos se acaban",
+     4.893
+    ],
+    [
+     "el pasto",
+     5.934
+    ]
+   ]
+  },
+  {
+   "grafico": "f012_ciervo",
+   "a": 6.578,
+   "m": 11.463,
+   "b": 12.463,
+   "subs": [
+    [
+     "La caza del ciervo",
+     6.578
+    ],
+    [
+     "juntos cazan un ciervo",
+     7.551
+    ],
+    [
+     "pero si uno se va tras",
+     8.635
+    ],
+    [
+     "una liebre",
+     9.653
+    ],
+    [
+     "el ciervo se escapa",
+     10.176
+    ],
+    [
+     "Lo contó Rousseau",
+     11.463
+    ]
+   ]
+  },
+  {
+   "grafico": "f012_ultimatum",
+   "a": 12.576,
+   "m": 18.708,
+   "b": 21.655,
+   "subs": [
+    [
+     "El juego del ultimátum",
+     12.576
+    ],
+    [
+     "uno reparte 100 pesos",
+     14.164
+    ],
+    [
+     "y",
+     15.675
+    ],
+    [
+     "si el otro no acepta",
+     15.928
+    ],
+    [
+     "nadie gana nada",
+     17.294
+    ],
+    [
+     "Mucha gente rechaza una oferta",
+     18.708
+    ],
+    [
+     "injusta",
+     20.076
+    ],
+    [
+     "aunque pierda",
+     20.592
+    ]
+   ]
+  },
+  {
+   "grafico": "f012_abilene",
+   "a": 21.768,
+   "m": 25.971,
+   "b": 28.87,
+   "subs": [
+    [
+     "La paradoja de Abilene",
+     21.768
+    ],
+    [
+     "una familia maneja horas",
+     23.071
+    ],
+    [
+     "hasta un pueblo al que nadie",
+     24.012
+    ],
+    [
+     "quería ir",
+     25.294
+    ],
+    [
+     "Cada uno dijo que sí",
+     25.971
+    ],
+    [
+     "porque creyó que los demás",
+     26.925
+    ],
+    [
+     "querían",
+     28.227
+    ]
+   ]
+  },
+  {
+   "grafico": "f012_subasta",
+   "a": 28.983,
+   "m": 32.943,
+   "b": 35.326,
+   "subs": [
+    [
+     "La subasta del dólar",
+     28.983
+    ],
+    [
+     "se subasta 1 dólar",
+     30.047
+    ],
+    [
+     "pero el segundo lugar",
+     31.091
+    ],
+    [
+     "también paga",
+     31.992
+    ],
+    [
+     "La gente acaba ofreciendo",
+     32.943
+    ],
+    [
+     "más de 1 dólar por 1 dólar",
+     33.853
+    ]
+   ]
+  },
+  {
+   "grafico": "f012_braess",
+   "a": 35.439,
+   "m": 38.847,
+   "b": 41.209,
+   "subs": [
+    [
+     "La paradoja de Braess",
+     35.439
+    ],
+    [
+     "abrir una calle nueva",
+     36.677
+    ],
+    [
+     "puede hacer más lento",
+     37.368
+    ],
+    [
+     "el tráfico",
+     38.266
+    ],
+    [
+     "Todos toman el atajo",
+     38.847
+    ],
+    [
+     "y todos llegan más tarde",
+     39.888
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 lecciones de sabios",
+  "para padres e hijos"
+ ],
+ "referencia": "",
+ "archivo": "104 - 6 lecciones de sabios para padres e hijos.mp4",
+ "dice": {
+  "Khalil Gibran": "Jalil Yibrán",
+  "Winnicott": "Uínicot",
+  "Erik Erikson": "Érik Érikson"
+ },
+ "puntos": [
+  {
+   "grafico": "f104_arco",
+   "nombre": "El arco y las flechas",
+   "voz": [
+    "El arco y las flechas: Khalil Gibran escribió que tus hijos no son tuyos, son hijos de la vida.",
+    "Tú eres el arco; ellos, las flechas."
+   ]
+  },
+  {
+   "grafico": "f104_buena",
+   "nombre": "Suficientemente buena",
+   "voz": [
+    "Suficientemente buena: para Winnicott, un niño no necesita una madre perfecta,",
+    "sino una suficientemente buena."
+   ]
+  },
+  {
+   "grafico": "f104_comer",
+   "nombre": "Más que darles de comer",
+   "voz": [
+    "Más que darles de comer: Confucio decía que alimentar a los padres no basta;",
+    "eso se hace hasta con un caballo. Lo que falta es respeto."
+   ]
+  },
+  {
+   "grafico": "f104_familias",
+   "nombre": "Familias felices",
+   "voz": [
+    "Familias felices: así empieza Ana Karenina, de Tolstói:",
+    "todas las familias felices se parecen; cada familia infeliz lo es a su manera."
+   ]
+  },
+  {
+   "grafico": "f104_querer",
+   "nombre": "Dos formas de querer",
+   "voz": [
+    "Dos formas de querer: para Séneca, la madre quiere a sus hijos en su regazo; el padre, que madruguen a estudiar.",
+    "Las dos son amor."
+   ]
+  },
+  {
+   "grafico": "f104_generar",
+   "nombre": "Generatividad",
+   "voz": [
+    "Generatividad: para Erik Erikson, pasados los 40, tu gran tarea es cuidar a los que vienen.",
+    "Si no, te estancas."
+   ]
+  }
+ ]
+}

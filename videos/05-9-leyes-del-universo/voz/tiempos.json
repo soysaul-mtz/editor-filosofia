@@ -1,0 +1,226 @@
+{
+ "boceto": false,
+ "voz_s": 42.579,
+ "puntos": [
+  {
+   "grafico": "ockham",
+   "a": 0.0,
+   "m": 3.846,
+   "b": 3.846,
+   "subs": [
+    [
+     "Navaja de Ockham",
+     0.0
+    ],
+    [
+     "la explicación más sencilla",
+     1.122
+    ],
+    [
+     "suele ser la correcta",
+     2.436
+    ]
+   ]
+  },
+  {
+   "grafico": "hanlon",
+   "a": 3.959,
+   "m": 9.177,
+   "b": 9.177,
+   "subs": [
+    [
+     "Navaja de Hanlon",
+     3.959
+    ],
+    [
+     "nunca atribuyas a la malicia",
+     5.301
+    ],
+    [
+     "lo que se explica bien",
+     6.572
+    ],
+    [
+     "con la torpeza o la distracción",
+     7.448
+    ]
+   ]
+  },
+  {
+   "grafico": "parkinson",
+   "a": 9.29,
+   "m": 12.71,
+   "b": 12.71,
+   "subs": [
+    [
+     "Ley de Parkinson",
+     9.29
+    ],
+    [
+     "el trabajo se expande",
+     10.338
+    ],
+    [
+     "hasta llenar el tiempo",
+     11.335
+    ],
+    [
+     "que le des",
+     12.211
+    ]
+   ]
+  },
+  {
+   "grafico": "peter",
+   "a": 12.823,
+   "m": 17.385,
+   "b": 17.385,
+   "subs": [
+    [
+     "Principio de Peter",
+     12.823
+    ],
+    [
+     "la gente asciende hasta",
+     13.794
+    ],
+    [
+     "un puesto en el que ya no sabe",
+     14.55
+    ],
+    [
+     "hacer bien su trabajo",
+     15.481
+    ],
+    [
+     "y ahí se queda",
+     16.492
+    ]
+   ]
+  },
+  {
+   "grafico": "hick",
+   "a": 17.499,
+   "m": 21.2,
+   "b": 23.352,
+   "subs": [
+    [
+     "Ley de Hick",
+     17.499
+    ],
+    [
+     "cuantas más opciones",
+     18.154
+    ],
+    [
+     "más lento tomas las decisiones",
+     19.301
+    ],
+    [
+     "Recorta el menú y decidirás",
+     21.2
+    ],
+    [
+     "más rápido",
+     22.581
+    ]
+   ]
+  },
+  {
+   "grafico": "goodhart",
+   "a": 23.465,
+   "m": 27.745,
+   "b": 27.745,
+   "subs": [
+    [
+     "Ley de Goodhart",
+     23.465
+    ],
+    [
+     "cuando una medida se convierte",
+     24.62
+    ],
+    [
+     "en el objetivo",
+     25.596
+    ],
+    [
+     "deja de ser una buena medida",
+     26.344
+    ]
+   ]
+  },
+  {
+   "grafico": "dunning",
+   "a": 27.858,
+   "m": 31.748,
+   "b": 31.748,
+   "subs": [
+    [
+     "Efecto Dunning-Kruger",
+     27.858
+    ],
+    [
+     "cuanto menos sabes",
+     29.168
+    ],
+    [
+     "más sobreestimas lo que sabes",
+     30.072
+    ]
+   ]
+  },
+  {
+   "grafico": "chesterton",
+   "a": 31.861,
+   "m": 35.802,
+   "b": 35.802,
+   "subs": [
+    [
+     "La cerca de Chesterton",
+     31.861
+    ],
+    [
+     "no destruyas algo sin antes",
+     33.202
+    ],
+    [
+     "saber por qué se construyó",
+     34.232
+    ]
+   ]
+  },
+  {
+   "grafico": "brooks",
+   "a": 35.915,
+   "m": 42.579,
+   "b": 42.579,
+   "subs": [
+    [
+     "Ley de Brooks",
+     35.915
+    ],
+    [
+     "si metes más gente en un proyecto",
+     36.707
+    ],
+    [
+     "que ya va atrasado",
+     38.153
+    ],
+    [
+     "se va a atrasar aún más",
+     39.04
+    ],
+    [
+     "porque subestimamos el tiempo",
+     40.323
+    ],
+    [
+     "de coordinar",
+     41.769
+    ]
+   ]
+  }
+ ]
+}

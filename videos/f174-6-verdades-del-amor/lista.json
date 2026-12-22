@@ -1,0 +1,58 @@
+{
+ "titulo": [
+  "6 verdades del amor",
+  "según la psicología"
+ ],
+ "referencia": "",
+ "archivo": "174 - 6 verdades del amor según la psicología.mp4",
+ "dice": {
+  "Bowlby": "Bóulbi",
+  "Gottman": "Gótman"
+ },
+ "puntos": [
+  {
+   "grafico": "f174_apego",
+   "nombre": "Teoría del apego",
+   "voz": [
+    "Teoría del apego: según Bowlby, cómo te cuidaron de niño deja un molde para cómo amas de adulto."
+   ]
+  },
+  {
+   "grafico": "f174_jinetes",
+   "nombre": "Los cuatro jinetes",
+   "voz": [
+    "Los cuatro jinetes: Gottman vio que la crítica, el desprecio, ponerse a la defensiva y cerrarse como muro anuncian una ruptura.",
+    "El peor es el desprecio."
+   ]
+  },
+  {
+   "grafico": "f174_llamados",
+   "nombre": "Los pequeños llamados",
+   "voz": [
+    "Los pequeños llamados: «mira ese pájaro» es una invitación a conectar.",
+    "Las parejas que duraron respondían casi 9 de cada 10 veces; las que se separaron, una de cada 3."
+   ]
+  },
+  {
+   "grafico": "f174_proximidad",
+   "nombre": "Efecto de proximidad",
+   "voz": [
+    "Efecto de proximidad: en un edificio, la gente se hacía amiga sobre todo de sus vecinos de puerta."
+   ]
+  },
+  {
+   "grafico": "f174_preguntas",
+   "nombre": "Las 36 preguntas",
+   "voz": [
+    "Las 36 preguntas: dos desconocidos se hacían preguntas cada vez más personales, y en 45 minutos se sentían muy cercanos."
+   ]
+  },
+  {
+   "grafico": "f174_reciproco",
+   "nombre": "Agrado recíproco",
+   "voz": [
+    "Agrado recíproco: si crees que le caes bien a alguien, lo tratas mejor, y terminas cayéndole bien."
+   ]
+  }
+ ]
+}

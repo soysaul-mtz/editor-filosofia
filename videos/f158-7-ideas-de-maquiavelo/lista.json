@@ -1,0 +1,14 @@
+{
+ "titulo": ["7 ideas de Maquiavelo", "que NO conoces"],
+ "referencia": "",
+ "archivo": "158 - 7 ideas de Maquiavelo que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "f158_temido", "nombre": "Temido antes que amado", "voz": ["Temido antes que amado: si no puedes ser las dos cosas, es más seguro ser temido que amado."]},
+  {"grafico": "f158_zorro", "nombre": "El zorro y el león", "voz": ["El zorro y el león: el león no ve las trampas y el zorro no puede con los lobos.", "Sé zorro para verlas y león para espantarlos."]},
+  {"grafico": "f158_rio", "nombre": "La fortuna es un río", "voz": ["La fortuna es un río: cuando se desborda nadie lo detiene; por eso los diques se hacen en tiempo de calma."]},
+  {"grafico": "f158_dano", "nombre": "El daño, de una vez", "voz": ["El daño, de una vez: lo malo se hace todo junto, y lo bueno, poco a poco, para que se saboree."]},
+  {"grafico": "f158_nuevo", "nombre": "Lo nuevo tiene enemigos", "voz": ["Lo nuevo tiene enemigos: quien ganaba con lo viejo te ataca, y quien gana con lo nuevo te defiende a medias."]},
+  {"grafico": "f158_aduladores", "nombre": "Huye de los aduladores", "voz": ["Huye de los aduladores: solo te libras de ellos si la gente sabe que decirte la verdad no te ofende."]},
+  {"grafico": "f158_patrimonio", "nombre": "Padre y patrimonio", "voz": ["Padre y patrimonio: la gente olvida antes la muerte de su padre que la pérdida de su patrimonio."]}
+ ]
+}

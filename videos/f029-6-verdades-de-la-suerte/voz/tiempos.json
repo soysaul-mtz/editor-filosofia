@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 41.797,
+ "puntos": [
+  {
+   "grafico": "f029_mano",
+   "a": 0.0,
+   "m": 3.577,
+   "b": 7.001,
+   "subs": [
+    [
+     "La mano caliente",
+     0.0
+    ],
+    [
+     "se dijo que las rachas",
+     0.862
+    ],
+    [
+     "en el basquetbol eran ilusión",
+     1.848
+    ],
+    [
+     "En 2018 hallaron un error",
+     3.577
+    ],
+    [
+     "sí existen",
+     5.17
+    ],
+    [
+     "pero son chicas",
+     6.089
+    ]
+   ]
+  },
+  {
+   "grafico": "f029_loteria",
+   "a": 7.114,
+   "m": 10.443,
+   "b": 12.432,
+   "subs": [
+    [
+     "El valor esperado",
+     7.114
+    ],
+    [
+     "lo que puedes ganar por la probabilidad",
+     8.142
+    ],
+    [
+     "de ganarlo",
+     9.829
+    ],
+    [
+     "En la lotería vale menos",
+     10.443
+    ],
+    [
+     "que el boleto",
+     11.757
+    ]
+   ]
+  },
+  {
+   "grafico": "f029_cisne",
+   "a": 12.545,
+   "m": 18.798,
+   "b": 20.869,
+   "subs": [
+    [
+     "El cisne negro",
+     12.545
+    ],
+    [
+     "en Europa todos los cisnes",
+     13.564
+    ],
+    [
+     "eran blancos",
+     15.119
+    ],
+    [
+     "hasta que en Australia",
+     15.882
+    ],
+    [
+     "apareció uno negro",
+     17.03
+    ],
+    [
+     "Lo que nunca has visto",
+     18.798
+    ],
+    [
+     "también pasa",
+     19.94
+    ]
+   ]
+  },
+  {
+   "grafico": "f029_moral",
+   "a": 20.982,
+   "m": 24.557,
+   "b": 26.253,
+   "subs": [
+    [
+     "La suerte moral",
+     20.982
+    ],
+    [
+     "dos manejan borrachos",
+     22.129
+    ],
+    [
+     "y solo uno atropella",
+     23.05
+    ],
+    [
+     "a alguien",
+     24.025
+    ],
+    [
+     "Solo a uno lo juzgamos",
+     24.557
+    ]
+   ]
+  },
+  {
+   "grafico": "f029_resultado",
+   "a": 26.366,
+   "m": 30.958,
+   "b": 33.208,
+   "subs": [
+    [
+     "El sesgo de resultado",
+     26.366
+    ],
+    [
+     "juzgas una decisión por cómo",
+     27.513
+    ],
+    [
+     "salió",
+     29.287
+    ],
+    [
+     "no por si era buena",
+     29.793
+    ],
+    [
+     "Ganar apostando tu casa",
+     30.958
+    ],
+    [
+     "no la vuelve buena idea",
+     31.965
+    ]
+   ]
+  },
+  {
+   "grafico": "f029_periodico",
+   "a": 33.322,
+   "m": 39.555,
+   "b": 41.797,
+   "subs": [
+    [
+     "El periódico de Wiseman",
+     33.322
+    ],
+    [
+     "pidió contar las fotos",
+     34.626
+    ],
+    [
+     "de un periódico",
+     35.567
+    ],
+    [
+     "una página decía",
+     36.309
+    ],
+    [
+     "deja de contar, hay 43",
+     37.343
+    ],
+    [
+     "Los que se sentían con suerte",
+     39.555
+    ],
+    [
+     "la vieron",
+     41.099
+    ]
+   ]
+  }
+ ]
+}

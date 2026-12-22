@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 40.67,
+ "puntos": [
+  {
+   "grafico": "f097_tambor",
+   "a": 0.0,
+   "m": 4.158,
+   "b": 6.895,
+   "subs": [
+    [
+     "Zhuangzi",
+     0.0
+    ],
+    [
+     "cuando murió su esposa",
+     0.416
+    ],
+    [
+     "lo encontraron cantando",
+     1.334
+    ],
+    [
+     "y tocando una vasija",
+     2.408
+    ],
+    [
+     "como tambor",
+     3.427
+    ],
+    [
+     "Lloró",
+     4.158
+    ],
+    [
+     "y luego entendió que ella",
+     4.525
+    ],
+    [
+     "seguía el paso de las estaciones",
+     5.488
+    ]
+   ]
+  },
+  {
+   "grafico": "f097_rueda",
+   "a": 7.008,
+   "m": 11.912,
+   "b": 14.771,
+   "subs": [
+    [
+     "Boecio",
+     7.008
+    ],
+    [
+     "preso y esperando su ejecución",
+     7.601
+    ],
+    [
+     "escribió La consolación",
+     9.348
+    ],
+    [
+     "de la filosofía",
+     10.949
+    ],
+    [
+     "La fortuna es una rueda",
+     11.912
+    ],
+    [
+     "hoy arriba",
+     13.087
+    ],
+    [
+     "mañana abajo",
+     13.713
+    ]
+   ]
+  },
+  {
+   "grafico": "f097_carta",
+   "a": 14.884,
+   "m": 18.999,
+   "b": 20.526,
+   "subs": [
+    [
+     "Cicerón",
+     14.884
+    ],
+    [
+     "al morir su hija Tulia",
+     15.588
+    ],
+    [
+     "se escribió una consolación",
+     16.765
+    ],
+    [
+     "a sí mismo",
+     18.287
+    ],
+    [
+     "Dijo que nadie lo había",
+     18.999
+    ],
+    [
+     "hecho antes",
+     19.831
+    ]
+   ]
+  },
+  {
+   "grafico": "f097_amigo",
+   "a": 20.639,
+   "m": 24.399,
+   "b": 26.239,
+   "subs": [
+    [
+     "Montaigne",
+     20.639
+    ],
+    [
+     "perdió a su mejor amigo",
+     21.383
+    ],
+    [
+     "La Boétie",
+     22.71
+    ],
+    [
+     "¿Por qué lo quería tanto?",
+     23.311
+    ],
+    [
+     "«Porque era él",
+     24.399
+    ],
+    [
+     "porque era yo»",
+     25.279
+    ]
+   ]
+  },
+  {
+   "grafico": "f097_miedo",
+   "a": 26.352,
+   "m": 31.528,
+   "b": 33.733,
+   "subs": [
+    [
+     "Marco Aurelio",
+     26.352
+    ],
+    [
+     "vio morir a varios de sus hijos",
+     27.16
+    ],
+    [
+     "Escribió",
+     28.721
+    ],
+    [
+     "otros piden no perder",
+     29.47
+    ],
+    [
+     "a su hijo",
+     30.877
+    ],
+    [
+     "Tú pide no tener miedo",
+     31.528
+    ],
+    [
+     "de perderlo",
+     32.975
+    ]
+   ]
+  },
+  {
+   "grafico": "f097_naufragio",
+   "a": 33.846,
+   "m": 37.661,
+   "b": 40.67,
+   "subs": [
+    [
+     "Zenón",
+     33.846
+    ],
+    [
+     "perdió su carga en un naufragio",
+     34.308
+    ],
+    [
+     "y así llegó a la filosofía",
+     35.89
+    ],
+    [
+     "Después dijo",
+     37.661
+    ],
+    [
+     "«hice un buen viaje cuando naufragué»",
+     38.496
+    ]
+   ]
+  }
+ ]
+}

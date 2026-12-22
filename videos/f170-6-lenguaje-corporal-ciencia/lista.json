@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 datos del lenguaje corporal",
+  "según la ciencia"
+ ],
+ "referencia": "",
+ "archivo": "170 - 6 datos del lenguaje corporal según la ciencia.mp4",
+ "dice": {
+  "7-38-55": "siete, treinta y ocho, cincuenta y cinco",
+  "Mehrabian": "Merábian",
+  "Duchenne": "Dushén"
+ },
+ "puntos": [
+  {
+   "grafico": "f170_mito",
+   "nombre": "El mito del 7-38-55",
+   "voz": [
+    "El mito del 7-38-55: no es cierto que el 93% de lo que comunicas sea tono y cuerpo.",
+    "Mehrabian solo midió palabras sueltas sobre sentimientos."
+   ]
+  },
+  {
+   "grafico": "f170_rebanadas",
+   "nombre": "Rebanadas finas",
+   "voz": [
+    "Rebanadas finas: con ver a un maestro 30 segundos sin sonido, unos desconocidos predijeron cómo lo calificarían sus alumnos."
+   ]
+  },
+  {
+   "grafico": "f170_duchenne",
+   "nombre": "Sonrisa de Duchenne",
+   "voz": [
+    "Sonrisa de Duchenne: la sonrisa sincera arruga los ojos; la de compromiso casi siempre mueve solo la boca."
+   ]
+  },
+  {
+   "grafico": "f170_camaleon",
+   "nombre": "Efecto camaleón",
+   "voz": [
+    "Efecto camaleón: copias sin darte cuenta la postura de quien tienes enfrente.",
+    "Y si alguien te imita, te cae mejor."
+   ]
+  },
+  {
+   "grafico": "f170_mentira",
+   "nombre": "Detectar una mentira",
+   "voz": [
+    "Detectar una mentira: en cientos de estudios la gente acierta el 54%, casi como echar una moneda.",
+    "Y no, quien miente no siempre esquiva la mirada."
+   ]
+  },
+  {
+   "grafico": "f170_pose",
+   "nombre": "La pose de superhéroe",
+   "voz": [
+    "La pose de superhéroe: las manos en la cintura no cambian tus hormonas.",
+    "Ese resultado no se pudo repetir."
+   ]
+  }
+ ]
+}

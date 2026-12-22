@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 manías de filósofos",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "105 - 6 manías de filósofos que NO conoces.mp4",
+ "dice": {
+  "Hobbes": "Jobs",
+  "Benjamin Franklin": "Bényamin Fránklin",
+  "Schopenhauer": "Shópenjauer",
+  "Wittgenstein": "Vítguenshtain"
+ },
+ "puntos": [
+  {
+   "grafico": "f105_pie",
+   "nombre": "Pensar de pie",
+   "voz": [
+    "Pensar de pie: en plena campaña militar, Sócrates se quedó parado pensando de un amanecer al siguiente.",
+    "Saludó al sol y se fue."
+   ]
+  },
+  {
+   "grafico": "f105_rapado",
+   "nombre": "Media cabeza rapada",
+   "voz": [
+    "Media cabeza rapada: Demóstenes se rapaba la mitad de la cabeza para no salir de casa,",
+    "y así practicar sus discursos por meses."
+   ]
+  },
+  {
+   "grafico": "f105_cantar",
+   "nombre": "Cantar en la cama",
+   "voz": [
+    "Cantar en la cama: Hobbes, de noche y con la puerta cerrada, cantaba en voz alta por su salud.",
+    "Vivió 91 años."
+   ]
+  },
+  {
+   "grafico": "f105_preguntas",
+   "nombre": "Dos preguntas",
+   "voz": [
+    "Dos preguntas: Benjamin Franklin empezaba el día preguntándose: ¿qué bien haré hoy?",
+    "Y lo cerraba con: ¿qué bien hice hoy?"
+   ]
+  },
+  {
+   "grafico": "f105_flauta",
+   "nombre": "La flauta diaria",
+   "voz": [
+    "La flauta diaria: Schopenhauer, el filósofo más pesimista, tocaba la flauta todos los días antes de comer."
+   ]
+  },
+  {
+   "grafico": "f105_cine",
+   "nombre": "Vaqueros en primera fila",
+   "voz": [
+    "Vaqueros en primera fila: tras dar clase, Wittgenstein corría al cine a ver películas de vaqueros,",
+    "hasta adelante, para limpiar su mente."
+   ]
+  }
+ ]
+}

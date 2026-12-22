@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 34.892,
+ "puntos": [
+  {
+   "grafico": "f248_salario",
+   "a": 0.0,
+   "m": 2.933,
+   "b": 4.965,
+   "subs": [
+    [
+     "Salario",
+     0.0
+    ],
+    [
+     "viene del latín salarium",
+     0.545
+    ],
+    [
+     "que viene de sal",
+     2.045
+    ],
+    [
+     "La sal valía tanto que le dio",
+     2.933
+    ],
+    [
+     "nombre a la paga",
+     4.138
+    ]
+   ]
+  },
+  {
+   "grafico": "f248_companero",
+   "a": 5.079,
+   "m": 6.59,
+   "b": 8.29,
+   "subs": [
+    [
+     "Compañero",
+     5.079
+    ],
+    [
+     "viene de con y pan",
+     5.715
+    ],
+    [
+     "Es aquel con quien compartes",
+     6.59
+    ],
+    [
+     "el pan en la mesa",
+     7.568
+    ]
+   ]
+  },
+  {
+   "grafico": "f248_musculo",
+   "a": 8.403,
+   "m": 11.094,
+   "b": 14.091,
+   "subs": [
+    [
+     "Músculo",
+     8.403
+    ],
+    [
+     "en latín significaba",
+     8.995
+    ],
+    [
+     "ratoncito",
+     10.29
+    ],
+    [
+     "Al moverse bajo la piel",
+     11.094
+    ],
+    [
+     "parecía un ratoncito",
+     12.172
+    ],
+    [
+     "corriendo",
+     13.487
+    ]
+   ]
+  },
+  {
+   "grafico": "f248_calculo",
+   "a": 14.204,
+   "m": 16.759,
+   "b": 18.67,
+   "subs": [
+    [
+     "Cálculo",
+     14.204
+    ],
+    [
+     "viene de calculus",
+     14.788
+    ],
+    [
+     "que era una piedrita",
+     15.653
+    ],
+    [
+     "Con piedritas así se aprendía",
+     16.759
+    ],
+    [
+     "a contar",
+     18.106
+    ]
+   ]
+  },
+  {
+   "grafico": "f248_hipocrita",
+   "a": 18.783,
+   "m": 21.179,
+   "b": 23.356,
+   "subs": [
+    [
+     "Hipócrita",
+     18.783
+    ],
+    [
+     "en griego era el actor",
+     19.504
+    ],
+    [
+     "de teatro",
+     20.511
+    ],
+    [
+     "El que se pone una máscara",
+     21.179
+    ],
+    [
+     "y finge ser otro",
+     22.197
+    ]
+   ]
+  },
+  {
+   "grafico": "f248_planeta",
+   "a": 23.469,
+   "m": 26.097,
+   "b": 29.557,
+   "subs": [
+    [
+     "Planeta",
+     23.469
+    ],
+    [
+     "en griego significa errante",
+     24.183
+    ],
+    [
+     "Eran las pocas estrellas",
+     26.097
+    ],
+    [
+     "que se movían por el cielo",
+     27.171
+    ],
+    [
+     "como si anduvieran perdidas",
+     28.266
+    ]
+   ]
+  },
+  {
+   "grafico": "f248_mentor",
+   "a": 29.671,
+   "m": 33.364,
+   "b": 34.892,
+   "subs": [
+    [
+     "Mentor",
+     29.671
+    ],
+    [
+     "en la Odisea",
+     30.236
+    ],
+    [
+     "Ulises dejó a su hijo",
+     31.024
+    ],
+    [
+     "al cuidado de su amigo Mentor",
+     31.933
+    ],
+    [
+     "Su nombre se volvió sinónimo",
+     33.364
+    ],
+    [
+     "de guía",
+     34.47
+    ]
+   ]
+  }
+ ]
+}

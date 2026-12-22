@@ -1,0 +1,14 @@
+{
+ "titulo": ["Las 7 ideas budistas", "que NO conoces"],
+ "referencia": "",
+ "archivo": "081 - Las 7 ideas budistas que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "f081_flecha", "nombre": "La segunda flecha", "voz": ["La segunda flecha: el dolor es la primera flecha.", "Lo que te repites después es la segunda, y esa te la clavas tú."]},
+  {"grafico": "f081_impermanencia", "nombre": "Impermanencia", "voz": ["Impermanencia: todo cambia, lo bueno y lo malo.", "Nada se queda, ni siquiera lo que sientes hoy."]},
+  {"grafico": "f081_medio", "nombre": "El camino medio", "voz": ["El camino medio: una cuerda muy floja no suena, y una muy tensa se rompe."]},
+  {"grafico": "f081_balsa", "nombre": "La balsa", "voz": ["La balsa: sirve para cruzar el río, no para cargarla en la espalda toda la vida.", "Suelta lo que ya te sirvió."]},
+  {"grafico": "f081_luna", "nombre": "El dedo y la luna", "voz": ["El dedo y la luna: cuando un dedo señala la luna, no te quedes mirando el dedo.", "Mira hacia donde apunta."]},
+  {"grafico": "f081_mono", "nombre": "Mente de mono", "voz": ["Mente de mono: tu mente brinca de rama en rama.", "No la pelees: obsérvala y se calma."]},
+  {"grafico": "f081_taza", "nombre": "La taza llena", "voz": ["La taza llena: un maestro zen sirvió té hasta que la taza se derramó.", "Una mente llena no tiene espacio para aprender."]}
+ ]
+}

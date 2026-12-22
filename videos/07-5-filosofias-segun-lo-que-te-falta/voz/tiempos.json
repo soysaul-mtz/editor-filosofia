@@ -1,0 +1,131 @@
+{
+ "boceto": false,
+ "voz_s": 21.944,
+ "puntos": [
+  {
+   "grafico": "fi_estoicismo",
+   "a": 0.0,
+   "m": 1.966,
+   "b": 4.471,
+   "subs": [
+    [
+     "Si te falta calma",
+     0.0
+    ],
+    [
+     "estudia estoicismo",
+     0.83
+    ],
+    [
+     "Aprende a separar lo que te pasa",
+     1.966
+    ],
+    [
+     "de cómo respondes",
+     3.379
+    ]
+   ],
+   "n": 1.29
+  },
+  {
+   "grafico": "fi_existencialismo",
+   "a": 4.584,
+   "m": 6.803,
+   "b": 9.645,
+   "subs": [
+    [
+     "Si te falta identidad",
+     4.584
+    ],
+    [
+     "estudia existencialismo",
+     5.505
+    ],
+    [
+     "No esperas encontrarte",
+     6.803
+    ],
+    [
+     "te creas con tus decisiones",
+     7.938
+    ]
+   ],
+   "n": 5.877
+  },
+  {
+   "grafico": "fi_nietzsche",
+   "a": 9.758,
+   "m": 11.367,
+   "b": 13.977,
+   "subs": [
+    [
+     "Si te falta rumbo",
+     9.758
+    ],
+    [
+     "estudia a Nietzsche",
+     10.502
+    ],
+    [
+     "Pregúntate si tus metas",
+     11.367
+    ],
+    [
+     "son tuyas o solo las heredaste",
+     12.275
+    ]
+   ],
+   "n": 11.039
+  },
+  {
+   "grafico": "fi_budismo",
+   "a": 14.09,
+   "m": 15.695,
+   "b": 17.695,
+   "subs": [
+    [
+     "Si te falta paz",
+     14.09
+    ],
+    [
+     "estudia budismo",
+     14.801
+    ],
+    [
+     "El sufrimiento nace de aferrarte",
+     15.695
+    ],
+    [
+     "demasiado",
+     17.13
+    ]
+   ],
+   "n": 15.228
+  },
+  {
+   "grafico": "fi_absurdismo",
+   "a": 17.808,
+   "m": 19.734,
+   "b": 21.944,
+   "subs": [
+    [
+     "Si te falta sentido",
+     17.808
+    ],
+    [
+     "estudia absurdismo",
+     18.785
+    ],
+    [
+     "Elige vivir y crear aunque",
+     19.734
+    ],
+    [
+     "no tengas certeza",
+     21.033
+    ]
+   ],
+   "n": 19.113
+  }
+ ]
+}

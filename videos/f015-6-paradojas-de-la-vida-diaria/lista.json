@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 paradojas de la vida",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "015 - 6 paradojas de la vida que NO conoces.mp4",
+ "dice": {
+  "Jevons": "Yévons",
+  "Smith": "Smit",
+  "Hanói": "Janói"
+ },
+ "puntos": [
+  {
+   "grafico": "f015_eleccion",
+   "nombre": "La paradoja de la elección",
+   "voz": [
+    "La paradoja de la elección: con 24 mermeladas para probar, compraron mucho menos que con 6.",
+    "Demasiadas opciones paralizan."
+   ]
+  },
+  {
+   "grafico": "f015_jevons",
+   "nombre": "La paradoja de Jevons",
+   "voz": [
+    "La paradoja de Jevons: las máquinas de vapor gastaron menos carbón, e Inglaterra quemó más que nunca.",
+    "Lo que rinde más, se usa más."
+   ]
+  },
+  {
+   "grafico": "f015_ahorro",
+   "nombre": "La paradoja del ahorro",
+   "voz": [
+    "La paradoja del ahorro: si todos ahorran a la vez, nadie compra y bajan los sueldos.",
+    "Al final, todos ahorran menos."
+   ]
+  },
+  {
+   "grafico": "f015_valor",
+   "nombre": "La paradoja del valor",
+   "voz": [
+    "La paradoja del valor: el agua te da vida y es casi gratis; un diamante no, y cuesta una fortuna.",
+    "Lo notó Adam Smith."
+   ]
+  },
+  {
+   "grafico": "f015_cobra",
+   "nombre": "El efecto cobra",
+   "voz": [
+    "El efecto cobra: en Hanói pagaban por cada cola de rata, y la gente se puso a criar ratas.",
+    "El premio creó el problema."
+   ]
+  },
+  {
+   "grafico": "f015_preparacion",
+   "nombre": "Paradoja de la preparación",
+   "voz": [
+    "La paradoja de la preparación: en el año 2000 arreglaron las computadoras a tiempo, y no pasó nada.",
+    "Y dijeron que todo fue exagerado."
+   ]
+  }
+ ]
+}

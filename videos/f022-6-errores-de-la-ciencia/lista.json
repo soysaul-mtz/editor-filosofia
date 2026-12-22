@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "6 errores de la ciencia",
+  "que todos creyeron"
+ ],
+ "referencia": "",
+ "archivo": "022 - 6 errores de la ciencia que todos creyeron.mp4",
+ "dice": {
+  "Pasteur": "Pastér",
+  "Lavoisier": "Lavuasié",
+  "rayos N": "rayos ene"
+ },
+ "puntos": [
+  {
+   "grafico": "f022_espontanea",
+   "nombre": "La generación espontánea",
+   "voz": [
+    "La generación espontánea: se creía que los ratones nacían solos de trapos sucios con trigo.",
+    "Pasteur demostró que la vida no sale sola."
+   ]
+  },
+  {
+   "grafico": "f022_miasmas",
+   "nombre": "Los miasmas",
+   "voz": [
+    "Los miasmas: se creía que las enfermedades venían del mal olor; de ahí el nombre malaria: mal aire.",
+    "Era un mosquito."
+   ]
+  },
+  {
+   "grafico": "f022_flogisto",
+   "nombre": "El flogisto",
+   "voz": [
+    "El flogisto: se creía que al arder, las cosas soltaban una sustancia invisible.",
+    "Lavoisier pesó un metal quemado y pesaba más."
+   ]
+  },
+  {
+   "grafico": "f022_frenologia",
+   "nombre": "La frenología",
+   "voz": [
+    "La frenología: leían tu carácter por los bultos de tu cráneo.",
+    "No tenía ninguna base, y se usó por décadas."
+   ]
+  },
+  {
+   "grafico": "f022_marte",
+   "nombre": "Los canales de Marte",
+   "voz": [
+    "Los canales de Marte: un astrónomo vio líneas en Marte y otro juró que eran canales de marcianos.",
+    "Las sondas mostraron que no existían."
+   ]
+  },
+  {
+   "grafico": "f022_rayosn",
+   "nombre": "Los rayos N",
+   "voz": [
+    "Los rayos N: en 1903, un físico francés anunció unos rayos nuevos y otros juraron verlos.",
+    "Le quitaron en secreto una pieza clave y los siguió viendo."
+   ]
+  }
+ ]
+}

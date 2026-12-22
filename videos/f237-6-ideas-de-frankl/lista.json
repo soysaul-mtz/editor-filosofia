@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas de Viktor Frankl", "que te cambian la mente"],
+ "referencia": "",
+ "archivo": "237 - 6 ideas de Viktor Frankl que te cambian la mente.mp4",
+ "dice": {"Viktor Frankl": "Víktor Fránkl", "Frankl": "Fránkl", "Auschwitz": "Áushvits"},
+ "puntos": [
+  {"grafico": "f237_libertad", "nombre": "La última libertad", "voz": ["La última libertad: Frankl sobrevivió a Auschwitz y vio que te pueden quitar todo, menos una cosa.", "Elegir tu actitud ante lo que te pasa."]},
+  {"grafico": "f237_voluntad", "nombre": "Voluntad de sentido", "voz": ["Voluntad de sentido: lo que más te mueve no es el placer ni el poder.", "Es encontrarle un sentido a tu vida."]},
+  {"grafico": "f237_caminos", "nombre": "Tres caminos al sentido", "voz": ["Tres caminos al sentido: crear algo, amar a alguien", "y la actitud que tomas ante lo que no puedes cambiar."]},
+  {"grafico": "f237_domingo", "nombre": "Neurosis del domingo", "voz": ["Neurosis del domingo: el vacío que sientes cuando se acaba la prisa de la semana.", "Sin ruido, se nota lo que falta."]},
+  {"grafico": "f237_paradojica", "nombre": "Intención paradójica", "voz": ["Intención paradójica: si no puedes dormir, intenta quedarte despierto a propósito.", "Lo que temes pierde fuerza cuando lo buscas."]},
+  {"grafico": "f237_dolor", "nombre": "El dolor con sentido", "voz": ["El dolor con sentido: un médico no superaba la muerte de su esposa, y Frankl le preguntó: ¿y si usted hubiera muerto primero?", "Ella habría sufrido eso. Su dolor era el precio de ahorrárselo."]}
+ ]
+}

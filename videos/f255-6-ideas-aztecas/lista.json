@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas aztecas", "que NO conoces"],
+ "referencia": "",
+ "archivo": "255 - 6 ideas aztecas que NO conoces.mp4",
+ "dice": {},
+ "puntos": [
+  {"grafico": "f255_tlamatini", "nombre": "Tlamatini", "voz": ["Tlamatini: así llamaban al sabio, «el que sabe algo».", "Era una luz que no echa humo y un espejo para que los demás se vieran."]},
+  {"grafico": "f255_rostro", "nombre": "Rostro y corazón", "voz": ["Rostro y corazón: así decían «persona» en náhuatl.", "Educar era formar rostros sabios y corazones firmes."]},
+  {"grafico": "f255_flor", "nombre": "Flor y canto", "voz": ["Flor y canto: así llamaban a la poesía.", "Para sus sabios, tal vez era lo único verdadero en la tierra."]},
+  {"grafico": "f255_tinta", "nombre": "Tinta negra y roja", "voz": ["La tinta negra y roja: con ella pintaban los códices.", "Decir «tinta negra y roja» era decir sabiduría."]},
+  {"grafico": "f255_nepantla", "nombre": "Nepantla", "voz": ["Nepantla: quiere decir «en medio».", "Tras la Conquista, un indígena le dijo a un fraile: «todavía estamos nepantla», ni en lo de antes ni en lo nuevo."]},
+  {"grafico": "f255_resbaladiza", "nombre": "La tierra resbaladiza", "voz": ["La tierra resbaladiza: los ancianos enseñaban que en la tierra caminas por una cresta, con un abismo de cada lado.", "Solo por en medio se vive."]}
+ ]
+}

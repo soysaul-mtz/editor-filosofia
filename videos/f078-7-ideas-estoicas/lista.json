@@ -1,0 +1,67 @@
+{
+ "titulo": [
+  "Las 7 ideas estoicas",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "078 - Las 7 ideas estoicas que NO conoces.mp4",
+ "dice": {
+  "Premeditatio malorum": "Premeditátio málorum",
+  "Epicteto": "Epictéto"
+ },
+ "puntos": [
+  {
+   "grafico": "f078_control",
+   "nombre": "Dicotomía del control",
+   "voz": [
+    "Dicotomía del control: hay cosas que dependen de ti y cosas que no.",
+    "Tu energía va solo a las primeras."
+   ]
+  },
+  {
+   "grafico": "f078_premeditatio",
+   "nombre": "Premeditatio malorum",
+   "voz": [
+    "Premeditatio malorum: Séneca recomendaba imaginar lo peor antes de que pase.",
+    "Si llega, ya no te toma por sorpresa."
+   ]
+  },
+  {
+   "grafico": "f078_memento",
+   "nombre": "Memento mori",
+   "voz": [
+    "Memento mori: recuerda que vas a morir.",
+    "No para darte miedo, sino para que no desperdicies el día."
+   ]
+  },
+  {
+   "grafico": "f078_arriba",
+   "nombre": "La vista desde arriba",
+   "voz": [
+    "La vista desde arriba: Marco Aurelio imaginaba el mundo desde lo alto, con millones de vidas a la vez.",
+    "Visto así, tu problema se hace pequeño."
+   ]
+  },
+  {
+   "grafico": "f078_obstaculo",
+   "nombre": "El obstáculo es el camino",
+   "voz": [
+    "El obstáculo es el camino: lo que te estorba también te entrena."
+   ]
+  },
+  {
+   "grafico": "f078_cosas",
+   "nombre": "No son las cosas",
+   "voz": [
+    "No son las cosas: Epicteto decía que no te altera lo que pasa, sino lo que piensas de lo que pasa."
+   ]
+  },
+  {
+   "grafico": "f078_ciudadela",
+   "nombre": "La ciudadela interior",
+   "voz": [
+    "La ciudadela interior: dentro de ti hay un lugar al que nada de afuera entra sin tu permiso."
+   ]
+  }
+ ]
+}

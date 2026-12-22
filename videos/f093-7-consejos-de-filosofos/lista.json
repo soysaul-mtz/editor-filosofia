@@ -1,0 +1,71 @@
+{
+ "titulo": [
+  "7 consejos de filósofos",
+  "para tu vida diaria"
+ ],
+ "referencia": "",
+ "archivo": "093 - 7 consejos de filósofos para tu vida diaria.mp4",
+ "dice": {
+  "Thoreau": "Toró",
+  "Montaigne": "Montén",
+  "Kierkegaard": "Kírkegor"
+ },
+ "puntos": [
+  {
+   "grafico": "f093_confucio",
+   "nombre": "Confucio",
+   "voz": [
+    "Confucio: equivocarte no es el error.",
+    "El error es no corregirte."
+   ]
+  },
+  {
+   "grafico": "f093_thoreau",
+   "nombre": "Thoreau",
+   "voz": [
+    "Thoreau: lo que cuesta una cosa es la cantidad de vida que das a cambio de ella.",
+    "Antes de comprarla, pregúntate cuántas horas de tu vida vale."
+   ]
+  },
+  {
+   "grafico": "f093_montaigne",
+   "nombre": "Montaigne",
+   "voz": [
+    "Montaigne: quien teme sufrir ya sufre de lo que teme.",
+    "Así sufres dos veces: antes y cuando pasa."
+   ]
+  },
+  {
+   "grafico": "f093_spinoza",
+   "nombre": "Spinoza",
+   "voz": [
+    "Spinoza: le ofrecieron ser profesor en una gran universidad y dijo que no, para pensar libre.",
+    "Siguió puliendo lentes."
+   ]
+  },
+  {
+   "grafico": "f093_gansos",
+   "nombre": "Kierkegaard",
+   "voz": [
+    "Kierkegaard: contaba de unos gansos que se juntaban a oír lo hermoso que era volar.",
+    "Y se iban a su casa caminando."
+   ]
+  },
+  {
+   "grafico": "f093_sartre",
+   "nombre": "Sartre",
+   "voz": [
+    "Sartre: estamos condenados a ser libres.",
+    "Aun cuando no eliges, ya elegiste."
+   ]
+  },
+  {
+   "grafico": "f093_rumi",
+   "nombre": "Rumi",
+   "voz": [
+    "Rumi: cada día llega un pensamiento distinto, como un huésped.",
+    "Una alegría, una tristeza: recíbelos a todos."
+   ]
+  }
+ ]
+}

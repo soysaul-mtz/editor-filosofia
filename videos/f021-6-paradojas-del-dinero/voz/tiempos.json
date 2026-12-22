@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 38.955,
+ "puntos": [
+  {
+   "grafico": "f021_easterlin",
+   "a": 0.0,
+   "m": 4.333,
+   "b": 7.557,
+   "subs": [
+    [
+     "La paradoja de Easterlin",
+     0.0
+    ],
+    [
+     "en un país",
+     1.424
+    ],
+    [
+     "los ricos son más felices",
+     2.185
+    ],
+    [
+     "que los pobres",
+     3.587
+    ],
+    [
+     "Pero si todo el país",
+     4.333
+    ],
+    [
+     "se enriquece",
+     5.165
+    ],
+    [
+     "la felicidad casi no sube",
+     6.023
+    ]
+   ]
+  },
+  {
+   "grafico": "f021_gresham",
+   "a": 7.67,
+   "m": 9.977,
+   "b": 12.512,
+   "subs": [
+    [
+     "La ley de Gresham",
+     7.67
+    ],
+    [
+     "la moneda mala saca a la buena",
+     8.58
+    ],
+    [
+     "Si valen lo mismo",
+     9.977
+    ],
+    [
+     "guardas la de plata y gastas",
+     10.7
+    ],
+    [
+     "la otra",
+     12.003
+    ]
+   ]
+  },
+  {
+   "grafico": "f021_veblen",
+   "a": 12.625,
+   "m": 16.29,
+   "b": 18.027,
+   "subs": [
+    [
+     "El efecto Veblen",
+     12.625
+    ],
+    [
+     "hay cosas que se venden",
+     13.971
+    ],
+    [
+     "más cuando suben de precio",
+     14.869
+    ],
+    [
+     "Lo que se presume es lo caro",
+     16.29
+    ]
+   ]
+  },
+  {
+   "grafico": "f021_diderot",
+   "a": 18.141,
+   "m": 22.6,
+   "b": 24.498,
+   "subs": [
+    [
+     "El efecto Diderot",
+     18.141
+    ],
+    [
+     "le regalaron una bata",
+     19.138
+    ],
+    [
+     "elegante y su cuarto",
+     19.883
+    ],
+    [
+     "viejo empezó a desentonar",
+     20.994
+    ],
+    [
+     "Acabó cambiando todos",
+     22.6
+    ],
+    [
+     "los muebles",
+     23.792
+    ]
+   ]
+  },
+  {
+   "grafico": "f021_mental",
+   "a": 24.612,
+   "m": 29.336,
+   "b": 32.066,
+   "subs": [
+    [
+     "La contabilidad mental",
+     24.612
+    ],
+    [
+     "si pierdes un billete",
+     25.886
+    ],
+    [
+     "9 de cada 10 igual compran",
+     26.928
+    ],
+    [
+     "la entrada al teatro",
+     28.285
+    ],
+    [
+     "Si pierdes la entrada",
+     29.336
+    ],
+    [
+     "menos de la mitad compra otra",
+     30.357
+    ]
+   ]
+  },
+  {
+   "grafico": "f021_petersburgo",
+   "a": 32.179,
+   "m": 36.217,
+   "b": 38.955,
+   "subs": [
+    [
+     "La paradoja de San Petersburgo",
+     32.179
+    ],
+    [
+     "tiras una moneda y el premio",
+     33.507
+    ],
+    [
+     "se duplica cada vez que sale cara",
+     34.755
+    ],
+    [
+     "En teoría vale infinito",
+     36.217
+    ],
+    [
+     "y nadie pagaría más que unos",
+     37.292
+    ],
+    [
+     "pesos",
+     38.529
+    ]
+   ]
+  }
+ ]
+}

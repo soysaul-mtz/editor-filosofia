@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 41.22,
+ "puntos": [
+  {
+   "grafico": "f082_corta",
+   "a": 0.0,
+   "m": 3.789,
+   "b": 5.521,
+   "subs": [
+    [
+     "La vida no es corta",
+     0.0
+    ],
+    [
+     "Séneca decía que no tenemos",
+     1.043
+    ],
+    [
+     "poco tiempo",
+     2.117
+    ],
+    [
+     "sino que perdemos mucho",
+     2.685
+    ],
+    [
+     "Bien usada",
+     3.789
+    ],
+    [
+     "la vida alcanza",
+     4.456
+    ]
+   ]
+  },
+  {
+   "grafico": "f082_viento",
+   "a": 5.634,
+   "m": 9.332,
+   "b": 10.635,
+   "subs": [
+    [
+     "Ningún viento a favor",
+     5.634
+    ],
+    [
+     "si no sabes a qué puerto",
+     6.704
+    ],
+    [
+     "vas",
+     7.624
+    ],
+    [
+     "ningún viento te sirve",
+     7.897
+    ],
+    [
+     "Primero decide a dónde vas",
+     9.332
+    ]
+   ]
+  },
+  {
+   "grafico": "f082_ira",
+   "a": 10.748,
+   "m": 14.608,
+   "b": 16.728,
+   "subs": [
+    [
+     "La ira se cura esperando",
+     10.748
+    ],
+    [
+     "el mejor remedio para el enojo",
+     11.827
+    ],
+    [
+     "es dejar pasar el tiempo",
+     13.109
+    ],
+    [
+     "Antes de contestar",
+     14.608
+    ],
+    [
+     "deja que se enfríe",
+     15.603
+    ]
+   ]
+  },
+  {
+   "grafico": "f082_pobre",
+   "a": 16.841,
+   "m": 21.343,
+   "b": 21.343,
+   "subs": [
+    [
+     "Pobre es quien desea",
+     16.841
+    ],
+    [
+     "más",
+     17.893
+    ],
+    [
+     "no es pobre el que tiene",
+     18.232
+    ],
+    [
+     "poco",
+     19.032
+    ],
+    [
+     "sino el que siempre quiere más",
+     19.361
+    ]
+   ]
+  },
+  {
+   "grafico": "f082_ensaya",
+   "a": 21.456,
+   "m": 26.21,
+   "b": 28.482,
+   "subs": [
+    [
+     "Ensaya la pobreza",
+     21.456
+    ],
+    [
+     "unos días",
+     22.64
+    ],
+    [
+     "come lo más sencillo",
+     23.291
+    ],
+    [
+     "y vístete con lo más humilde",
+     24.54
+    ],
+    [
+     "Verás que eso que temías",
+     26.21
+    ],
+    [
+     "se aguanta",
+     27.687
+    ]
+   ]
+  },
+  {
+   "grafico": "f082_viajar",
+   "a": 28.595,
+   "m": 31.837,
+   "b": 34.441,
+   "subs": [
+    [
+     "Viajar no te cura",
+     28.595
+    ],
+    [
+     "cambias de lugar",
+     29.771
+    ],
+    [
+     "pero te llevas a ti mismo",
+     30.599
+    ],
+    [
+     "Lo que hay que cambiar",
+     31.837
+    ],
+    [
+     "es el ánimo",
+     32.754
+    ],
+    [
+     "no el paisaje",
+     33.499
+    ]
+   ]
+  },
+  {
+   "grafico": "f082_noche",
+   "a": 34.554,
+   "m": 37.985,
+   "b": 41.22,
+   "subs": [
+    [
+     "El examen de cada noche",
+     34.554
+    ],
+    [
+     "antes de dormir",
+     35.687
+    ],
+    [
+     "Séneca repasaba su día",
+     36.564
+    ],
+    [
+     "Qué hizo bien",
+     37.985
+    ],
+    [
+     "qué hizo mal y qué podía mejorar",
+     38.882
+    ]
+   ]
+  }
+ ]
+}

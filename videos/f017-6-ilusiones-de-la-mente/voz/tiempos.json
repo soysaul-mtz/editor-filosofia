@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 38.29,
+ "puntos": [
+  {
+   "grafico": "f017_mullerlyer",
+   "a": 0.0,
+   "m": 5.023,
+   "b": 7.432,
+   "subs": [
+    [
+     "La ilusión de Müller-Lyer",
+     0.0
+    ],
+    [
+     "dos líneas iguales",
+     1.397
+    ],
+    [
+     "pero la de puntas abiertas",
+     2.644
+    ],
+    [
+     "se ve más larga",
+     3.846
+    ],
+    [
+     "Tu cerebro las lee como esquinas",
+     5.023
+    ],
+    [
+     "de un cuarto",
+     6.709
+    ]
+   ]
+  },
+  {
+   "grafico": "f017_adelson",
+   "a": 7.546,
+   "m": 11.798,
+   "b": 13.393,
+   "subs": [
+    [
+     "El tablero de Adelson",
+     7.546
+    ],
+    [
+     "dos cuadros del mismo",
+     8.822
+    ],
+    [
+     "gris",
+     9.73
+    ],
+    [
+     "pero el de la sombra",
+     10.094
+    ],
+    [
+     "se ve más claro",
+     10.937
+    ],
+    [
+     "Tu cerebro corrige la sombra",
+     11.798
+    ]
+   ]
+  },
+  {
+   "grafico": "f017_mcgurk",
+   "a": 13.506,
+   "m": 18.391,
+   "b": 19.738,
+   "subs": [
+    [
+     "El efecto McGurk",
+     13.506
+    ],
+    [
+     "suena «ba»",
+     14.678
+    ],
+    [
+     "pero ves unos labios",
+     15.541
+    ],
+    [
+     "que dicen «ga»",
+     16.324
+    ],
+    [
+     "y escuchas «da»",
+     17.234
+    ],
+    [
+     "Tus ojos cambian lo que oyes",
+     18.391
+    ]
+   ]
+  },
+  {
+   "grafico": "f017_goma",
+   "a": 19.851,
+   "m": 23.868,
+   "b": 25.272,
+   "subs": [
+    [
+     "La mano de goma",
+     19.851
+    ],
+    [
+     "escondes tu mano",
+     20.545
+    ],
+    [
+     "ponen una de goma enfrente",
+     21.458
+    ],
+    [
+     "y acarician las dos a la vez",
+     22.608
+    ],
+    [
+     "En minutos la sientes tuya",
+     23.868
+    ]
+   ]
+  },
+  {
+   "grafico": "f017_luna",
+   "a": 25.385,
+   "m": 29.473,
+   "b": 31.095,
+   "subs": [
+    [
+     "La ilusión de la Luna",
+     25.385
+    ],
+    [
+     "en el horizonte se ve",
+     26.596
+    ],
+    [
+     "enorme",
+     27.439
+    ],
+    [
+     "pero mide lo mismo que en lo alto",
+     27.925
+    ],
+    [
+     "Nadie lo ha explicado",
+     29.473
+    ],
+    [
+     "del todo",
+     30.524
+    ]
+   ]
+  },
+  {
+   "grafico": "f017_peso",
+   "a": 31.208,
+   "m": 36.849,
+   "b": 38.29,
+   "subs": [
+    [
+     "La ilusión de tamaño",
+     31.208
+    ],
+    [
+     "y peso",
+     32.216
+    ],
+    [
+     "una caja chica y una grande",
+     32.719
+    ],
+    [
+     "pesan igual",
+     33.989
+    ],
+    [
+     "pero la chica se siente",
+     34.802
+    ],
+    [
+     "más pesada",
+     36.028
+    ],
+    [
+     "Tu mano esperaba más de la grande",
+     36.849
+    ]
+   ]
+  }
+ ]
+}

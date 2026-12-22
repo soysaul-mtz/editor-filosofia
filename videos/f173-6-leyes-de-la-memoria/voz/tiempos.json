@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 35.963,
+ "puntos": [
+  {
+   "grafico": "f173_olvido",
+   "a": 0.0,
+   "m": 5.821,
+   "b": 5.821,
+   "subs": [
+    [
+     "Curva del olvido",
+     0.0
+    ],
+    [
+     "Ebbinghaus se aprendió",
+     0.912
+    ],
+    [
+     "listas de sílabas sin sentido",
+     2.03
+    ],
+    [
+     "y en un día ya había",
+     3.787
+    ],
+    [
+     "olvidado más de la mitad",
+     4.499
+    ]
+   ]
+  },
+  {
+   "grafico": "f173_espaciado",
+   "a": 5.934,
+   "m": 10.903,
+   "b": 10.903,
+   "subs": [
+    [
+     "Repaso espaciado",
+     5.934
+    ],
+    [
+     "repasar un poco en varios",
+     7.151
+    ],
+    [
+     "días se te queda más que estudiar",
+     8.061
+    ],
+    [
+     "todo de golpe la noche",
+     9.419
+    ],
+    [
+     "anterior",
+     10.349
+    ]
+   ]
+  },
+  {
+   "grafico": "f173_prueba",
+   "a": 11.016,
+   "m": 16.211,
+   "b": 18.847,
+   "subs": [
+    [
+     "Efecto de prueba",
+     11.016
+    ],
+    [
+     "cerrar el libro y tratar",
+     12.055
+    ],
+    [
+     "de recordar te enseña",
+     13.238
+    ],
+    [
+     "más que volver a leer",
+     14.662
+    ],
+    [
+     "Cada vez que lo sacas",
+     16.211
+    ],
+    [
+     "de tu cabeza",
+     17.055
+    ],
+    [
+     "se te graba más",
+     17.814
+    ]
+   ]
+  },
+  {
+   "grafico": "f173_vozalta",
+   "a": 18.96,
+   "m": 23.415,
+   "b": 23.415,
+   "subs": [
+    [
+     "Efecto de producción",
+     18.96
+    ],
+    [
+     "lo que lees en voz alta",
+     20.256
+    ],
+    [
+     "lo recuerdas mejor que lo que lees",
+     21.209
+    ],
+    [
+     "en silencio",
+     22.742
+    ]
+   ]
+  },
+  {
+   "grafico": "f173_posicion",
+   "a": 23.528,
+   "m": 27.69,
+   "b": 29.287,
+   "subs": [
+    [
+     "Primero y último",
+     23.528
+    ],
+    [
+     "de una lista recuerdas",
+     24.668
+    ],
+    [
+     "mejor lo del principio",
+     25.763
+    ],
+    [
+     "y lo del final",
+     26.891
+    ],
+    [
+     "Lo de en medio es lo que se pierde",
+     27.69
+    ]
+   ]
+  },
+  {
+   "grafico": "f173_dormir",
+   "a": 29.4,
+   "m": 33.496,
+   "b": 35.963,
+   "subs": [
+    [
+     "Dormir para recordar",
+     29.4
+    ],
+    [
+     "mientras duermes",
+     30.741
+    ],
+    [
+     "tu cerebro guarda lo que aprendiste",
+     31.424
+    ],
+    [
+     "en el día",
+     32.925
+    ],
+    [
+     "Por eso desvelarte antes",
+     33.496
+    ],
+    [
+     "de un examen sale caro",
+     34.46
+    ]
+   ]
+  }
+ ]
+}

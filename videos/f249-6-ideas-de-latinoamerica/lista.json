@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 ideas de Latinoamérica",
+  "que te dejan pensando"
+ ],
+ "referencia": "",
+ "archivo": "249 - 6 ideas de Latinoamérica que te dejan pensando.mp4",
+ "dice": {
+  "Nezahualcóyotl": "Nesaualcóyotl",
+  "Texcoco": "Tescoco"
+ },
+ "puntos": [
+  {
+   "grafico": "f249_neza",
+   "nombre": "Nezahualcóyotl",
+   "voz": [
+    "Nezahualcóyotl: al rey poeta de Texcoco se le atribuye este canto: aunque sea jade se quiebra, aunque sea oro se rompe.",
+    "No para siempre en la tierra: solo un poco aquí."
+   ]
+  },
+  {
+   "grafico": "f249_paz",
+   "nombre": "Octavio Paz",
+   "voz": [
+    "Octavio Paz: en otros países la muerte casi no se nombra.",
+    "El mexicano la frecuenta, la burla, la acaricia y la festeja. Lo escribió en El laberinto de la soledad."
+   ]
+  },
+  {
+   "grafico": "f249_vasconcelos",
+   "nombre": "José Vasconcelos",
+   "voz": [
+    "José Vasconcelos: como rector, le dio a la Universidad Nacional su lema.",
+    "Por mi raza hablará el espíritu."
+   ]
+  },
+  {
+   "grafico": "f249_juarez",
+   "nombre": "Benito Juárez",
+   "voz": [
+    "Benito Juárez: entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz."
+   ]
+  },
+  {
+   "grafico": "f249_marti",
+   "nombre": "José Martí",
+   "voz": [
+    "José Martí: ser culto es el único modo de ser libre.",
+    "Por eso pedía maestros que fueran hasta el campo."
+   ]
+  },
+  {
+   "grafico": "f249_gabo",
+   "nombre": "García Márquez",
+   "voz": [
+    "García Márquez: la vida no es la que uno vivió,",
+    "sino la que uno recuerda y cómo la recuerda para contarla."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "titulo": [
+  "7 ideas de Marco Aurelio",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "083 - 7 ideas de Marco Aurelio que NO conoces.mp4",
+ "puntos": [
+  {
+   "grafico": "f083_levantate",
+   "nombre": "Levántate",
+   "voz": [
+    "Levántate: cuando le costaba salir de la cama, el emperador se repetía una frase.",
+    "Me levanto a hacer mi trabajo de ser humano."
+   ]
+  },
+  {
+   "grafico": "f083_venganza",
+   "nombre": "La mejor venganza",
+   "voz": [
+    "La mejor venganza: no parecerte a quien te hizo daño.",
+    "Si le respondes igual, ya te ganó."
+   ]
+  },
+  {
+   "grafico": "f083_discutir",
+   "nombre": "Deja de discutir",
+   "voz": [
+    "Deja de discutir cómo debe ser una buena persona, y sé una."
+   ]
+  },
+  {
+   "grafico": "f083_color",
+   "nombre": "El color de tu mente",
+   "voz": [
+    "El color de tu mente: tu alma se tiñe del color de tus pensamientos.",
+    "Cuida en qué piensas todo el día."
+   ]
+  },
+  {
+   "grafico": "f083_abeja",
+   "nombre": "La abeja y la colmena",
+   "voz": [
+    "La abeja y la colmena: lo que no le hace bien a la colmena, tampoco le hace bien a la abeja.",
+    "Lo que dañas a tu alrededor te alcanza a ti."
+   ]
+  },
+  {
+   "grafico": "f083_verdad",
+   "nombre": "Si no es verdad",
+   "voz": [
+    "Si no está bien, no lo hagas.",
+    "Si no es verdad, no lo digas."
+   ]
+  },
+  {
+   "grafico": "f083_simismo",
+   "nombre": "Para sí mismo",
+   "voz": [
+    "Para sí mismo: así se llama su libro.",
+    "Eran notas que el emperador de Roma escribía solo para corregirse."
+   ]
+  }
+ ]
+}

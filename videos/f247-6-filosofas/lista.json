@@ -1,0 +1,64 @@
+{
+ "titulo": [
+  "Las 6 filósofas",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "247 - Las 6 filósofas que NO conoces.mp4",
+ "dice": {
+  "Hipatia": "Ipátia",
+  "Christine de Pizan": "Kristín de Pisán",
+  "Wollstonecraft": "Gúlstonkraft",
+  "Simone Weil": "Simón Véil",
+  "Murdoch": "Múrdok",
+  "Iris": "Áiris"
+ },
+ "puntos": [
+  {
+   "grafico": "f247_hipatia",
+   "nombre": "Hipatia",
+   "voz": [
+    "Hipatia: hace 1,600 años enseñaba matemáticas, astronomía y filosofía en Alejandría.",
+    "Venían de lejos a escucharla."
+   ]
+  },
+  {
+   "grafico": "f247_pizan",
+   "nombre": "Christine de Pizan",
+   "voz": [
+    "Christine de Pizan: en 1405 escribió La ciudad de las damas, un libro para defender a las mujeres de quienes las despreciaban."
+   ]
+  },
+  {
+   "grafico": "f247_sorjuana",
+   "nombre": "Sor Juana",
+   "voz": [
+    "Sor Juana: cuando le prohibieron los libros, se puso a estudiar la cocina.",
+    "«Si Aristóteles hubiera guisado, mucho más hubiera escrito»."
+   ]
+  },
+  {
+   "grafico": "f247_wollstonecraft",
+   "nombre": "Mary Wollstonecraft",
+   "voz": [
+    "Mary Wollstonecraft: en 1792 escribió que las mujeres no eran menos; solo les negaban la educación.",
+    "Su hija escribió Frankenstein."
+   ]
+  },
+  {
+   "grafico": "f247_weil",
+   "nombre": "Simone Weil",
+   "voz": [
+    "Simone Weil: la atención es la forma más rara y pura de la generosidad.",
+    "Escuchar de verdad es un regalo."
+   ]
+  },
+  {
+   "grafico": "f247_murdoch",
+   "nombre": "Iris Murdoch",
+   "voz": [
+    "Iris Murdoch: amar es darse cuenta, con mucha dificultad, de que alguien más es real."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "boceto": true,
+ "voz_s": 36.966,
+ "puntos": [
+  {
+   "grafico": "f179_pensamiento",
+   "a": 0.0,
+   "m": 4.518,
+   "b": 6.795,
+   "subs": [
+    [
+     "Pensamiento de grupo",
+     0.0
+    ],
+    [
+     "los asesores de Kennedy",
+     1.043
+    ],
+    [
+     "callaron sus dudas para no romper",
+     2.234
+    ],
+    [
+     "el acuerdo",
+     3.923
+    ],
+    [
+     "Y la invasión de Bahía",
+     4.518
+    ],
+    [
+     "de Cochinos fracasó",
+     5.611
+    ]
+   ]
+  },
+  {
+   "grafico": "f179_polar",
+   "a": 6.908,
+   "m": 11.618,
+   "b": 11.618,
+   "subs": [
+    [
+     "Polarización de grupo",
+     6.908
+    ],
+    [
+     "si piensan parecido",
+     8.05
+    ],
+    [
+     "después de platicarlo",
+     9.093
+    ],
+    [
+     "el grupo sale más extremo",
+     10.185
+    ]
+   ]
+  },
+  {
+   "grafico": "f179_consenso",
+   "a": 11.731,
+   "m": 16.15,
+   "b": 18.575,
+   "subs": [
+    [
+     "Falso consenso",
+     11.731
+    ],
+    [
+     "quienes aceptaron pasear",
+     12.525
+    ],
+    [
+     "con un letrero creían",
+     13.767
+    ],
+    [
+     "que la mayoría aceptaría",
+     14.859
+    ],
+    [
+     "Quienes se negaron",
+     16.15
+    ],
+    [
+     "que la mayoría se negaría",
+     17.143
+    ]
+   ]
+  },
+  {
+   "grafico": "f179_minimo",
+   "a": 18.689,
+   "m": 24.441,
+   "b": 24.441,
+   "subs": [
+    [
+     "Grupo mínimo",
+     18.689
+    ],
+    [
+     "Tajfel dividió a unos",
+     19.384
+    ],
+    [
+     "muchachos por el pintor",
+     20.476
+    ],
+    [
+     "que preferían",
+     21.668
+    ],
+    [
+     "y en seguida favorecieron",
+     22.413
+    ],
+    [
+     "a su equipo",
+     23.704
+    ]
+   ]
+  },
+  {
+   "grafico": "f179_cueva",
+   "a": 24.554,
+   "m": 28.874,
+   "b": 31.448,
+   "subs": [
+    [
+     "La cueva de los ladrones",
+     24.554
+    ],
+    [
+     "en un campamento",
+     25.845
+    ],
+    [
+     "dos grupos de niños se volvieron",
+     26.739
+    ],
+    [
+     "enemigos",
+     28.377
+    ],
+    [
+     "Los unió una tarea que solo",
+     28.874
+    ],
+    [
+     "podían lograr juntos",
+     30.264
+    ]
+   ]
+  },
+  {
+   "grafico": "f179_facilita",
+   "a": 31.562,
+   "m": 36.966,
+   "b": 36.966,
+   "subs": [
+    [
+     "Facilitación social",
+     31.562
+    ],
+    [
+     "con gente mirando",
+     32.604
+    ],
+    [
+     "haces mejor lo que dominas",
+     33.548
+    ],
+    [
+     "y peor lo que apenas",
+     34.888
+    ],
+    [
+     "estás aprendiendo",
+     35.931
+    ]
+   ]
+  }
+ ]
+}

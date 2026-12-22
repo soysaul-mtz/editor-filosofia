@@ -1,0 +1,213 @@
+{
+ "boceto": false,
+ "voz_s": 38.572,
+ "puntos": [
+  {
+   "grafico": "f080_epicuro",
+   "a": 0.0,
+   "m": 2.214,
+   "b": 5.23,
+   "subs": [
+    [
+     "Si te falta alegría",
+     0.0
+    ],
+    [
+     "estudia epicureísmo",
+     0.9
+    ],
+    [
+     "La felicidad cabe en poco",
+     2.214
+    ],
+    [
+     "pan",
+     3.366
+    ],
+    [
+     "agua y buenos amigos",
+     3.858
+    ]
+   ],
+   "n": 1.382
+  },
+  {
+   "grafico": "f080_cinismo",
+   "a": 5.344,
+   "m": 7.308,
+   "b": 11.23,
+   "subs": [
+    [
+     "Si te falta libertad",
+     5.344
+    ],
+    [
+     "estudia cinismo",
+     6.327
+    ],
+    [
+     "Diógenes vivía en una tinaja",
+     7.308
+    ],
+    [
+     "entre menos necesitas",
+     8.675
+    ],
+    [
+     "más libre eres",
+     10.124
+    ]
+   ],
+   "n": 6.799
+  },
+  {
+   "grafico": "f080_tao",
+   "a": 11.343,
+   "m": 13.626,
+   "b": 17.048,
+   "subs": [
+    [
+     "Si te falta paciencia",
+     11.343
+    ],
+    [
+     "estudia taoísmo",
+     12.385
+    ],
+    [
+     "El agua es lo más suave",
+     13.626
+    ],
+    [
+     "que existe",
+     14.786
+    ],
+    [
+     "y aun así vence a la roca",
+     15.455
+    ]
+   ],
+   "n": 12.976
+  },
+  {
+   "grafico": "f080_zen",
+   "a": 17.161,
+   "m": 19.16,
+   "b": 22.423,
+   "subs": [
+    [
+     "Si te falta presencia",
+     17.161
+    ],
+    [
+     "estudia zen",
+     18.24
+    ],
+    [
+     "Cuando comas",
+     19.16
+    ],
+    [
+     "solo come",
+     19.827
+    ],
+    [
+     "cuando camines",
+     20.493
+    ],
+    [
+     "solo camina",
+     21.474
+    ]
+   ],
+   "n": 18.755
+  },
+  {
+   "grafico": "f080_kierkegaard",
+   "a": 22.536,
+   "m": 25.078,
+   "b": 29.263,
+   "subs": [
+    [
+     "Si te falta valor para decidir",
+     22.536
+    ],
+    [
+     "estudia a Kierkegaard",
+     23.774
+    ],
+    [
+     "La angustia es el vértigo",
+     25.078
+    ],
+    [
+     "de la libertad",
+     26.206
+    ],
+    [
+     "si te da miedo elegir",
+     26.889
+    ],
+    [
+     "es porque eres libre",
+     27.833
+    ]
+   ],
+   "n": 24.461
+  },
+  {
+   "grafico": "f080_spinoza",
+   "a": 29.377,
+   "m": 31.612,
+   "b": 34.022,
+   "subs": [
+    [
+     "Si te falta control",
+     29.377
+    ],
+    [
+     "estudia a Spinoza",
+     30.577
+    ],
+    [
+     "Una emoción deja de dominarte",
+     31.612
+    ],
+    [
+     "cuando la entiendes",
+     33.101
+    ]
+   ],
+   "n": 31.038
+  },
+  {
+   "grafico": "f080_confucio",
+   "a": 34.135,
+   "m": 35.858,
+   "b": 38.572,
+   "subs": [
+    [
+     "Si te falta orden",
+     34.135
+    ],
+    [
+     "estudia a Confucio",
+     34.814
+    ],
+    [
+     "Primero pon orden en ti",
+     35.858
+    ],
+    [
+     "luego en tu casa y luego",
+     36.954
+    ],
+    [
+     "en lo demás",
+     38.005
+    ]
+   ],
+   "n": 35.219
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 38.9,
+ "puntos": [
+  {
+   "grafico": "f244_ulises",
+   "a": 0.0,
+   "m": 4.472,
+   "b": 5.792,
+   "subs": [
+    [
+     "Ulises y las sirenas",
+     0.0
+    ],
+    [
+     "se hizo amarrar al mástil",
+     1.212
+    ],
+    [
+     "para oír su canto sin lanzarse",
+     2.285
+    ],
+    [
+     "al mar",
+     4.004
+    ],
+    [
+     "Amárrate antes de caer",
+     4.472
+    ]
+   ]
+  },
+  {
+   "grafico": "f244_damocles",
+   "a": 5.905,
+   "m": 10.741,
+   "b": 12.604,
+   "subs": [
+    [
+     "La espada de Damocles",
+     5.905
+    ],
+    [
+     "envidiaba al rey",
+     7.149
+    ],
+    [
+     "y el rey lo sentó en su trono",
+     8.002
+    ],
+    [
+     "bajo una espada colgada",
+     9.053
+    ],
+    [
+     "de un pelo",
+     10.181
+    ],
+    [
+     "Todo poder trae su miedo",
+     10.741
+    ]
+   ]
+  },
+  {
+   "grafico": "f244_ariadna",
+   "a": 12.717,
+   "m": 17.493,
+   "b": 19.552,
+   "subs": [
+    [
+     "El hilo de Ariadna",
+     12.717
+    ],
+    [
+     "Teseo entró al laberinto",
+     13.883
+    ],
+    [
+     "soltando un hilo",
+     14.978
+    ],
+    [
+     "y así encontró la salida",
+     15.916
+    ],
+    [
+     "En un problema enredado",
+     17.493
+    ],
+    [
+     "no pierdas el hilo",
+     18.571
+    ]
+   ]
+  },
+  {
+   "grafico": "f244_orfeo",
+   "a": 19.665,
+   "m": 24.038,
+   "b": 26.021,
+   "subs": [
+    [
+     "Orfeo",
+     19.665
+    ],
+    [
+     "podía sacar a su amada",
+     20.16
+    ],
+    [
+     "del inframundo si no volteaba",
+     21.028
+    ],
+    [
+     "atrás",
+     22.387
+    ],
+    [
+     "Volteó",
+     22.858
+    ],
+    [
+     "y la perdió",
+     23.371
+    ],
+    [
+     "Dudar en el último paso",
+     24.038
+    ],
+    [
+     "le costó todo",
+     25.067
+    ]
+   ]
+  },
+  {
+   "grafico": "f244_prometeo",
+   "a": 26.135,
+   "m": 30.822,
+   "b": 32.872,
+   "subs": [
+    [
+     "Prometeo",
+     26.135
+    ],
+    [
+     "robó el fuego de los dioses",
+     26.884
+    ],
+    [
+     "para dárselo a los humanos",
+     28.22
+    ],
+    [
+     "y lo encadenaron a una roca",
+     29.38
+    ],
+    [
+     "Dar luz a otros puede",
+     30.822
+    ],
+    [
+     "costarte caro",
+     31.952
+    ]
+   ]
+  },
+  {
+   "grafico": "f244_edipo",
+   "a": 32.986,
+   "m": 37.032,
+   "b": 38.9,
+   "subs": [
+    [
+     "Edipo",
+     32.986
+    ],
+    [
+     "le predijeron una desgracia",
+     33.521
+    ],
+    [
+     "y huyendo de ella fue",
+     34.862
+    ],
+    [
+     "directo a cumplirla",
+     35.848
+    ],
+    [
+     "A veces lo que temes",
+     37.032
+    ],
+    [
+     "lo provocas tú",
+     38.089
+    ]
+   ]
+  }
+ ]
+}

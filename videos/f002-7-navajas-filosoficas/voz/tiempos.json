@@ -1,0 +1,158 @@
+{
+ "boceto": false,
+ "voz_s": 30.446,
+ "puntos": [
+  {
+   "grafico": "ockham",
+   "a": 0.0,
+   "m": 3.846,
+   "b": 3.846,
+   "subs": [
+    [
+     "Navaja de Ockham",
+     0.0
+    ],
+    [
+     "la explicación más sencilla",
+     1.122
+    ],
+    [
+     "suele ser la correcta",
+     2.436
+    ]
+   ]
+  },
+  {
+   "grafico": "hanlon",
+   "a": 3.959,
+   "m": 9.177,
+   "b": 9.177,
+   "subs": [
+    [
+     "Navaja de Hanlon",
+     3.959
+    ],
+    [
+     "nunca atribuyas a la malicia",
+     5.301
+    ],
+    [
+     "lo que se explica bien",
+     6.572
+    ],
+    [
+     "con la torpeza o la distracción",
+     7.448
+    ]
+   ]
+  },
+  {
+   "grafico": "n_hitchens",
+   "a": 9.29,
+   "m": 13.397,
+   "b": 13.397,
+   "subs": [
+    [
+     "Navaja de Hitchens",
+     9.29
+    ],
+    [
+     "lo que se afirma sin pruebas",
+     10.715
+    ],
+    [
+     "se puede descartar sin pruebas",
+     11.69
+    ]
+   ]
+  },
+  {
+   "grafico": "n_sagan",
+   "a": 13.51,
+   "m": 18.025,
+   "b": 18.025,
+   "subs": [
+    [
+     "Estándar de Sagan",
+     13.51
+    ],
+    [
+     "afirmaciones extraordinarias",
+     14.817
+    ],
+    [
+     "requieren pruebas extraordinarias",
+     16.233
+    ]
+   ]
+  },
+  {
+   "grafico": "n_hume",
+   "a": 18.139,
+   "m": 22.5,
+   "b": 22.5,
+   "subs": [
+    [
+     "Guillotina de Hume",
+     18.139
+    ],
+    [
+     "que algo sea así no significa",
+     19.059
+    ],
+    [
+     "que deba ser así",
+     21.341
+    ]
+   ]
+  },
+  {
+   "grafico": "n_popper",
+   "a": 22.613,
+   "m": 26.3,
+   "b": 26.3,
+   "subs": [
+    [
+     "Criterio de Popper",
+     22.613
+    ],
+    [
+     "si una idea no se puede",
+     23.71
+    ],
+    [
+     "refutar con nada",
+     24.51
+    ],
+    [
+     "no es ciencia",
+     25.404
+    ]
+   ]
+  },
+  {
+   "grafico": "n_alder",
+   "a": 26.413,
+   "m": 30.446,
+   "b": 30.446,
+   "subs": [
+    [
+     "Navaja de Alder",
+     26.413
+    ],
+    [
+     "si no se puede resolver",
+     27.34
+    ],
+    [
+     "con un experimento",
+     28.303
+    ],
+    [
+     "no vale la pena discutirlo",
+     29.316
+    ]
+   ]
+  }
+ ]
+}

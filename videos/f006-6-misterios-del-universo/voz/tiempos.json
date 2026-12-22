@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 40.805,
+ "puntos": [
+  {
+   "grafico": "f006_fermi",
+   "a": 0.0,
+   "m": 4.68,
+   "b": 6.529,
+   "subs": [
+    [
+     "La paradoja de Fermi",
+     0.0
+    ],
+    [
+     "el universo es tan grande",
+     1.085
+    ],
+    [
+     "y tan viejo que debería",
+     2.235
+    ],
+    [
+     "estar lleno de vida",
+     3.4
+    ],
+    [
+     "Entonces",
+     4.68
+    ],
+    [
+     "¿dónde están todos?",
+     5.331
+    ]
+   ]
+  },
+  {
+   "grafico": "f006_olbers",
+   "a": 6.641,
+   "m": 11.905,
+   "b": 14.781,
+   "subs": [
+    [
+     "La paradoja de Olbers",
+     6.641
+    ],
+    [
+     "con estrellas sin fin",
+     7.713
+    ],
+    [
+     "en todas direcciones",
+     8.799
+    ],
+    [
+     "la noche debería brillar",
+     10.089
+    ],
+    [
+     "como el día",
+     11.175
+    ],
+    [
+     "Es oscura porque la luz",
+     11.905
+    ],
+    [
+     "de las más lejanas aún",
+     13.053
+    ],
+    [
+     "no llega",
+     14.257
+    ]
+   ]
+  },
+  {
+   "grafico": "f006_gemelos",
+   "a": 14.892,
+   "m": 18.569,
+   "b": 20.975,
+   "subs": [
+    [
+     "La paradoja de los gemelos",
+     14.892
+    ],
+    [
+     "si un gemelo viaja casi a la velocidad",
+     16.431
+    ],
+    [
+     "de la luz",
+     18.129
+    ],
+    [
+     "al volver encuentra a su hermano",
+     18.569
+    ],
+    [
+     "más viejo que él",
+     19.934
+    ]
+   ]
+  },
+  {
+   "grafico": "f006_abuelo",
+   "a": 21.087,
+   "m": 25.388,
+   "b": 26.856,
+   "subs": [
+    [
+     "La paradoja del abuelo",
+     21.087
+    ],
+    [
+     "si viajas al pasado y evitas",
+     22.21
+    ],
+    [
+     "que tus abuelos se conozcan",
+     23.478
+    ],
+    [
+     "no naces",
+     24.777
+    ],
+    [
+     "¿Y entonces quién viajó?",
+     25.388
+    ]
+   ]
+  },
+  {
+   "grafico": "f006_laplace",
+   "a": 26.967,
+   "m": 30.841,
+   "b": 32.588,
+   "subs": [
+    [
+     "El demonio de Laplace",
+     26.967
+    ],
+    [
+     "un ser que conociera",
+     28.11
+    ],
+    [
+     "cada átomo podría calcular",
+     28.776
+    ],
+    [
+     "todo el futuro",
+     29.97
+    ],
+    [
+     "¿Ya está escrito lo que harás mañana?",
+     30.841
+    ]
+   ]
+  },
+  {
+   "grafico": "f006_gato",
+   "a": 32.699,
+   "m": 36.888,
+   "b": 40.805,
+   "subs": [
+    [
+     "El gato de Schrödinger",
+     32.699
+    ],
+    [
+     "un gato encerrado con un veneno",
+     34.133
+    ],
+    [
+     "que depende del azar",
+     35.424
+    ],
+    [
+     "de un átomo",
+     36.283
+    ],
+    [
+     "Según la física cuántica",
+     36.888
+    ],
+    [
+     "estaría vivo y muerto",
+     38.122
+    ],
+    [
+     "a la vez hasta que abres",
+     39.412
+    ]
+   ]
+  }
+ ]
+}

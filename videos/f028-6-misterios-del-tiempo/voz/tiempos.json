@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 37.914,
+ "puntos": [
+  {
+   "grafico": "f028_presente",
+   "a": 0.0,
+   "m": 3.301,
+   "b": 4.749,
+   "subs": [
+    [
+     "¿Existe el presente?",
+     0.0
+    ],
+    [
+     "Tu cerebro tarda una fracción",
+     1.024
+    ],
+    [
+     "de segundo en armar lo que ves",
+     2.077
+    ],
+    [
+     "Vives un poco en el pasado",
+     3.301
+    ]
+   ]
+  },
+  {
+   "grafico": "f028_flecha",
+   "a": 4.862,
+   "m": 8.231,
+   "b": 9.939,
+   "subs": [
+    [
+     "La flecha de Zenón",
+     4.862
+    ],
+    [
+     "en cada instante",
+     6.006
+    ],
+    [
+     "una flecha en vuelo está quieta",
+     6.729
+    ],
+    [
+     "¿Entonces cuándo se mueve?",
+     8.231
+    ]
+   ]
+  },
+  {
+   "grafico": "f028_bloque",
+   "a": 10.052,
+   "m": 15.981,
+   "b": 18.193,
+   "subs": [
+    [
+     "El universo bloque",
+     10.052
+    ],
+    [
+     "pasado",
+     11.175
+    ],
+    [
+     "presente y futuro existirían",
+     11.69
+    ],
+    [
+     "a la vez",
+     13.838
+    ],
+    [
+     "como cuadros de una película",
+     14.271
+    ],
+    [
+     "Einstein lo llamó una ilusión",
+     15.981
+    ],
+    [
+     "muy terca",
+     17.373
+    ]
+   ]
+  },
+  {
+   "grafico": "f028_bergson",
+   "a": 18.306,
+   "m": 23.575,
+   "b": 23.575,
+   "subs": [
+    [
+     "El tiempo de Bergson",
+     18.306
+    ],
+    [
+     "el reloj marca horas",
+     19.749
+    ],
+    [
+     "iguales",
+     20.833
+    ],
+    [
+     "pero el tiempo que vives",
+     21.33
+    ],
+    [
+     "se estira y se encoge",
+     22.195
+    ]
+   ]
+  },
+  {
+   "grafico": "f028_janet",
+   "a": 23.688,
+   "m": 29.017,
+   "b": 30.623,
+   "subs": [
+    [
+     "Los años que vuelan",
+     23.688
+    ],
+    [
+     "a los 5",
+     24.722
+    ],
+    [
+     "un año es la quinta parte",
+     25.408
+    ],
+    [
+     "de tu vida",
+     26.668
+    ],
+    [
+     "a los 50",
+     27.239
+    ],
+    [
+     "un pedacito",
+     28.143
+    ],
+    [
+     "Por eso cada año parece",
+     29.017
+    ],
+    [
+     "más corto",
+     30.057
+    ]
+   ]
+  },
+  {
+   "grafico": "f028_susto",
+   "a": 30.736,
+   "m": 35.709,
+   "b": 37.914,
+   "subs": [
+    [
+     "El tiempo en un susto",
+     30.736
+    ],
+    [
+     "Eagleman dejó caer voluntarios",
+     31.899
+    ],
+    [
+     "a una red",
+     33.305
+    ],
+    [
+     "y sintieron que la caída",
+     33.788
+    ],
+    [
+     "duró más",
+     34.854
+    ],
+    [
+     "No vieron más lento",
+     35.709
+    ],
+    [
+     "lo recordaron más largo",
+     36.636
+    ]
+   ]
+  }
+ ]
+}

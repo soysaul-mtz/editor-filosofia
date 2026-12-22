@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 34.297,
+ "puntos": [
+  {
+   "grafico": "f165_segundo",
+   "a": 0.0,
+   "m": 5.385,
+   "b": 5.385,
+   "subs": [
+    [
+     "Pensamiento de segundo",
+     0.0
+    ],
+    [
+     "orden",
+     1.183
+    ],
+    [
+     "no preguntes solo qué",
+     1.722
+    ],
+    [
+     "pasa si haces algo",
+     2.663
+    ],
+    [
+     "sino qué pasa después",
+     3.873
+    ]
+   ]
+  },
+  {
+   "grafico": "f165_inversion",
+   "a": 5.499,
+   "m": 10.854,
+   "b": 10.854,
+   "subs": [
+    [
+     "Inversión",
+     5.499
+    ],
+    [
+     "en vez de preguntar cómo",
+     6.24
+    ],
+    [
+     "tener una buena vida",
+     7.431
+    ],
+    [
+     "pregunta qué te la arruinaría",
+     8.328
+    ],
+    [
+     "y evítalo",
+     10.096
+    ]
+   ]
+  },
+  {
+   "grafico": "f165_principios",
+   "a": 10.967,
+   "m": 15.671,
+   "b": 15.671,
+   "subs": [
+    [
+     "Primeros principios",
+     10.967
+    ],
+    [
+     "desarma un problema hasta",
+     12.132
+    ],
+    [
+     "lo que sabes que es cierto",
+     13.129
+    ],
+    [
+     "y ármalo desde ahí",
+     14.46
+    ]
+   ]
+  },
+  {
+   "grafico": "f165_circulo",
+   "a": 15.785,
+   "m": 20.337,
+   "b": 20.337,
+   "subs": [
+    [
+     "Círculo de competencia",
+     15.785
+    ],
+    [
+     "no importa qué tan grande",
+     17.166
+    ],
+    [
+     "sea lo que sabes",
+     17.965
+    ],
+    [
+     "sino saber dónde termina",
+     18.675
+    ]
+   ]
+  },
+  {
+   "grafico": "f165_premortem",
+   "a": 20.45,
+   "m": 24.068,
+   "b": 24.068,
+   "subs": [
+    [
+     "Pre-mortem",
+     20.45
+    ],
+    [
+     "antes de empezar algo",
+     21.181
+    ],
+    [
+     "imagina que ya salió",
+     22.145
+    ],
+    [
+     "mal y pregúntate por qué",
+     22.889
+    ]
+   ]
+  },
+  {
+   "grafico": "f165_mapa",
+   "a": 24.181,
+   "m": 27.664,
+   "b": 29.869,
+   "subs": [
+    [
+     "El mapa no es el territorio",
+     24.181
+    ],
+    [
+     "lo que piensas de algo",
+     25.57
+    ],
+    [
+     "nunca es la cosa misma",
+     26.358
+    ],
+    [
+     "Tu idea de una persona",
+     27.664
+    ],
+    [
+     "no es la persona",
+     28.81
+    ]
+   ]
+  },
+  {
+   "grafico": "f165_valla",
+   "a": 29.982,
+   "m": 34.297,
+   "b": 34.297,
+   "subs": [
+    [
+     "Valla de Chesterton",
+     29.982
+    ],
+    [
+     "si encuentras una cerca",
+     30.942
+    ],
+    [
+     "en el camino",
+     31.764
+    ],
+    [
+     "no la quites hasta saber",
+     32.367
+    ],
+    [
+     "por qué la pusieron",
+     33.222
+    ]
+   ]
+  }
+ ]
+}

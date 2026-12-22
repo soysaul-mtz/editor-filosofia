@@ -1,0 +1,166 @@
+{
+ "boceto": false,
+ "voz_s": 34.516,
+ "puntos": [
+  {
+   "grafico": "f024_linda",
+   "a": 0.0,
+   "m": 5.087,
+   "b": 7.841,
+   "subs": [
+    [
+     "El problema de Linda",
+     0.0
+    ],
+    [
+     "crees más probable que una activista",
+     0.95
+    ],
+    [
+     "sea cajera y feminista",
+     2.834
+    ],
+    [
+     "que solo cajera",
+     3.988
+    ],
+    [
+     "Dos cosas juntas nunca",
+     5.087
+    ],
+    [
+     "son más probables que una",
+     6.394
+    ]
+   ]
+  },
+  {
+   "grafico": "f024_grandes",
+   "a": 7.955,
+   "m": 13.152,
+   "b": 14.987,
+   "subs": [
+    [
+     "La ley de los grandes",
+     7.955
+    ],
+    [
+     "números",
+     8.722
+    ],
+    [
+     "en 10 volados pueden",
+     9.144
+    ],
+    [
+     "salir 7 águilas",
+     10.419
+    ],
+    [
+     "en 10 mil",
+     11.573
+    ],
+    [
+     "casi la mitad",
+     12.289
+    ],
+    [
+     "Por eso el casino gana",
+     13.152
+    ],
+    [
+     "a la larga",
+     14.403
+    ]
+   ]
+  },
+  {
+   "grafico": "f024_tasabase",
+   "a": 15.1,
+   "m": 20.706,
+   "b": 22.245,
+   "subs": [
+    [
+     "La tasa base",
+     15.1
+    ],
+    [
+     "una prueba que acierta",
+     15.898
+    ],
+    [
+     "el 99 % te da positivo",
+     17.235
+    ],
+    [
+     "en algo que tiene 1 de cada mil",
+     18.521
+    ],
+    [
+     "Lo más probable es que estés sano",
+     20.706
+    ]
+   ]
+  },
+  {
+   "grafico": "f024_regresion",
+   "a": 22.358,
+   "m": 26.399,
+   "b": 28.464,
+   "subs": [
+    [
+     "La regresión a la media",
+     22.358
+    ],
+    [
+     "tras un día excepcional",
+     23.795
+    ],
+    [
+     "suele venir uno normal",
+     24.902
+    ],
+    [
+     "Por eso parece que regañar",
+     26.399
+    ],
+    [
+     "funciona",
+     27.801
+    ]
+   ]
+  },
+  {
+   "grafico": "f024_benford",
+   "a": 28.577,
+   "m": 32.858,
+   "b": 34.516,
+   "subs": [
+    [
+     "La ley de Benford",
+     28.577
+    ],
+    [
+     "en muchos datos reales",
+     29.413
+    ],
+    [
+     "casi un tercio de los números",
+     30.585
+    ],
+    [
+     "empieza con 1",
+     31.702
+    ],
+    [
+     "Así se cachan cuentas",
+     32.858
+    ],
+    [
+     "inventadas",
+     33.91
+    ]
+   ]
+  }
+ ]
+}

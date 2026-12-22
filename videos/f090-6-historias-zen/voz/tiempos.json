@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 40.133,
+ "puntos": [
+  {
+   "grafico": "f090_mano",
+   "a": 0.0,
+   "m": 4.767,
+   "b": 5.974,
+   "subs": [
+    [
+     "El sonido de una mano",
+     0.0
+    ],
+    [
+     "el maestro Hakuin preguntaba",
+     1.062
+    ],
+    [
+     "dos manos aplauden",
+     2.802
+    ],
+    [
+     "¿cómo suena una sola?",
+     3.787
+    ],
+    [
+     "No se responde pensando",
+     4.767
+    ]
+   ]
+  },
+  {
+   "grafico": "f090_puertas",
+   "a": 6.083,
+   "m": 12.897,
+   "b": 14.789,
+   "subs": [
+    [
+     "Cielo e infierno",
+     6.083
+    ],
+    [
+     "un samurái preguntó qué",
+     7.109
+    ],
+    [
+     "eran",
+     8.503
+    ],
+    [
+     "El maestro lo insultó",
+     8.949
+    ],
+    [
+     "y el samurái sacó la espada",
+     10.025
+    ],
+    [
+     "«eso es el infierno»",
+     11.469
+    ],
+    [
+     "La guardó",
+     12.897
+    ],
+    [
+     "«eso es el cielo»",
+     13.51
+    ]
+   ]
+  },
+  {
+   "grafico": "f090_cargar",
+   "a": 14.898,
+   "m": 19.699,
+   "b": 21.875,
+   "subs": [
+    [
+     "Todavía la cargas",
+     14.898
+    ],
+    [
+     "un monje cargó a una mujer",
+     15.776
+    ],
+    [
+     "para cruzar el lodo",
+     17.011
+    ],
+    [
+     "Horas después",
+     17.977
+    ],
+    [
+     "el otro se lo reclamó",
+     18.671
+    ],
+    [
+     "«Yo la dejé allá",
+     19.699
+    ],
+    [
+     "tú todavía la cargas»",
+     20.638
+    ]
+   ]
+  },
+  {
+   "grafico": "f090_tazon",
+   "a": 21.984,
+   "m": 25.553,
+   "b": 27.484,
+   "subs": [
+    [
+     "Lava tu tazón",
+     21.984
+    ],
+    [
+     "un monje le pidió a Joshu",
+     22.899
+    ],
+    [
+     "que le enseñara",
+     24.049
+    ],
+    [
+     "«¿Ya comiste?»",
+     24.855
+    ],
+    [
+     "«Sí»",
+     25.553
+    ],
+    [
+     "«Entonces lava tu tazón»",
+     25.904
+    ]
+   ]
+  },
+  {
+   "grafico": "f090_luna",
+   "a": 27.593,
+   "m": 32.377,
+   "b": 33.971,
+   "subs": [
+    [
+     "La luna de Ryokan",
+     27.593
+    ],
+    [
+     "un ladrón no encontró",
+     28.905
+    ],
+    [
+     "nada en su choza",
+     30.004
+    ],
+    [
+     "y Ryokan le regaló su ropa",
+     30.839
+    ],
+    [
+     "«Ojalá pudiera darle",
+     32.377
+    ],
+    [
+     "esta luna»",
+     33.313
+    ]
+   ]
+  },
+  {
+   "grafico": "f090_bandera",
+   "a": 34.08,
+   "m": 37.115,
+   "b": 40.133,
+   "subs": [
+    [
+     "La bandera y el viento",
+     34.08
+    ],
+    [
+     "dos monjes discutían",
+     35.314
+    ],
+    [
+     "qué se movía",
+     36.369
+    ],
+    [
+     "Huineng",
+     37.115
+    ],
+    [
+     "«ni la bandera ni el viento",
+     37.584
+    ],
+    [
+     "se mueve su mente»",
+     39.12
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 38.219,
+ "puntos": [
+  {
+   "grafico": "f247_hipatia",
+   "a": 0.0,
+   "m": 4.955,
+   "b": 6.292,
+   "subs": [
+    [
+     "Hipatia",
+     0.0
+    ],
+    [
+     "hace 1,600 años enseñaba",
+     0.617
+    ],
+    [
+     "matemáticas",
+     2.283
+    ],
+    [
+     "astronomía y filosofía",
+     3.005
+    ],
+    [
+     "en Alejandría",
+     4.21
+    ],
+    [
+     "Venían de lejos a escucharla",
+     4.955
+    ]
+   ]
+  },
+  {
+   "grafico": "f247_pizan",
+   "a": 6.405,
+   "m": 13.268,
+   "b": 13.268,
+   "subs": [
+    [
+     "Christine de Pizan",
+     6.405
+    ],
+    [
+     "en 1405 escribió La ciudad",
+     7.569
+    ],
+    [
+     "de las damas",
+     9.828
+    ],
+    [
+     "un libro para defender",
+     10.525
+    ],
+    [
+     "a las mujeres de quienes",
+     11.368
+    ],
+    [
+     "las despreciaban",
+     12.332
+    ]
+   ]
+  },
+  {
+   "grafico": "f247_sorjuana",
+   "a": 13.381,
+   "m": 16.735,
+   "b": 19.647,
+   "subs": [
+    [
+     "Sor Juana",
+     13.381
+    ],
+    [
+     "cuando le prohibieron",
+     14.067
+    ],
+    [
+     "los libros",
+     14.713
+    ],
+    [
+     "se puso a estudiar la cocina",
+     15.184
+    ],
+    [
+     "«Si Aristóteles hubiera",
+     16.735
+    ],
+    [
+     "guisado",
+     17.655
+    ],
+    [
+     "mucho más hubiera escrito»",
+     18.125
+    ]
+   ]
+  },
+  {
+   "grafico": "f247_wollstonecraft",
+   "a": 19.76,
+   "m": 26.08,
+   "b": 28.086,
+   "subs": [
+    [
+     "Mary Wollstonecraft",
+     19.76
+    ],
+    [
+     "en 1792 escribió que las mujeres",
+     20.965
+    ],
+    [
+     "no eran menos",
+     23.564
+    ],
+    [
+     "solo les negaban la educación",
+     24.453
+    ],
+    [
+     "Su hija escribió Frankenstein",
+     26.08
+    ]
+   ]
+  },
+  {
+   "grafico": "f247_weil",
+   "a": 28.199,
+   "m": 31.56,
+   "b": 33.326,
+   "subs": [
+    [
+     "Simone Weil",
+     28.199
+    ],
+    [
+     "la atención es la forma",
+     29.175
+    ],
+    [
+     "más rara y pura de la generosidad",
+     30.007
+    ],
+    [
+     "Escuchar de verdad es un regalo",
+     31.56
+    ]
+   ]
+  },
+  {
+   "grafico": "f247_murdoch",
+   "a": 33.439,
+   "m": 38.219,
+   "b": 38.219,
+   "subs": [
+    [
+     "Iris Murdoch",
+     33.439
+    ],
+    [
+     "amar es darse cuenta",
+     34.399
+    ],
+    [
+     "con mucha dificultad",
+     35.352
+    ],
+    [
+     "de que alguien más es real",
+     36.623
+    ]
+   ]
+  }
+ ]
+}

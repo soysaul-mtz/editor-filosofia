@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 42.009,
+ "puntos": [
+  {
+   "grafico": "f170_mito",
+   "a": 0.0,
+   "m": 7.522,
+   "b": 10.462,
+   "subs": [
+    [
+     "El mito del 7-38-55",
+     0.0
+    ],
+    [
+     "no es cierto que el 93%",
+     1.682
+    ],
+    [
+     "de lo que comunicas sea",
+     3.498
+    ],
+    [
+     "tono y cuerpo",
+     5.689
+    ],
+    [
+     "Mehrabian solo midió",
+     7.522
+    ],
+    [
+     "palabras sueltas sobre",
+     8.442
+    ],
+    [
+     "sentimientos",
+     9.614
+    ]
+   ]
+  },
+  {
+   "grafico": "f170_rebanadas",
+   "a": 10.575,
+   "m": 16.608,
+   "b": 16.608,
+   "subs": [
+    [
+     "Rebanadas finas",
+     10.575
+    ],
+    [
+     "con ver a un maestro",
+     11.416
+    ],
+    [
+     "30 segundos sin sonido",
+     12.204
+    ],
+    [
+     "unos desconocidos predijeron",
+     13.709
+    ],
+    [
+     "cómo lo calificarían",
+     14.97
+    ],
+    [
+     "sus alumnos",
+     15.889
+    ]
+   ]
+  },
+  {
+   "grafico": "f170_duchenne",
+   "a": 16.721,
+   "m": 22.733,
+   "b": 22.733,
+   "subs": [
+    [
+     "Sonrisa de Duchenne",
+     16.721
+    ],
+    [
+     "la sonrisa sincera arruga",
+     18.273
+    ],
+    [
+     "los ojos",
+     19.625
+    ],
+    [
+     "la de compromiso casi siempre",
+     20.222
+    ],
+    [
+     "mueve solo la boca",
+     21.482
+    ]
+   ]
+  },
+  {
+   "grafico": "f170_camaleon",
+   "a": 22.846,
+   "m": 27.136,
+   "b": 29.227,
+   "subs": [
+    [
+     "Efecto camaleón",
+     22.846
+    ],
+    [
+     "copias sin darte cuenta",
+     24.256
+    ],
+    [
+     "la postura de quien tienes",
+     25.264
+    ],
+    [
+     "enfrente",
+     26.567
+    ],
+    [
+     "Y si alguien te imita",
+     27.136
+    ],
+    [
+     "te cae mejor",
+     28.263
+    ]
+   ]
+  },
+  {
+   "grafico": "f170_mentira",
+   "a": 29.34,
+   "m": 35.045,
+   "b": 37.307,
+   "subs": [
+    [
+     "Detectar una mentira",
+     29.34
+    ],
+    [
+     "en cientos de estudios",
+     30.613
+    ],
+    [
+     "la gente acierta el 54%",
+     31.664
+    ],
+    [
+     "casi como echar una moneda",
+     33.429
+    ],
+    [
+     "Y no",
+     35.045
+    ],
+    [
+     "quien miente no siempre",
+     35.353
+    ],
+    [
+     "esquiva la mirada",
+     36.481
+    ]
+   ]
+  },
+  {
+   "grafico": "f170_pose",
+   "a": 37.42,
+   "m": 40.359,
+   "b": 42.009,
+   "subs": [
+    [
+     "La pose de superhéroe",
+     37.42
+    ],
+    [
+     "las manos en la cintura",
+     38.525
+    ],
+    [
+     "no cambian tus hormonas",
+     39.336
+    ],
+    [
+     "Ese resultado no se pudo repetir",
+     40.359
+    ]
+   ]
+  }
+ ]
+}

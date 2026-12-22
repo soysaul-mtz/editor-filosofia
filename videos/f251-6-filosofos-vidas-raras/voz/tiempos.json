@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 37.762,
+ "puntos": [
+  {
+   "grafico": "f251_tales",
+   "a": 0.0,
+   "m": 2.905,
+   "b": 6.576,
+   "subs": [
+    [
+     "Tales de Mileto",
+     0.0
+    ],
+    [
+     "por ir mirando las estrellas",
+     0.783
+    ],
+    [
+     "se cayó a un pozo",
+     1.945
+    ],
+    [
+     "Una sirvienta se rió",
+     2.905
+    ],
+    [
+     "quería entender el cielo",
+     4.349
+    ],
+    [
+     "y no veía dónde pisaba",
+     5.258
+    ]
+   ]
+  },
+  {
+   "grafico": "f251_montaigne",
+   "a": 6.69,
+   "m": 11.201,
+   "b": 12.584,
+   "subs": [
+    [
+     "Montaigne",
+     6.69
+    ],
+    [
+     "a los 38 años se encerró",
+     7.419
+    ],
+    [
+     "en la torre de su castillo",
+     8.711
+    ],
+    [
+     "a escribir sobre sí mismo",
+     9.654
+    ],
+    [
+     "Así nació el ensayo",
+     11.201
+    ]
+   ]
+  },
+  {
+   "grafico": "f251_pascal",
+   "a": 12.697,
+   "m": 17.184,
+   "b": 18.429,
+   "subs": [
+    [
+     "Pascal",
+     12.697
+    ],
+    [
+     "a los 19 años inventó",
+     13.304
+    ],
+    [
+     "una calculadora para ayudarle",
+     14.541
+    ],
+    [
+     "a su padre con los impuestos",
+     15.779
+    ],
+    [
+     "La llamaron pascalina",
+     17.184
+    ]
+   ]
+  },
+  {
+   "grafico": "f251_descartes",
+   "a": 18.542,
+   "m": 23.02,
+   "b": 24.87,
+   "subs": [
+    [
+     "Descartes",
+     18.542
+    ],
+    [
+     "la reina de Suecia le pidió",
+     19.197
+    ],
+    [
+     "clases a las 5 de la mañana",
+     20.468
+    ],
+    [
+     "en pleno invierno",
+     22.041
+    ],
+    [
+     "Murió de neumonía a los pocos",
+     23.02
+    ],
+    [
+     "meses",
+     24.443
+    ]
+   ]
+  },
+  {
+   "grafico": "f251_rousseau",
+   "a": 24.984,
+   "m": 28.576,
+   "b": 30.922,
+   "subs": [
+    [
+     "Rousseau",
+     24.984
+    ],
+    [
+     "escribió un libro famoso",
+     25.773
+    ],
+    [
+     "sobre cómo educar a un niño",
+     26.792
+    ],
+    [
+     "Y a sus cinco hijos los dejó",
+     28.576
+    ],
+    [
+     "en un orfanato",
+     30.033
+    ]
+   ]
+  },
+  {
+   "grafico": "f251_bentham",
+   "a": 31.035,
+   "m": 34.03,
+   "b": 37.762,
+   "subs": [
+    [
+     "Jeremy Bentham",
+     31.035
+    ],
+    [
+     "pidió que conservaran",
+     32.059
+    ],
+    [
+     "su cuerpo al morir",
+     32.925
+    ],
+    [
+     "Su esqueleto",
+     34.03
+    ],
+    [
+     "vestido con su ropa",
+     34.676
+    ],
+    [
+     "sigue sentado en una vitrina",
+     35.702
+    ],
+    [
+     "en Londres",
+     37.115
+    ]
+   ]
+  }
+ ]
+}

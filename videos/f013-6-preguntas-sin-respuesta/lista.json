@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 preguntas que nadie",
+  "ha podido responder"
+ ],
+ "referencia": "",
+ "archivo": "013 - 6 preguntas que nadie ha podido responder.mp4",
+ "dice": {
+  "Libet": "Líbet"
+ },
+ "puntos": [
+  {
+   "grafico": "f013_albedrio",
+   "nombre": "¿Decides tú?",
+   "voz": [
+    "¿Decides tú? Libet midió que el cerebro prepara un movimiento antes de que sientas que decidiste moverte.",
+    "¿Quién decidió, entonces?"
+   ]
+  },
+  {
+   "grafico": "f013_yo",
+   "nombre": "¿Dónde está el yo?",
+   "voz": [
+    "¿Dónde está tu yo? Hume buscó dentro de sí y solo encontró pensamientos y sensaciones que pasan.",
+    "Nunca encontró al que los tiene."
+   ]
+  },
+  {
+   "grafico": "f013_numeros",
+   "nombre": "¿Inventar o descubrir?",
+   "voz": [
+    "¿Las matemáticas se inventan o se descubren?",
+    "2 más 2 es 4 en todo el universo, pero nadie ha visto nunca un número."
+   ]
+  },
+  {
+   "grafico": "f013_muerte",
+   "nombre": "¿Temerle a la muerte?",
+   "voz": [
+    "¿Hay que temerle a la muerte? Epicuro decía que no.",
+    "Mientras tú estás, ella no está; y cuando ella llega, ya no estás tú."
+   ]
+  },
+  {
+   "grafico": "f013_mentira",
+   "nombre": "¿Mentir para salvar?",
+   "voz": [
+    "Un asesino toca tu puerta y pregunta dónde está tu amigo. Kant decía que ni así se miente.",
+    "¿Tú qué harías?"
+   ]
+  },
+  {
+   "grafico": "f013_cinco",
+   "nombre": "¿El mundo tiene 5 minutos?",
+   "voz": [
+    "Russell propuso que el mundo pudo nacer hace 5 minutos, con todo y tus recuerdos.",
+    "Nada de lo que sabes lo puede descartar."
+   ]
+  }
+ ]
+}

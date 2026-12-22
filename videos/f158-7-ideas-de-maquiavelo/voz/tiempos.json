@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 38.108,
+ "puntos": [
+  {
+   "grafico": "f158_temido",
+   "a": 0.0,
+   "m": 5.086,
+   "b": 5.086,
+   "subs": [
+    [
+     "Temido antes que amado",
+     0.0
+    ],
+    [
+     "si no puedes ser las dos",
+     1.273
+    ],
+    [
+     "cosas",
+     2.335
+    ],
+    [
+     "es más seguro ser temido",
+     2.834
+    ],
+    [
+     "que amado",
+     4.477
+    ]
+   ]
+  },
+  {
+   "grafico": "f158_zorro",
+   "a": 5.199,
+   "m": 9.633,
+   "b": 12.216,
+   "subs": [
+    [
+     "El zorro y el león",
+     5.199
+    ],
+    [
+     "el león no ve las trampas",
+     6.558
+    ],
+    [
+     "y el zorro no puede con los lobos",
+     7.862
+    ],
+    [
+     "Sé zorro para verlas",
+     9.633
+    ],
+    [
+     "y león para espantarlos",
+     10.805
+    ]
+   ]
+  },
+  {
+   "grafico": "f158_rio",
+   "a": 12.329,
+   "m": 17.659,
+   "b": 17.659,
+   "subs": [
+    [
+     "La fortuna es un río",
+     12.329
+    ],
+    [
+     "cuando se desborda nadie",
+     13.314
+    ],
+    [
+     "lo detiene",
+     14.75
+    ],
+    [
+     "por eso los diques se hacen",
+     15.345
+    ],
+    [
+     "en tiempo de calma",
+     16.506
+    ]
+   ]
+  },
+  {
+   "grafico": "f158_dano",
+   "a": 17.772,
+   "m": 22.897,
+   "b": 22.897,
+   "subs": [
+    [
+     "El daño",
+     17.772
+    ],
+    [
+     "de una vez",
+     18.476
+    ],
+    [
+     "lo malo se hace todo",
+     19.198
+    ],
+    [
+     "junto",
+     20.063
+    ],
+    [
+     "y lo bueno",
+     20.559
+    ],
+    [
+     "poco a poco",
+     21.117
+    ],
+    [
+     "para que se saboree",
+     21.928
+    ]
+   ]
+  },
+  {
+   "grafico": "f158_nuevo",
+   "a": 23.01,
+   "m": 28.177,
+   "b": 28.177,
+   "subs": [
+    [
+     "Lo nuevo tiene enemigos",
+     23.01
+    ],
+    [
+     "quien ganaba con lo viejo",
+     24.326
+    ],
+    [
+     "te ataca",
+     25.279
+    ],
+    [
+     "y quien gana con lo nuevo",
+     25.876
+    ],
+    [
+     "te defiende a medias",
+     26.944
+    ]
+   ]
+  },
+  {
+   "grafico": "f158_aduladores",
+   "a": 28.291,
+   "m": 32.89,
+   "b": 32.89,
+   "subs": [
+    [
+     "Huye de los aduladores",
+     28.291
+    ],
+    [
+     "solo te libras de ellos",
+     29.472
+    ],
+    [
+     "si la gente sabe que decirte",
+     30.349
+    ],
+    [
+     "la verdad no te ofende",
+     31.454
+    ]
+   ]
+  },
+  {
+   "grafico": "f158_patrimonio",
+   "a": 33.003,
+   "m": 38.108,
+   "b": 38.108,
+   "subs": [
+    [
+     "Padre y patrimonio",
+     33.003
+    ],
+    [
+     "la gente olvida antes",
+     34.26
+    ],
+    [
+     "la muerte de su padre",
+     35.355
+    ],
+    [
+     "que la pérdida de su patrimonio",
+     36.24
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 42.124,
+ "puntos": [
+  {
+   "grafico": "f233_justomedio",
+   "a": 0.0,
+   "m": 3.222,
+   "b": 5.707,
+   "subs": [
+    [
+     "El justo medio",
+     0.0
+    ],
+    [
+     "la virtud está entre",
+     1.123
+    ],
+    [
+     "dos extremos",
+     2.273
+    ],
+    [
+     "Entre la cobardía y la temeridad",
+     3.222
+    ],
+    [
+     "está el valor",
+     4.729
+    ]
+   ]
+  },
+  {
+   "grafico": "f233_habito",
+   "a": 5.82,
+   "m": 8.5,
+   "b": 10.541,
+   "subs": [
+    [
+     "Te vuelves lo que haces",
+     5.82
+    ],
+    [
+     "nadie nace valiente ni justo",
+     7.036
+    ],
+    [
+     "Te vuelves valiente haciendo",
+     8.5
+    ],
+    [
+     "actos de valor",
+     9.661
+    ]
+   ]
+  },
+  {
+   "grafico": "f233_politico",
+   "a": 10.654,
+   "m": 13.846,
+   "b": 16.951,
+   "subs": [
+    [
+     "Animal político",
+     10.654
+    ],
+    [
+     "el ser humano está hecho",
+     11.684
+    ],
+    [
+     "para vivir con otros",
+     12.757
+    ],
+    [
+     "Quien puede vivir solo",
+     13.846
+    ],
+    [
+     "decía",
+     14.777
+    ],
+    [
+     "es una bestia o un dios",
+     15.23
+    ]
+   ]
+  },
+  {
+   "grafico": "f233_amistad",
+   "a": 17.065,
+   "m": 20.527,
+   "b": 22.897,
+   "subs": [
+    [
+     "Tres tipos de amistad",
+     17.065
+    ],
+    [
+     "por interés",
+     18.193
+    ],
+    [
+     "por placer y por virtud",
+     18.867
+    ],
+    [
+     "Solo la última dura",
+     20.527
+    ],
+    [
+     "porque no depende de lo que recibes",
+     21.414
+    ]
+   ]
+  },
+  {
+   "grafico": "f233_catarsis",
+   "a": 23.01,
+   "m": 27.352,
+   "b": 29.469,
+   "subs": [
+    [
+     "La catarsis",
+     23.01
+    ],
+    [
+     "una tragedia te hace",
+     23.807
+    ],
+    [
+     "sentir compasión y miedo",
+     24.585
+    ],
+    [
+     "y te limpia por dentro",
+     26.139
+    ],
+    [
+     "Por eso una historia",
+     27.352
+    ],
+    [
+     "triste te deja más ligero",
+     27.987
+    ]
+   ]
+  },
+  {
+   "grafico": "f233_retorica",
+   "a": 29.582,
+   "m": 34.483,
+   "b": 36.135,
+   "subs": [
+    [
+     "Ethos",
+     29.582
+    ],
+    [
+     "pathos y logos",
+     30.068
+    ],
+    [
+     "para convencer necesitas",
+     31.141
+    ],
+    [
+     "confianza",
+     32.358
+    ],
+    [
+     "emoción y razones",
+     33.106
+    ],
+    [
+     "Si falta una",
+     34.483
+    ],
+    [
+     "no te creen",
+     35.332
+    ]
+   ]
+  },
+  {
+   "grafico": "f233_golondrina",
+   "a": 36.249,
+   "m": 39.544,
+   "b": 42.124,
+   "subs": [
+    [
+     "Una golondrina no hace",
+     36.249
+    ],
+    [
+     "verano",
+     37.387
+    ],
+    [
+     "el refrán viene de Aristóteles",
+     37.84
+    ],
+    [
+     "Un solo día bueno no hace",
+     39.544
+    ],
+    [
+     "una vida feliz",
+     41.143
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 39.124,
+ "puntos": [
+  {
+   "grafico": "f254_republica",
+   "a": 0.0,
+   "m": 4.843,
+   "b": 7.349,
+   "subs": [
+    [
+     "La República",
+     0.0
+    ],
+    [
+     "de Platón",
+     0.876
+    ],
+    [
+     "la ciudad justa la gobierna",
+     1.646
+    ],
+    [
+     "quien ama la sabiduría",
+     2.927
+    ],
+    [
+     "no el poder",
+     4.08
+    ],
+    [
+     "El mejor gobernante es el que no",
+     4.843
+    ],
+    [
+     "quiere gobernar",
+     6.355
+    ]
+   ]
+  },
+  {
+   "grafico": "f254_utopia",
+   "a": 7.462,
+   "m": 11.268,
+   "b": 14.727,
+   "subs": [
+    [
+     "Utopía",
+     7.462
+    ],
+    [
+     "de Tomás Moro",
+     8.347
+    ],
+    [
+     "una isla donde todo funciona",
+     9.372
+    ],
+    [
+     "perfecto",
+     10.631
+    ],
+    [
+     "El truco está en el nombre",
+     11.268
+    ],
+    [
+     "utopía quiere decir «ningún",
+     12.559
+    ],
+    [
+     "lugar»",
+     14.255
+    ]
+   ]
+  },
+  {
+   "grafico": "f254_locura",
+   "a": 14.841,
+   "m": 20.799,
+   "b": 20.799,
+   "subs": [
+    [
+     "Elogio de la locura",
+     14.841
+    ],
+    [
+     "de Erasmo",
+     16.003
+    ],
+    [
+     "la Locura da un discurso",
+     16.645
+    ],
+    [
+     "y presume que sin ella",
+     17.795
+    ],
+    [
+     "nadie se casaría ni tendría hijos",
+     18.924
+    ]
+   ]
+  },
+  {
+   "grafico": "f254_ortega",
+   "a": 20.913,
+   "m": 25.429,
+   "b": 27.806,
+   "subs": [
+    [
+     "Meditaciones del Quijote",
+     20.913
+    ],
+    [
+     "de Ortega y Gasset",
+     22.227
+    ],
+    [
+     "«Yo soy yo y mi circunstancia»",
+     23.297
+    ],
+    [
+     "Si no salvas lo que te rodea",
+     25.429
+    ],
+    [
+     "no te salvas tú",
+     26.862
+    ]
+   ]
+  },
+  {
+   "grafico": "f254_mill",
+   "a": 27.919,
+   "m": 33.706,
+   "b": 33.706,
+   "subs": [
+    [
+     "Sobre la libertad",
+     27.919
+    ],
+    [
+     "de John Stuart Mill",
+     28.864
+    ],
+    [
+     "haz con tu vida lo que quieras",
+     30.31
+    ],
+    [
+     "mientras no dañes a nadie más",
+     32.137
+    ]
+   ]
+  },
+  {
+   "grafico": "f254_walden",
+   "a": 33.819,
+   "m": 39.124,
+   "b": 39.124,
+   "subs": [
+    [
+     "Walden",
+     33.819
+    ],
+    [
+     "de Thoreau",
+     34.301
+    ],
+    [
+     "vivió dos años en una cabaña",
+     35.012
+    ],
+    [
+     "junto a un lago",
+     36.184
+    ],
+    [
+     "para descubrir qué necesita",
+     37.032
+    ],
+    [
+     "una vida",
+     38.51
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "titulo": [
+  "7 ideas de Lao Tse",
+  "que te cambian la mente"
+ ],
+ "referencia": "",
+ "archivo": "088 - 7 ideas de Lao Tse que te cambian la mente.mp4",
+ "dice": {
+  "Lao Tse": "Láo Tsé",
+  "Tao Te King": "Táo Te Kíng"
+ },
+ "puntos": [
+  {
+   "grafico": "f088_frontera",
+   "nombre": "El guardia de la frontera",
+   "voz": [
+    "El guardia de la frontera: cuentan que Lao Tse se iba del reino en un búfalo.",
+    "El guardia le pidió que dejara escrito lo que sabía, y así nació el Tao Te King."
+   ]
+  },
+  {
+   "grafico": "f088_vacio",
+   "nombre": "Lo útil es el hueco",
+   "voz": [
+    "Lo útil es el hueco: un vaso sirve por su vacío; una casa, por sus puertas y ventanas."
+   ]
+  },
+  {
+   "grafico": "f088_wuwei",
+   "nombre": "El no hacer",
+   "voz": [
+    "El no hacer: para Lao Tse, lo mejor es actuar sin forzar.",
+    "Haz lo que toca, sin pelearte con todo."
+   ]
+  },
+  {
+   "grafico": "f088_puntillas",
+   "nombre": "De puntillas",
+   "voz": [
+    "De puntillas: el que se pone de puntillas no se sostiene.",
+    "Quien presume de más, se tambalea."
+   ]
+  },
+  {
+   "grafico": "f088_habla",
+   "nombre": "El que sabe no habla",
+   "voz": [
+    "El que sabe no habla: y el que habla no sabe."
+   ]
+  },
+  {
+   "grafico": "f088_pez",
+   "nombre": "El pez pequeño",
+   "voz": [
+    "El pez pequeño: gobernar es como freír un pez pequeño.",
+    "Si lo mueves de más, se deshace."
+   ]
+  },
+  {
+   "grafico": "f088_lider",
+   "nombre": "El mejor líder",
+   "voz": [
+    "El mejor líder: cuando termina su obra, la gente dice «lo hicimos nosotros»."
+   ]
+  }
+ ]
+}

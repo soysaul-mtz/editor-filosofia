@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 37.935,
+ "puntos": [
+  {
+   "grafico": "f020_animales",
+   "a": 0.0,
+   "m": 4.454,
+   "b": 5.952,
+   "subs": [
+    [
+     "¿Los animales sufren?",
+     0.0
+    ],
+    [
+     "Bentham dijo que la pregunta",
+     1.191
+    ],
+    [
+     "no es si pueden razonar",
+     2.408
+    ],
+    [
+     "ni si pueden hablar",
+     3.482
+    ],
+    [
+     "Es si pueden sufrir",
+     4.454
+    ]
+   ]
+  },
+  {
+   "grafico": "f020_recuerdo",
+   "a": 6.065,
+   "m": 10.124,
+   "b": 12.489,
+   "subs": [
+    [
+     "¿Borrarías un recuerdo?",
+     6.065
+    ],
+    [
+     "La ciencia ya estudia",
+     7.257
+    ],
+    [
+     "cómo quitarle el dolor",
+     8.528
+    ],
+    [
+     "a un recuerdo",
+     9.393
+    ],
+    [
+     "Pero sin ese dolor",
+     10.124
+    ],
+    [
+     "¿seguirías siendo tú?",
+     11.011
+    ]
+   ]
+  },
+  {
+   "grafico": "f020_genes",
+   "a": 12.602,
+   "m": 16.97,
+   "b": 18.514,
+   "subs": [
+    [
+     "¿Hijos a la carta? En 2018",
+     12.602
+    ],
+    [
+     "nacieron en China las primeras",
+     14.331
+    ],
+    [
+     "bebés con genes editados",
+     15.395
+    ],
+    [
+     "¿Elegirías cómo va a ser tu hijo?",
+     16.97
+    ]
+   ]
+  },
+  {
+   "grafico": "f020_eterno",
+   "a": 18.628,
+   "m": 24.113,
+   "b": 25.428,
+   "subs": [
+    [
+     "¿Vivir para siempre?",
+     18.628
+    ],
+    [
+     "El filósofo Bernard Williams",
+     19.871
+    ],
+    [
+     "pensaba que una vida",
+     21.497
+    ],
+    [
+     "sin final acabaría en aburrimiento",
+     22.36
+    ],
+    [
+     "Lo que se acaba es lo que vale",
+     24.113
+    ]
+   ]
+  },
+  {
+   "grafico": "f020_omelas",
+   "a": 25.542,
+   "m": 30.106,
+   "b": 32.384,
+   "subs": [
+    [
+     "La ciudad de Omelas",
+     25.542
+    ],
+    [
+     "todos son felices",
+     26.564
+    ],
+    [
+     "pero esa dicha depende",
+     27.681
+    ],
+    [
+     "de un niño encerrado",
+     28.589
+    ],
+    [
+     "en un sótano",
+     29.455
+    ],
+    [
+     "En el cuento de Le Guin",
+     30.106
+    ],
+    [
+     "algunos se van",
+     31.547
+    ]
+   ]
+  },
+  {
+   "grafico": "f020_clon",
+   "a": 32.497,
+   "m": 35.684,
+   "b": 37.935,
+   "subs": [
+    [
+     "¿El clon es tu perro?",
+     32.497
+    ],
+    [
+     "Ya hay quien clona a su mascota",
+     33.621
+    ],
+    [
+     "cuando se muere",
+     34.968
+    ],
+    [
+     "Tiene el mismo ADN",
+     35.684
+    ],
+    [
+     "pero no te recuerda",
+     36.736
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "boceto": true,
+ "voz_s": 36.768,
+ "puntos": [
+  {
+   "grafico": "f257_crimen",
+   "a": 0.0,
+   "m": 4.816,
+   "b": 6.894,
+   "subs": [
+    [
+     "Crimen y castigo",
+     0.0
+    ],
+    [
+     "Raskólnikov cree que un hombre",
+     0.894
+    ],
+    [
+     "extraordinario puede",
+     2.433
+    ],
+    [
+     "saltarse la moral, y mata",
+     3.476
+    ],
+    [
+     "La culpa lo deshace hasta",
+     4.816
+    ],
+    [
+     "que confiesa",
+     6.107
+    ]
+   ]
+  },
+  {
+   "grafico": "f257_ilich",
+   "a": 7.007,
+   "m": 12.909,
+   "b": 12.909,
+   "subs": [
+    [
+     "La muerte de Iván Ilich",
+     7.007
+    ],
+    [
+     "un juez que hizo todo",
+     8.249
+    ],
+    [
+     "lo que se esperaba de él",
+     9.341
+    ],
+    [
+     "descubre",
+     10.582
+    ],
+    [
+     "al morir",
+     11.079
+    ],
+    [
+     "que no vivió como debía",
+     11.575
+    ]
+   ]
+  },
+  {
+   "grafico": "f257_metamorfosis",
+   "a": 13.022,
+   "m": 18.384,
+   "b": 21.555,
+   "subs": [
+    [
+     "La metamorfosis",
+     13.022
+    ],
+    [
+     "Gregorio despierta convertido",
+     13.866
+    ],
+    [
+     "en insecto",
+     15.356
+    ],
+    [
+     "y lo que le preocupa",
+     15.902
+    ],
+    [
+     "es llegar tarde al trabajo",
+     16.994
+    ],
+    [
+     "Su familia",
+     18.384
+    ],
+    [
+     "que vivía de él",
+     18.98
+    ],
+    [
+     "lo empieza a ver como una carga",
+     19.824
+    ]
+   ]
+  },
+  {
+   "grafico": "f257_siddhartha",
+   "a": 21.668,
+   "m": 24.498,
+   "b": 26.129,
+   "subs": [
+    [
+     "Siddhartha",
+     21.668
+    ],
+    [
+     "buscó la sabiduría con maestros",
+     22.214
+    ],
+    [
+     "y con riquezas",
+     23.704
+    ],
+    [
+     "La encontró escuchando un río",
+     24.498
+    ]
+   ]
+  },
+  {
+   "grafico": "f257_frankenstein",
+   "a": 26.242,
+   "m": 28.278,
+   "b": 30.406,
+   "subs": [
+    [
+     "Frankenstein",
+     26.242
+    ],
+    [
+     "la criatura no nació mala",
+     26.937
+    ],
+    [
+     "La volvió cruel que todos",
+     28.278
+    ],
+    [
+     "la rechazaran",
+     29.569
+    ]
+   ]
+  },
+  {
+   "grafico": "f257_jekyll",
+   "a": 30.519,
+   "m": 33.895,
+   "b": 36.768,
+   "subs": [
+    [
+     "Jekyll y Hyde",
+     30.519
+    ],
+    [
+     "un doctor toma una pócima",
+     31.214
+    ],
+    [
+     "para soltar su lado oscuro",
+     32.505
+    ],
+    [
+     "Cada vez le cuesta más volver",
+     33.895
+    ],
+    [
+     "hasta que Hyde se queda",
+     35.385
+    ]
+   ]
+  }
+ ]
+}

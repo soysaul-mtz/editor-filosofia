@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 41.298,
+ "puntos": [
+  {
+   "grafico": "f022_espontanea",
+   "a": 0.0,
+   "m": 5.316,
+   "b": 7.534,
+   "subs": [
+    [
+     "La generación espontánea",
+     0.0
+    ],
+    [
+     "se creía que los ratones",
+     1.743
+    ],
+    [
+     "nacían solos de trapos",
+     2.926
+    ],
+    [
+     "sucios con trigo",
+     4.12
+    ],
+    [
+     "Pasteur demostró que la vida",
+     5.316
+    ],
+    [
+     "no sale sola",
+     6.532
+    ]
+   ]
+  },
+  {
+   "grafico": "f022_miasmas",
+   "a": 7.647,
+   "m": 13.076,
+   "b": 13.86,
+   "subs": [
+    [
+     "Los miasmas",
+     7.647
+    ],
+    [
+     "se creía que las enfermedades",
+     8.608
+    ],
+    [
+     "venían del mal olor",
+     9.736
+    ],
+    [
+     "de ahí el nombre malaria",
+     10.705
+    ],
+    [
+     "mal aire",
+     12.249
+    ],
+    [
+     "Era un mosquito",
+     13.076
+    ]
+   ]
+  },
+  {
+   "grafico": "f022_flogisto",
+   "a": 13.973,
+   "m": 18.1,
+   "b": 20.244,
+   "subs": [
+    [
+     "El flogisto",
+     13.973
+    ],
+    [
+     "se creía que al arder",
+     14.769
+    ],
+    [
+     "las cosas soltaban una sustancia",
+     15.783
+    ],
+    [
+     "invisible",
+     17.372
+    ],
+    [
+     "Lavoisier pesó un metal",
+     18.1
+    ],
+    [
+     "quemado y pesaba más",
+     19.141
+    ]
+   ]
+  },
+  {
+   "grafico": "f022_frenologia",
+   "a": 20.357,
+   "m": 23.45,
+   "b": 25.796,
+   "subs": [
+    [
+     "La frenología",
+     20.357
+    ],
+    [
+     "leían tu carácter por los bultos",
+     21.249
+    ],
+    [
+     "de tu cráneo",
+     22.707
+    ],
+    [
+     "No tenía ninguna base",
+     23.45
+    ],
+    [
+     "y se usó por décadas",
+     24.369
+    ]
+   ]
+  },
+  {
+   "grafico": "f022_marte",
+   "a": 25.909,
+   "m": 30.42,
+   "b": 32.758,
+   "subs": [
+    [
+     "Los canales de Marte",
+     25.909
+    ],
+    [
+     "un astrónomo vio líneas",
+     26.923
+    ],
+    [
+     "en Marte y otro juró",
+     27.898
+    ],
+    [
+     "que eran canales de marcianos",
+     29.001
+    ],
+    [
+     "Las sondas mostraron",
+     30.42
+    ],
+    [
+     "que no existían",
+     31.559
+    ]
+   ]
+  },
+  {
+   "grafico": "f022_rayosn",
+   "a": 32.871,
+   "m": 38.617,
+   "b": 41.298,
+   "subs": [
+    [
+     "Los rayos N",
+     32.871
+    ],
+    [
+     "en 1903",
+     33.802
+    ],
+    [
+     "un físico francés anunció",
+     34.728
+    ],
+    [
+     "unos rayos nuevos y otros",
+     36.23
+    ],
+    [
+     "juraron verlos",
+     37.654
+    ],
+    [
+     "Le quitaron en secreto",
+     38.617
+    ],
+    [
+     "una pieza clave y los siguió",
+     39.449
+    ],
+    [
+     "viendo",
+     40.873
+    ]
+   ]
+  }
+ ]
+}

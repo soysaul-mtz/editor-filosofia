@@ -1,0 +1,63 @@
+{
+ "titulo": [
+  "Las 6 trampas sociales",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "012 - Las 6 trampas sociales que NO conoces.mp4",
+ "dice": {
+  "Rousseau": "Rusó",
+  "Abilene": "Ábilin",
+  "Braess": "Brés"
+ },
+ "puntos": [
+  {
+   "grafico": "f012_comunes",
+   "nombre": "La tragedia de los comunes",
+   "voz": [
+    "La tragedia de los comunes: el pasto es de todos y cada pastor mete una vaca más.",
+    "A cada uno le conviene, y entre todos se acaban el pasto."
+   ]
+  },
+  {
+   "grafico": "f012_ciervo",
+   "nombre": "La caza del ciervo",
+   "voz": [
+    "La caza del ciervo: juntos cazan un ciervo, pero si uno se va tras una liebre, el ciervo se escapa.",
+    "Lo contó Rousseau."
+   ]
+  },
+  {
+   "grafico": "f012_ultimatum",
+   "nombre": "El juego del ultimátum",
+   "voz": [
+    "El juego del ultimátum: uno reparte 100 pesos y, si el otro no acepta, nadie gana nada.",
+    "Mucha gente rechaza una oferta injusta, aunque pierda."
+   ]
+  },
+  {
+   "grafico": "f012_abilene",
+   "nombre": "La paradoja de Abilene",
+   "voz": [
+    "La paradoja de Abilene: una familia maneja horas hasta un pueblo al que nadie quería ir.",
+    "Cada uno dijo que sí porque creyó que los demás querían."
+   ]
+  },
+  {
+   "grafico": "f012_subasta",
+   "nombre": "La subasta del dólar",
+   "voz": [
+    "La subasta del dólar: se subasta 1 dólar, pero el segundo lugar también paga.",
+    "La gente acaba ofreciendo más de 1 dólar por 1 dólar."
+   ]
+  },
+  {
+   "grafico": "f012_braess",
+   "nombre": "La paradoja de Braess",
+   "voz": [
+    "La paradoja de Braess: abrir una calle nueva puede hacer más lento el tráfico.",
+    "Todos toman el atajo, y todos llegan más tarde."
+   ]
+  }
+ ]
+}

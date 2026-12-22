@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 39.054,
+ "puntos": [
+  {
+   "grafico": "f163_yerkes",
+   "a": 0.0,
+   "m": 4.719,
+   "b": 4.719,
+   "subs": [
+    [
+     "Ley de Yerkes-Dodson",
+     0.0
+    ],
+    [
+     "un poco de presión te hace",
+     1.79
+    ],
+    [
+     "rendir más",
+     2.875
+    ],
+    [
+     "demasiada te bloquea",
+     3.648
+    ]
+   ]
+  },
+  {
+   "grafico": "f163_lindy",
+   "a": 4.832,
+   "m": 9.068,
+   "b": 9.068,
+   "subs": [
+    [
+     "Efecto Lindy",
+     4.832
+    ],
+    [
+     "entre más tiempo lleva",
+     5.755
+    ],
+    [
+     "un libro o una idea existiendo",
+     6.609
+    ],
+    [
+     "más tiempo le queda",
+     8.158
+    ]
+   ]
+  },
+  {
+   "grafico": "f163_campbell",
+   "a": 9.181,
+   "m": 13.817,
+   "b": 17.394,
+   "subs": [
+    [
+     "Ley de Campbell",
+     9.181
+    ],
+    [
+     "cuanto más se usa un número",
+     10.156
+    ],
+    [
+     "para decidir",
+     11.142
+    ],
+    [
+     "más se tuerce ese número",
+     11.892
+    ],
+    [
+     "Si a una escuela solo",
+     13.817
+    ],
+    [
+     "la juzgan por el examen",
+     14.671
+    ],
+    [
+     "solo enseña para el examen",
+     15.834
+    ]
+   ]
+  },
+  {
+   "grafico": "f163_peter",
+   "a": 17.508,
+   "m": 22.07,
+   "b": 22.07,
+   "subs": [
+    [
+     "Principio de Peter",
+     17.508
+    ],
+    [
+     "la gente asciende hasta",
+     18.479
+    ],
+    [
+     "un puesto en el que ya no sabe",
+     19.234
+    ],
+    [
+     "hacer bien su trabajo",
+     20.166
+    ],
+    [
+     "y ahí se queda",
+     21.176
+    ]
+   ]
+  },
+  {
+   "grafico": "f163_sturgeon",
+   "a": 22.183,
+   "m": 25.959,
+   "b": 28.805,
+   "subs": [
+    [
+     "Ley de Sturgeon",
+     22.183
+    ],
+    [
+     "el 90 % de todo es basura",
+     23.68
+    ],
+    [
+     "Juzga cada cosa por el 10",
+     25.959
+    ],
+    [
+     "% que vale la pena",
+     27.444
+    ]
+   ]
+  },
+  {
+   "grafico": "f163_weber",
+   "a": 28.918,
+   "m": 31.906,
+   "b": 34.814,
+   "subs": [
+    [
+     "Ley de Weber",
+     28.918
+    ],
+    [
+     "notas un cambio según",
+     29.927
+    ],
+    [
+     "cuánto ya tenías",
+     30.835
+    ],
+    [
+     "Una vela se nota en un cuarto",
+     31.906
+    ],
+    [
+     "oscuro",
+     33.099
+    ],
+    [
+     "no en uno iluminado",
+     33.669
+    ]
+   ]
+  },
+  {
+   "grafico": "f163_ringelmann",
+   "a": 34.928,
+   "m": 39.054,
+   "b": 39.054,
+   "subs": [
+    [
+     "Efecto Ringelmann",
+     34.928
+    ],
+    [
+     "entre más personas jalan",
+     36.026
+    ],
+    [
+     "una cuerda",
+     37.012
+    ],
+    [
+     "menos fuerza pone cada una",
+     37.553
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "titulo": [
+  "5 trampas de los números",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "024 - 5 trampas de los números que NO conoces.mp4",
+ "dice": {
+  "Benford": "Bénford"
+ },
+ "puntos": [
+  {
+   "grafico": "f024_linda",
+   "nombre": "El problema de Linda",
+   "voz": [
+    "El problema de Linda: crees más probable que una activista sea cajera y feminista que solo cajera.",
+    "Dos cosas juntas nunca son más probables que una."
+   ]
+  },
+  {
+   "grafico": "f024_grandes",
+   "nombre": "Los grandes números",
+   "voz": [
+    "La ley de los grandes números: en 10 volados pueden salir 7 águilas; en 10 mil, casi la mitad.",
+    "Por eso el casino gana a la larga."
+   ]
+  },
+  {
+   "grafico": "f024_tasabase",
+   "nombre": "La tasa base",
+   "voz": [
+    "La tasa base: una prueba que acierta el 99 % te da positivo en algo que tiene 1 de cada mil.",
+    "Lo más probable es que estés sano."
+   ]
+  },
+  {
+   "grafico": "f024_regresion",
+   "nombre": "Regresión a la media",
+   "voz": [
+    "La regresión a la media: tras un día excepcional suele venir uno normal.",
+    "Por eso parece que regañar funciona."
+   ]
+  },
+  {
+   "grafico": "f024_benford",
+   "nombre": "La ley de Benford",
+   "voz": [
+    "La ley de Benford: en muchos datos reales, casi un tercio de los números empieza con 1.",
+    "Así se cachan cuentas inventadas."
+   ]
+  }
+ ]
+}

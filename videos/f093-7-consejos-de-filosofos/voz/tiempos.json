@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 35.808,
+ "puntos": [
+  {
+   "grafico": "f093_confucio",
+   "a": 0.0,
+   "m": 1.931,
+   "b": 3.571,
+   "subs": [
+    [
+     "Confucio",
+     0.0
+    ],
+    [
+     "equivocarte no es el error",
+     0.655
+    ],
+    [
+     "El error es no corregirte",
+     1.931
+    ]
+   ]
+  },
+  {
+   "grafico": "f093_thoreau",
+   "a": 3.684,
+   "m": 7.084,
+   "b": 9.742,
+   "subs": [
+    [
+     "Thoreau",
+     3.684
+    ],
+    [
+     "lo que cuesta una cosa",
+     4.177
+    ],
+    [
+     "es la cantidad de vida",
+     4.878
+    ],
+    [
+     "que das a cambio de ella",
+     5.897
+    ],
+    [
+     "Antes de comprarla",
+     7.084
+    ],
+    [
+     "pregúntate cuántas horas",
+     7.863
+    ],
+    [
+     "de tu vida vale",
+     8.881
+    ]
+   ]
+  },
+  {
+   "grafico": "f093_montaigne",
+   "a": 9.855,
+   "m": 12.61,
+   "b": 15.181,
+   "subs": [
+    [
+     "Montaigne",
+     9.855
+    ],
+    [
+     "quien teme sufrir ya sufre",
+     10.619
+    ],
+    [
+     "de lo que teme",
+     11.987
+    ],
+    [
+     "Así sufres dos veces",
+     12.61
+    ],
+    [
+     "antes y cuando pasa",
+     13.808
+    ]
+   ]
+  },
+  {
+   "grafico": "f093_spinoza",
+   "a": 15.294,
+   "m": 19.553,
+   "b": 20.646,
+   "subs": [
+    [
+     "Spinoza",
+     15.294
+    ],
+    [
+     "le ofrecieron ser profesor",
+     16.01
+    ],
+    [
+     "en una gran universidad",
+     16.875
+    ],
+    [
+     "y dijo que no",
+     17.773
+    ],
+    [
+     "para pensar libre",
+     18.519
+    ],
+    [
+     "Siguió puliendo lentes",
+     19.553
+    ]
+   ]
+  },
+  {
+   "grafico": "f093_gansos",
+   "a": 20.76,
+   "m": 24.729,
+   "b": 26.237,
+   "subs": [
+    [
+     "Kierkegaard",
+     20.76
+    ],
+    [
+     "contaba de unos gansos",
+     21.45
+    ],
+    [
+     "que se juntaban a oír",
+     22.316
+    ],
+    [
+     "lo hermoso que era volar",
+     23.236
+    ],
+    [
+     "Y se iban a su casa caminando",
+     24.729
+    ]
+   ]
+  },
+  {
+   "grafico": "f093_sartre",
+   "a": 26.35,
+   "m": 28.285,
+   "b": 29.922,
+   "subs": [
+    [
+     "Sartre",
+     26.35
+    ],
+    [
+     "estamos condenados a ser libres",
+     26.91
+    ],
+    [
+     "Aun cuando no eliges",
+     28.285
+    ],
+    [
+     "ya elegiste",
+     29.15
+    ]
+   ]
+  },
+  {
+   "grafico": "f093_rumi",
+   "a": 30.035,
+   "m": 32.84,
+   "b": 35.808,
+   "subs": [
+    [
+     "Rumi",
+     30.035
+    ],
+    [
+     "cada día llega un pensamiento",
+     30.393
+    ],
+    [
+     "distinto",
+     31.488
+    ],
+    [
+     "como un huésped",
+     32.135
+    ],
+    [
+     "Una alegría",
+     32.84
+    ],
+    [
+     "una tristeza",
+     33.52
+    ],
+    [
+     "recíbelos a todos",
+     34.585
+    ]
+   ]
+  }
+ ]
+}

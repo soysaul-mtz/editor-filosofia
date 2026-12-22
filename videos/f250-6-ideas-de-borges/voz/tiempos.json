@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 40.649,
+ "puntos": [
+  {
+   "grafico": "f250_funes",
+   "a": 0.0,
+   "m": 3.876,
+   "b": 7.277,
+   "subs": [
+    [
+     "Funes el memorioso",
+     0.0
+    ],
+    [
+     "un joven que recordaba",
+     1.233
+    ],
+    [
+     "todo",
+     2.164
+    ],
+    [
+     "cada hoja de cada árbol",
+     2.558
+    ],
+    [
+     "Por eso no podía pensar",
+     3.876
+    ],
+    [
+     "pensar es olvidar diferencias",
+     5.157
+    ]
+   ]
+  },
+  {
+   "grafico": "f250_babel",
+   "a": 7.391,
+   "m": 10.823,
+   "b": 14.158,
+   "subs": [
+    [
+     "La biblioteca de Babel",
+     7.391
+    ],
+    [
+     "una biblioteca con todos",
+     8.569
+    ],
+    [
+     "los libros posibles",
+     9.632
+    ],
+    [
+     "La respuesta a todo está",
+     10.823
+    ],
+    [
+     "ahí",
+     12.071
+    ],
+    [
+     "perdida entre millones",
+     12.358
+    ],
+    [
+     "sin sentido",
+     13.453
+    ]
+   ]
+  },
+  {
+   "grafico": "f250_aleph",
+   "a": 14.271,
+   "m": 19.587,
+   "b": 19.587,
+   "subs": [
+    [
+     "El Aleph",
+     14.271
+    ],
+    [
+     "un punto",
+     14.815
+    ],
+    [
+     "en el sótano de una casa",
+     15.405
+    ],
+    [
+     "donde se ven todos los lugares",
+     16.839
+    ],
+    [
+     "del mundo a la vez",
+     18.449
+    ]
+   ]
+  },
+  {
+   "grafico": "f250_ruinas",
+   "a": 19.7,
+   "m": 23.422,
+   "b": 26.21,
+   "subs": [
+    [
+     "Las ruinas circulares",
+     19.7
+    ],
+    [
+     "un hombre sueña a otro",
+     21.164
+    ],
+    [
+     "hasta volverlo real",
+     22.15
+    ],
+    [
+     "Al final descubre que él",
+     23.422
+    ],
+    [
+     "también es el sueño de alguien",
+     24.473
+    ]
+   ]
+  },
+  {
+   "grafico": "f250_borgesyyo",
+   "a": 26.323,
+   "m": 29.61,
+   "b": 31.456,
+   "subs": [
+    [
+     "Borges y yo",
+     26.323
+    ],
+    [
+     "el hombre que vive y el escritor",
+     27.059
+    ],
+    [
+     "famoso no son el mismo",
+     28.252
+    ],
+    [
+     "No sé cuál de los dos",
+     29.61
+    ],
+    [
+     "escribe esta página",
+     30.398
+    ]
+   ]
+  },
+  {
+   "grafico": "f250_noche",
+   "a": 31.569,
+   "m": 36.875,
+   "b": 40.649,
+   "subs": [
+    [
+     "Los libros y la noche",
+     31.569
+    ],
+    [
+     "lo nombraron director",
+     32.924
+    ],
+    [
+     "de la Biblioteca Nacional",
+     33.854
+    ],
+    [
+     "cuando ya estaba casi ciego",
+     35.065
+    ],
+    [
+     "Él lo llamó ironía",
+     36.875
+    ],
+    [
+     "le dieron a la vez los libros",
+     38.42
+    ],
+    [
+     "y la noche",
+     39.975
+    ]
+   ]
+  }
+ ]
+}

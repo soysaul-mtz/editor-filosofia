@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 37.494,
+ "puntos": [
+  {
+   "grafico": "f232_ikigai",
+   "a": 0.0,
+   "m": 2.703,
+   "b": 5.258,
+   "subs": [
+    [
+     "Ikigai",
+     0.0
+    ],
+    [
+     "tu razón para levantarte",
+     0.665
+    ],
+    [
+     "cada mañana",
+     1.848
+    ],
+    [
+     "No tiene que ser algo",
+     2.703
+    ],
+    [
+     "grande",
+     3.392
+    ],
+    [
+     "basta con que sea tuyo",
+     3.852
+    ]
+   ]
+  },
+  {
+   "grafico": "f232_wabisabi",
+   "a": 5.371,
+   "m": 8.505,
+   "b": 10.835,
+   "subs": [
+    [
+     "Wabi-sabi",
+     5.371
+    ],
+    [
+     "la belleza de lo imperfecto",
+     6.177
+    ],
+    [
+     "y de lo que envejece",
+     7.481
+    ],
+    [
+     "Una taza gastada tiene",
+     8.505
+    ],
+    [
+     "más historia que una nueva",
+     9.381
+    ]
+   ]
+  },
+  {
+   "grafico": "f232_kintsugi",
+   "a": 10.948,
+   "m": 13.611,
+   "b": 16.422,
+   "subs": [
+    [
+     "Kintsugi",
+     10.948
+    ],
+    [
+     "reparar con oro una pieza rota",
+     11.445
+    ],
+    [
+     "La grieta no se esconde",
+     13.611
+    ],
+    [
+     "se vuelve la parte más valiosa",
+     14.633
+    ]
+   ]
+  },
+  {
+   "grafico": "f232_ichigo",
+   "a": 16.536,
+   "m": 18.584,
+   "b": 21.363,
+   "subs": [
+    [
+     "Ichigo ichie",
+     16.536
+    ],
+    [
+     "una vez",
+     17.421
+    ],
+    [
+     "un encuentro",
+     17.833
+    ],
+    [
+     "Cada momento con alguien",
+     18.584
+    ],
+    [
+     "es único y no se va a repetir",
+     19.548
+    ],
+    [
+     "igual",
+     20.961
+    ]
+   ]
+  },
+  {
+   "grafico": "f232_mononoaware",
+   "a": 21.476,
+   "m": 25.604,
+   "b": 28.008,
+   "subs": [
+    [
+     "Mono no aware",
+     21.476
+    ],
+    [
+     "la ternura por lo que dura",
+     22.658
+    ],
+    [
+     "poco",
+     23.874
+    ],
+    [
+     "como la flor del cerezo",
+     24.307
+    ],
+    [
+     "Es bonita justo porque",
+     25.604
+    ],
+    [
+     "se acaba",
+     27.412
+    ]
+   ]
+  },
+  {
+   "grafico": "f232_tsundoku",
+   "a": 28.121,
+   "m": 30.86,
+   "b": 32.154,
+   "subs": [
+    [
+     "Tsundoku",
+     28.121
+    ],
+    [
+     "comprar libros y dejarlos",
+     28.767
+    ],
+    [
+     "apilados sin leer",
+     29.917
+    ],
+    [
+     "Si te pasa",
+     30.86
+    ],
+    [
+     "ya tiene nombre",
+     31.44
+    ]
+   ]
+  },
+  {
+   "grafico": "f232_komorebi",
+   "a": 32.267,
+   "m": 35.438,
+   "b": 37.494,
+   "subs": [
+    [
+     "Komorebi",
+     32.267
+    ],
+    [
+     "la luz del sol que se cuela",
+     32.952
+    ],
+    [
+     "entre las hojas de los árboles",
+     34.069
+    ],
+    [
+     "Es tan bonita que le dieron",
+     35.438
+    ],
+    [
+     "su propia palabra",
+     36.493
+    ]
+   ]
+  }
+ ]
+}

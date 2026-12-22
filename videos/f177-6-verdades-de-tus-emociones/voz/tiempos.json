@@ -1,0 +1,166 @@
+{
+ "boceto": true,
+ "voz_s": 35.924,
+ "puntos": [
+  {
+   "grafico": "f177_nombre",
+   "a": 0.0,
+   "m": 4.61,
+   "b": 4.61,
+   "subs": [
+    [
+     "Ponerle nombre",
+     0.0
+    ],
+    [
+     "en un escáner",
+     0.794
+    ],
+    [
+     "nombrar la emoción de una cara",
+     1.539
+    ],
+    [
+     "calmó la alarma del cerebro",
+     3.078
+    ]
+   ]
+  },
+  {
+   "grafico": "f177_granular",
+   "a": 4.723,
+   "m": 11.22,
+   "b": 11.22,
+   "subs": [
+    [
+     "Granularidad emocional",
+     4.723
+    ],
+    [
+     "quien distingue frustrado",
+     5.915
+    ],
+    [
+     "decepcionado y cansado",
+     7.256
+    ],
+    [
+     "maneja mejor lo que siente",
+     8.398
+    ],
+    [
+     "que quien dice «estoy mal»",
+     9.738
+    ]
+   ]
+  },
+  {
+   "grafico": "f177_tercera",
+   "a": 11.334,
+   "m": 16.788,
+   "b": 16.788,
+   "subs": [
+    [
+     "Háblate por tu nombre",
+     11.334
+    ],
+    [
+     "antes de un discurso",
+     12.476
+    ],
+    [
+     "quienes se hablaban por su nombre",
+     13.568
+    ],
+    [
+     "se pusieron menos nerviosos",
+     15.256
+    ]
+   ]
+  },
+  {
+   "grafico": "f177_desahogo",
+   "a": 16.901,
+   "m": 22.115,
+   "b": 23.448,
+   "subs": [
+    [
+     "El mito del desahogo",
+     16.901
+    ],
+    [
+     "quienes golpearon un saco",
+     17.994
+    ],
+    [
+     "de box pensando en quien",
+     19.285
+    ],
+    [
+     "los hizo enojar no se calmaron",
+     20.526
+    ],
+    [
+     "Terminaron más enojados",
+     22.115
+    ]
+   ]
+  },
+  {
+   "grafico": "f177_karaoke",
+   "a": 23.561,
+   "m": 29.562,
+   "b": 29.562,
+   "subs": [
+    [
+     "Nervios o emoción",
+     23.561
+    ],
+    [
+     "antes de cantar karaoke",
+     24.504
+    ],
+    [
+     "decir «estoy emocionado»",
+     25.746
+    ],
+    [
+     "en vez de «estoy nervioso»",
+     26.987
+    ],
+    [
+     "los hizo cantar mejor",
+     28.328
+    ]
+   ]
+  },
+  {
+   "grafico": "f177_contagio",
+   "a": 29.675,
+   "m": 35.924,
+   "b": 35.924,
+   "subs": [
+    [
+     "Las emociones se contagian",
+     29.675
+    ],
+    [
+     "Facebook mostró menos",
+     31.015
+    ],
+    [
+     "publicaciones alegres",
+     32.108
+    ],
+    [
+     "a casi 700 mil usuarios",
+     33.2
+    ],
+    [
+     "y escribieron más negativo",
+     34.441
+    ]
+   ]
+  }
+ ]
+}

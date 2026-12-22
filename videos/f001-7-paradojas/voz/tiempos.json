@@ -1,0 +1,218 @@
+{
+ "boceto": false,
+ "voz_s": 41.358,
+ "puntos": [
+  {
+   "grafico": "p_teseo",
+   "a": 0.0,
+   "m": 4.774,
+   "b": 7.847,
+   "subs": [
+    [
+     "El barco de Teseo",
+     0.0
+    ],
+    [
+     "si cambias cada tabla",
+     1.269
+    ],
+    [
+     "de un barco",
+     2.145
+    ],
+    [
+     "una por una",
+     2.755
+    ],
+    [
+     "¿sigue siendo el mismo barco?",
+     3.37
+    ],
+    [
+     "Tú tampoco eres el de hace",
+     4.774
+    ],
+    [
+     "diez años",
+     5.891
+    ],
+    [
+     "y aun así dices yo",
+     6.553
+    ]
+   ]
+  },
+  {
+   "grafico": "p_tolerancia",
+   "a": 7.96,
+   "m": 13.186,
+   "b": 13.186,
+   "subs": [
+    [
+     "Paradoja de la tolerancia",
+     7.96
+    ],
+    [
+     "si toleras todo",
+     9.23
+    ],
+    [
+     "incluso al intolerante",
+     10.03
+    ],
+    [
+     "la tolerancia termina",
+     11.172
+    ],
+    [
+     "destruida",
+     12.498
+    ]
+   ]
+  },
+  {
+   "grafico": "p_socrates",
+   "a": 13.3,
+   "m": 16.057,
+   "b": 18.984,
+   "subs": [
+    [
+     "Paradoja socrática",
+     13.3
+    ],
+    [
+     "solo sé que no sé nada",
+     14.577
+    ],
+    [
+     "Cuanto más aprendes",
+     16.057
+    ],
+    [
+     "más grande ves lo que te falta",
+     17.118
+    ]
+   ]
+  },
+  {
+   "grafico": "p_hedonismo",
+   "a": 19.098,
+   "m": 23.079,
+   "b": 23.079,
+   "subs": [
+    [
+     "Paradoja del hedonismo",
+     19.098
+    ],
+    [
+     "cuanto más persigues",
+     20.351
+    ],
+    [
+     "el placer",
+     21.359
+    ],
+    [
+     "menos lo encuentras",
+     22.012
+    ]
+   ]
+  },
+  {
+   "grafico": "p_buridan",
+   "a": 23.192,
+   "m": 28.667,
+   "b": 28.667,
+   "subs": [
+    [
+     "El asno de Buridán",
+     23.192
+    ],
+    [
+     "un burro entre dos montones",
+     24.466
+    ],
+    [
+     "de heno iguales se muere",
+     25.67
+    ],
+    [
+     "de hambre por no saber",
+     26.875
+    ],
+    [
+     "cuál elegir",
+     27.875
+    ]
+   ]
+  },
+  {
+   "grafico": "p_aquiles",
+   "a": 28.78,
+   "m": 35.374,
+   "b": 35.374,
+   "subs": [
+    [
+     "Aquiles y la tortuga",
+     28.78
+    ],
+    [
+     "Aquiles nunca alcanza",
+     30.058
+    ],
+    [
+     "a la tortuga",
+     31.033
+    ],
+    [
+     "porque primero tiene",
+     31.679
+    ],
+    [
+     "que llegar a donde ella",
+     32.358
+    ],
+    [
+     "estaba",
+     33.158
+    ],
+    [
+     "y ella ya avanzó",
+     33.689
+    ]
+   ]
+  },
+  {
+   "grafico": "p_mentiroso",
+   "a": 35.488,
+   "m": 38.022,
+   "b": 41.358,
+   "subs": [
+    [
+     "Paradoja del mentiroso",
+     35.488
+    ],
+    [
+     "esta frase es falsa",
+     36.716
+    ],
+    [
+     "Si es verdad",
+     38.022
+    ],
+    [
+     "es mentira",
+     38.761
+    ],
+    [
+     "y si es mentira",
+     39.602
+    ],
+    [
+     "es verdad",
+     40.57
+    ]
+   ]
+  }
+ ]
+}

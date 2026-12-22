@@ -1,0 +1,75 @@
+{
+ "titulo": [
+  "6 frases de filósofos",
+  "que te dejan pensando"
+ ],
+ "referencia": "",
+ "archivo": "235 - 6 frases de filósofos que te dejan pensando.mp4",
+ "autor_al_final": true,
+ "dice": {
+  "Rousseau": "Rusó",
+  "Kierkegaard": "Kírkegor",
+  "Freud": "Froid"
+ },
+ "puntos": [
+  {
+   "grafico": "f235_socrates",
+   "nombre": "Sócrates",
+   "voz": [
+    "Una vida sin examen no merece ser vivida.",
+    "Sócrates.",
+    "Pregúntate de vez en cuando por qué vives como vives."
+   ],
+   "pausa_m": 0.2
+  },
+  {
+   "grafico": "f235_rousseau",
+   "nombre": "Rousseau",
+   "voz": [
+    "El hombre nace libre, y en todas partes está encadenado.",
+    "Rousseau.",
+    "Las cadenas no vienen de nacimiento: te las pone la sociedad."
+   ],
+   "pausa_m": 0.2
+  },
+  {
+   "grafico": "f235_pascal",
+   "nombre": "Pascal",
+   "voz": [
+    "El corazón tiene razones que la razón no conoce.",
+    "Pascal.",
+    "Hay cosas que sabes sin poder explicarlas."
+   ],
+   "pausa_m": 0.2
+  },
+  {
+   "grafico": "f235_kierkegaard",
+   "nombre": "Kierkegaard",
+   "voz": [
+    "La vida solo se entiende mirando hacia atrás, pero hay que vivirla hacia adelante.",
+    "Kierkegaard.",
+    "No esperes a entenderla para vivirla."
+   ],
+   "pausa_m": 0.2
+  },
+  {
+   "grafico": "f235_freud",
+   "nombre": "Freud",
+   "voz": [
+    "El yo no es dueño en su propia casa.",
+    "Freud.",
+    "Mucho de lo que haces lo decide tu inconsciente."
+   ],
+   "pausa_m": 0.2
+  },
+  {
+   "grafico": "f235_kant",
+   "nombre": "Kant",
+   "voz": [
+    "Dos cosas me llenan de asombro: el cielo estrellado sobre mí y la ley moral dentro de mí.",
+    "Kant."
+   ],
+   "pausa_m": 0.2
+  }
+ ]
+}

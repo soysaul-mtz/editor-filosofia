@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 tácticas de manipulación", "que NO conoces"],
+ "referencia": "",
+ "archivo": "169 - 7 tácticas de manipulación que NO conoces.mp4",
+ "dice": {"DARVO": "Dárvo"},
+ "puntos": [
+  {"grafico": "f169_luzdegas", "nombre": "Luz de gas", "voz": ["Luz de gas: te hace dudar de lo que viste y oíste, hasta que crees que el loco eres tú."]},
+  {"grafico": "f169_bombardeo", "nombre": "Bombardeo de amor", "voz": ["Bombardeo de amor: regalos, halagos y atención de más al principio, para que después te cueste alejarte."]},
+  {"grafico": "f169_portazo", "nombre": "Portazo en la cara", "voz": ["Portazo en la cara: te pide algo enorme, le dices que no, y lo que pide después ya te parece poco.", "Eso era lo que quería desde el principio."]},
+  {"grafico": "f169_chantaje", "nombre": "Chantaje emocional", "voz": ["Chantaje emocional: usa el miedo, la obligación y la culpa para que hagas lo que quiere."]},
+  {"grafico": "f169_triangulo", "nombre": "Triangulación", "voz": ["Triangulación: mete a una tercera persona en medio para darte celos y que compitas por su atención."]},
+  {"grafico": "f169_hielo", "nombre": "Ley del hielo", "voz": ["Ley del hielo: deja de hablarte para castigarte, hasta que pides perdón sin saber por qué."]},
+  {"grafico": "f169_darvo", "nombre": "DARVO", "voz": ["DARVO: niega, ataca y se hace la víctima.", "De pronto, el que pide disculpas eres tú."]}
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 37.518,
+ "puntos": [
+  {
+   "grafico": "f238_nada",
+   "a": 0.0,
+   "m": 2.916,
+   "b": 5.659,
+   "subs": [
+    [
+     "¿Por qué existe algo",
+     0.0
+    ],
+    [
+     "en lugar de nada? Se lo preguntó",
+     0.865
+    ],
+    [
+     "Leibniz",
+     2.326
+    ],
+    [
+     "Siglos después",
+     2.916
+    ],
+    [
+     "nadie la ha podido responder",
+     3.841
+    ]
+   ]
+  },
+  {
+   "grafico": "f238_rojo",
+   "a": 5.772,
+   "m": 8.851,
+   "b": 12.009,
+   "subs": [
+    [
+     "¿El rojo que tú ves es el mismo",
+     5.772
+    ],
+    [
+     "que veo yo? Se lo preguntó Locke",
+     7.108
+    ],
+    [
+     "Los dos le decimos rojo",
+     8.851
+    ],
+    [
+     "pero nadie puede ver",
+     10.207
+    ],
+    [
+     "por los ojos del otro",
+     10.951
+    ]
+   ]
+  },
+  {
+   "grafico": "f238_rio",
+   "a": 12.122,
+   "m": 15.137,
+   "b": 17.075,
+   "subs": [
+    [
+     "¿Te puedes bañar dos",
+     12.122
+    ],
+    [
+     "veces en el mismo río?",
+     12.82
+    ],
+    [
+     "Heráclito decía que no",
+     13.958
+    ],
+    [
+     "Ni el río ni tú son los mismos",
+     15.137
+    ]
+   ]
+  },
+  {
+   "grafico": "f238_ciego",
+   "a": 17.188,
+   "m": 22.58,
+   "b": 25.843,
+   "subs": [
+    [
+     "El ciego de Molyneux",
+     17.188
+    ],
+    [
+     "si un ciego de nacimiento",
+     18.702
+    ],
+    [
+     "recupera la vista",
+     19.643
+    ],
+    [
+     "¿distinguiría una esfera",
+     20.394
+    ],
+    [
+     "de un cubo sin tocarlos?",
+     21.341
+    ],
+    [
+     "En 2011 lo probaron con niños",
+     22.58
+    ],
+    [
+     "operados",
+     24.123
+    ],
+    [
+     "al principio, no",
+     24.623
+    ]
+   ]
+  },
+  {
+   "grafico": "f238_arbol",
+   "a": 25.956,
+   "m": 28.49,
+   "b": 32.13,
+   "subs": [
+    [
+     "Si un árbol cae en el bosque",
+     25.956
+    ],
+    [
+     "y nadie lo oye",
+     27.029
+    ],
+    [
+     "¿hace ruido?",
+     27.767
+    ],
+    [
+     "Nace de una idea de Berkeley",
+     28.49
+    ],
+    [
+     "ser es ser percibido",
+     30.329
+    ]
+   ]
+  },
+  {
+   "grafico": "f238_tiempo",
+   "a": 32.243,
+   "m": 35.67,
+   "b": 37.518,
+   "subs": [
+    [
+     "¿Qué es el tiempo? San",
+     32.243
+    ],
+    [
+     "Agustín escribió",
+     33.209
+    ],
+    [
+     "si nadie me lo pregunta, lo sé",
+     34.193
+    ],
+    [
+     "Si quiero explicarlo",
+     35.67
+    ],
+    [
+     "ya no lo sé",
+     36.853
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 37.174,
+ "puntos": [
+  {
+   "grafico": "f099_payaso",
+   "a": 0.0,
+   "m": 5.606,
+   "b": 8.024,
+   "subs": [
+    [
+     "El payaso y el incendio",
+     0.0
+    ],
+    [
+     "un payaso avisó que el teatro",
+     1.387
+    ],
+    [
+     "se quemaba",
+     2.679
+    ],
+    [
+     "y el público aplaudió",
+     3.241
+    ],
+    [
+     "creyendo que era broma",
+     4.248
+    ],
+    [
+     "Así acabará el mundo",
+     5.606
+    ],
+    [
+     "entre aplausos",
+     6.906
+    ]
+   ]
+  },
+  {
+   "grafico": "f099_arrepentir",
+   "a": 8.137,
+   "m": 12.256,
+   "b": 13.552,
+   "subs": [
+    [
+     "Te vas a arrepentir",
+     8.137
+    ],
+    [
+     "cásate y te arrepentirás",
+     9.085
+    ],
+    [
+     "no te cases y también",
+     10.389
+    ],
+    [
+     "te arrepentirás",
+     11.429
+    ],
+    [
+     "Elegir siempre cuesta algo",
+     12.256
+    ]
+   ]
+  },
+  {
+   "grafico": "f099_multitud",
+   "a": 13.666,
+   "m": 17.035,
+   "b": 18.643,
+   "subs": [
+    [
+     "La multitud es la mentira",
+     13.666
+    ],
+    [
+     "en grupo",
+     15.04
+    ],
+    [
+     "nadie se siente responsable",
+     15.478
+    ],
+    [
+     "de nada",
+     16.65
+    ],
+    [
+     "Solo a solas respondes por ti",
+     17.035
+    ]
+   ]
+  },
+  {
+   "grafico": "f099_lirio",
+   "a": 18.756,
+   "m": 22.863,
+   "b": 25.652,
+   "subs": [
+    [
+     "El lirio preocupado",
+     18.756
+    ],
+    [
+     "un pajarito le contó",
+     20.173
+    ],
+    [
+     "a un lirio que había",
+     20.928
+    ],
+    [
+     "otros más bonitos",
+     21.717
+    ],
+    [
+     "Se angustió",
+     22.863
+    ],
+    [
+     "pidió que lo cambiaran",
+     23.487
+    ],
+    [
+     "de lugar y se marchitó",
+     24.21
+    ]
+   ]
+  },
+  {
+   "grafico": "f099_desesperacion",
+   "a": 25.765,
+   "m": 28.652,
+   "b": 31.208,
+   "subs": [
+    [
+     "La enfermedad mortal",
+     25.765
+    ],
+    [
+     "así llamó Kierkegaard",
+     26.685
+    ],
+    [
+     "a la desesperación",
+     27.648
+    ],
+    [
+     "Y una de sus caras es no querer",
+     28.652
+    ],
+    [
+     "ser tú mismo",
+     30.141
+    ]
+   ]
+  },
+  {
+   "grafico": "f099_caminar",
+   "a": 31.321,
+   "m": 35.414,
+   "b": 37.174,
+   "subs": [
+    [
+     "No dejes de caminar",
+     31.321
+    ],
+    [
+     "le escribió a su sobrina",
+     32.453
+    ],
+    [
+     "que nunca perdiera las ganas",
+     33.383
+    ],
+    [
+     "de caminar",
+     34.818
+    ],
+    [
+     "Así llegó a sus mejores ideas",
+     35.414
+    ]
+   ]
+  }
+ ]
+}

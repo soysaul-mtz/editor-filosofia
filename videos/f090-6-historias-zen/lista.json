@@ -1,0 +1,65 @@
+{
+ "titulo": [
+  "6 historias zen",
+  "que te cambian la mente"
+ ],
+ "referencia": "",
+ "archivo": "090 - 6 historias zen que te cambian la mente.mp4",
+ "dice": {
+  "Hakuin": "Jákuin",
+  "Joshu": "Yóshu",
+  "Ryokan": "Riókan",
+  "Huineng": "Juinéng"
+ },
+ "puntos": [
+  {
+   "grafico": "f090_mano",
+   "nombre": "El sonido de una mano",
+   "voz": [
+    "El sonido de una mano: el maestro Hakuin preguntaba: dos manos aplauden; ¿cómo suena una sola?",
+    "No se responde pensando."
+   ]
+  },
+  {
+   "grafico": "f090_puertas",
+   "nombre": "Cielo e infierno",
+   "voz": [
+    "Cielo e infierno: un samurái preguntó qué eran. El maestro lo insultó y el samurái sacó la espada: «eso es el infierno».",
+    "La guardó: «eso es el cielo»."
+   ]
+  },
+  {
+   "grafico": "f090_cargar",
+   "nombre": "Todavía la cargas",
+   "voz": [
+    "Todavía la cargas: un monje cargó a una mujer para cruzar el lodo. Horas después, el otro se lo reclamó.",
+    "«Yo la dejé allá; tú todavía la cargas»."
+   ]
+  },
+  {
+   "grafico": "f090_tazon",
+   "nombre": "Lava tu tazón",
+   "voz": [
+    "Lava tu tazón: un monje le pidió a Joshu que le enseñara. «¿Ya comiste?».",
+    "«Sí». «Entonces lava tu tazón»."
+   ]
+  },
+  {
+   "grafico": "f090_luna",
+   "nombre": "La luna de Ryokan",
+   "voz": [
+    "La luna de Ryokan: un ladrón no encontró nada en su choza, y Ryokan le regaló su ropa.",
+    "«Ojalá pudiera darle esta luna»."
+   ]
+  },
+  {
+   "grafico": "f090_bandera",
+   "nombre": "La bandera y el viento",
+   "voz": [
+    "La bandera y el viento: dos monjes discutían qué se movía.",
+    "Huineng: «ni la bandera ni el viento: se mueve su mente»."
+   ]
+  }
+ ],
+ "tempo": 1.1
+}

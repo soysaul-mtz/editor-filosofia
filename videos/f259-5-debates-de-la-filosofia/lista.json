@@ -1,0 +1,57 @@
+{
+ "titulo": [
+  "5 debates que dividieron",
+  "a la filosofía"
+ ],
+ "referencia": "",
+ "archivo": "259 - 5 debates que dividieron a la filosofía.mp4",
+ "dice": {
+  "Hobbes": "Jobs",
+  "Locke": "Lok",
+  "Wittgenstein": "Vítguenshtain",
+  "Leibniz": "Láibnits",
+  "Rousseau": "Rusó"
+ },
+ "puntos": [
+  {
+   "grafico": "f259_atenas",
+   "nombre": "Platón contra Aristóteles",
+   "voz": [
+    "Platón contra Aristóteles: para uno, la verdad está en un mundo de ideas; para el otro, en las cosas que tocas.",
+    "Rafael los pintó así: uno señala al cielo y el otro a la tierra."
+   ]
+  },
+  {
+   "grafico": "f259_medida",
+   "nombre": "Protágoras contra Sócrates",
+   "voz": [
+    "Protágoras contra Sócrates: «el hombre es la medida de todas las cosas».",
+    "Sócrates preguntó: ¿y por qué no un cerdo?"
+   ]
+  },
+  {
+   "grafico": "f259_lobo",
+   "nombre": "Hobbes contra Rousseau",
+   "voz": [
+    "Hobbes contra Rousseau: para Hobbes, sin leyes seríamos lobos unos de otros.",
+    "Para Rousseau, nacemos buenos y la sociedad nos echa a perder."
+   ]
+  },
+  {
+   "grafico": "f259_sentidos",
+   "nombre": "Sentidos contra razón",
+   "voz": [
+    "Sentidos contra razón: Locke decía que nada hay en la mente que no haya pasado por los sentidos.",
+    "Leibniz respondió: «excepto la mente misma»."
+   ]
+  },
+  {
+   "grafico": "f259_atizador",
+   "nombre": "El atizador",
+   "voz": [
+    "El atizador: en 1946, Wittgenstein discutió con Popper agitando un atizador de chimenea.",
+    "La pelea duró diez minutos, y todavía se discute qué pasó."
+   ]
+  }
+ ]
+}

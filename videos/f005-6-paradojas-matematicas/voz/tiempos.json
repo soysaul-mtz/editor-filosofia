@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 40.496,
+ "puntos": [
+  {
+   "grafico": "f005_monty",
+   "a": 0.0,
+   "m": 6.279,
+   "b": 8.487,
+   "subs": [
+    [
+     "El problema de Monty",
+     0.0
+    ],
+    [
+     "Hall",
+     1.292
+    ],
+    [
+     "eliges una de tres puertas",
+     1.798
+    ],
+    [
+     "te abren otra que está",
+     3.581
+    ],
+    [
+     "vacía y te dejan cambiar",
+     4.578
+    ],
+    [
+     "Si cambias",
+     6.279
+    ],
+    [
+     "ganas dos de cada tres veces",
+     6.859
+    ]
+   ]
+  },
+  {
+   "grafico": "f005_cumple",
+   "a": 8.6,
+   "m": 14.599,
+   "b": 14.599,
+   "subs": [
+    [
+     "La paradoja del cumpleaños",
+     8.6
+    ],
+    [
+     "con solo 23 personas",
+     9.821
+    ],
+    [
+     "en un cuarto",
+     11.135
+    ],
+    [
+     "es más probable que dos",
+     11.755
+    ],
+    [
+     "cumplan años el mismo",
+     12.916
+    ],
+    [
+     "día que no",
+     14.066
+    ]
+   ]
+  },
+  {
+   "grafico": "f005_hilbert",
+   "a": 14.713,
+   "m": 19.555,
+   "b": 21.631,
+   "subs": [
+    [
+     "El hotel de Hilbert",
+     14.713
+    ],
+    [
+     "un hotel con cuartos",
+     15.992
+    ],
+    [
+     "infinitos está lleno",
+     16.813
+    ],
+    [
+     "y aun así cabe uno más",
+     18.196
+    ],
+    [
+     "Cada huésped se pasa",
+     19.555
+    ],
+    [
+     "al cuarto de al lado",
+     20.528
+    ]
+   ]
+  },
+  {
+   "grafico": "f005_monton",
+   "a": 21.744,
+   "m": 26.439,
+   "b": 28.274,
+   "subs": [
+    [
+     "La paradoja del montón",
+     21.744
+    ],
+    [
+     "un grano de arena no es un montón",
+     23.05
+    ],
+    [
+     "y agregar un grano no cambia eso",
+     24.782
+    ],
+    [
+     "¿Entonces cuándo se vuelve montón?",
+     26.439
+    ]
+   ]
+  },
+  {
+   "grafico": "f005_barbero",
+   "a": 28.387,
+   "m": 32.704,
+   "b": 34.217,
+   "subs": [
+    [
+     "La paradoja del barbero",
+     28.387
+    ],
+    [
+     "el barbero afeita a todos",
+     29.555
+    ],
+    [
+     "los que no se afeitan solos",
+     31.111
+    ],
+    [
+     "¿Quién afeita al barbero?",
+     32.704
+    ]
+   ]
+  },
+  {
+   "grafico": "f005_amistad",
+   "a": 34.331,
+   "m": 37.563,
+   "b": 40.496,
+   "subs": [
+    [
+     "La paradoja de la amistad",
+     34.331
+    ],
+    [
+     "en promedio",
+     35.571
+    ],
+    [
+     "tus amigos tienen más amigos",
+     36.03
+    ],
+    [
+     "que tú",
+     37.225
+    ],
+    [
+     "La gente con muchos amigos",
+     37.563
+    ],
+    [
+     "aparece en más listas",
+     38.647
+    ],
+    [
+     "también en la tuya",
+     39.636
+    ]
+   ]
+  }
+ ]
+}

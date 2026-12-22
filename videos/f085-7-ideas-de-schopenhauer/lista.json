@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 ideas de Schopenhauer", "que NO conoces"],
+ "referencia": "",
+ "archivo": "085 - 7 ideas de Schopenhauer que NO conoces.mp4",
+ "dice": {"Schopenhauer": "Shópenjauer"},
+ "puntos": [
+  {"grafico": "f085_erizo", "nombre": "El dilema del erizo", "voz": ["El dilema del erizo: en invierno se juntan para no tener frío, pero se pinchan.", "Así somos: buscamos la distancia justa."]},
+  {"grafico": "f085_pendulo", "nombre": "El péndulo", "voz": ["El péndulo: la vida va y viene entre el dolor de desear y el aburrimiento de tener."]},
+  {"grafico": "f085_falta", "nombre": "Lo que te falta", "voz": ["Lo que te falta: casi nunca pensamos en lo que tenemos, sino siempre en lo que nos falta."]},
+  {"grafico": "f085_leer", "nombre": "Leer es pensar con otro", "voz": ["Leer es pensar con otro: cuando lees, otro piensa por ti.", "Por eso, además de leer, piensa por tu cuenta."]},
+  {"grafico": "f085_genio", "nombre": "Talento y genio", "voz": ["Talento y genio: el talento le pega a un blanco que nadie alcanza; el genio, a uno que nadie ve."]},
+  {"grafico": "f085_vision", "nombre": "Tu campo de visión", "voz": ["Tu campo de visión: cada quien confunde los límites de lo que ve con los límites del mundo."]},
+  {"grafico": "f085_salud", "nombre": "La salud", "voz": ["La salud: Schopenhauer calculaba que nueve décimas partes de tu felicidad dependen de ella.", "Sin salud, lo demás se disfruta poco."]}
+ ]
+}

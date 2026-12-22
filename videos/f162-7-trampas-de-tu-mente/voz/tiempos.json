@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 36.857,
+ "puntos": [
+  {
+   "grafico": "f162_perdida",
+   "a": 0.0,
+   "m": 4.265,
+   "b": 4.265,
+   "subs": [
+    [
+     "Aversión a la pérdida",
+     0.0
+    ],
+    [
+     "perder 100 pesos te duele",
+     1.344
+    ],
+    [
+     "más de lo que te alegra",
+     2.461
+    ],
+    [
+     "ganar 100",
+     3.348
+    ]
+   ]
+  },
+  {
+   "grafico": "f162_disponibilidad",
+   "a": 4.378,
+   "m": 8.387,
+   "b": 10.12,
+   "subs": [
+    [
+     "Sesgo de disponibilidad",
+     4.378
+    ],
+    [
+     "crees que algo es más común",
+     5.702
+    ],
+    [
+     "solo porque lo recuerdas fácil",
+     6.879
+    ],
+    [
+     "Por eso el avión asusta",
+     8.387
+    ],
+    [
+     "más que el coche",
+     9.285
+    ]
+   ]
+  },
+  {
+   "grafico": "f162_ikea",
+   "a": 10.233,
+   "m": 15.13,
+   "b": 15.13,
+   "subs": [
+    [
+     "Efecto IKEA",
+     10.233
+    ],
+    [
+     "valoras más lo que armaste",
+     11.276
+    ],
+    [
+     "con tus propias manos",
+     12.548
+    ],
+    [
+     "aunque haya quedado chueco",
+     13.736
+    ]
+   ]
+  },
+  {
+   "grafico": "f162_encuadre",
+   "a": 15.244,
+   "m": 21.877,
+   "b": 21.877,
+   "subs": [
+    [
+     "Efecto de encuadre",
+     15.244
+    ],
+    [
+     "«sobrevive el 90 %» y «muere",
+     16.698
+    ],
+    [
+     "el 10 %» dicen lo mismo",
+     18.791
+    ],
+    [
+     "pero no decides igual",
+     20.437
+    ]
+   ]
+  },
+  {
+   "grafico": "f162_statuquo",
+   "a": 21.99,
+   "m": 25.94,
+   "b": 25.94,
+   "subs": [
+    [
+     "Sesgo del statu quo",
+     21.99
+    ],
+    [
+     "prefieres que todo siga",
+     22.993
+    ],
+    [
+     "igual",
+     23.952
+    ],
+    [
+     "aunque cambiar te convenga",
+     24.39
+    ]
+   ]
+  },
+  {
+   "grafico": "f162_puntociego",
+   "a": 26.054,
+   "m": 30.119,
+   "b": 30.119,
+   "subs": [
+    [
+     "Punto ciego del sesgo",
+     26.054
+    ],
+    [
+     "ves clarísimos los sesgos",
+     27.352
+    ],
+    [
+     "de los demás",
+     28.644
+    ],
+    [
+     "pero no los tuyos",
+     29.239
+    ]
+   ]
+  },
+  {
+   "grafico": "f162_control",
+   "a": 30.232,
+   "m": 33.944,
+   "b": 36.857,
+   "subs": [
+    [
+     "Ilusión de control",
+     30.232
+    ],
+    [
+     "crees que puedes influir",
+     31.631
+    ],
+    [
+     "en lo que es puro azar",
+     32.627
+    ],
+    [
+     "Por eso tiras los dados",
+     33.944
+    ],
+    [
+     "más fuerte cuando quieres",
+     34.873
+    ],
+    [
+     "un número alto",
+     36.088
+    ]
+   ]
+  }
+ ]
+}

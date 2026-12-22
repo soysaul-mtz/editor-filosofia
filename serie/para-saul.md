@@ -1,0 +1,30 @@
+# Pendientes para Saúl (cosas que conviene que escuche o decida)
+- 153 falacias: escuchar «Post hoc» (Whisper lo oyó «Post-Yoke») y los latinismos (Ad hominem, Ad populum, Tu quoque).
+- 155 efectos: escuchar Zeigarnik, Barnum, Franklin.
+- 156 Sun Tzu: son paráfrasis fieles del libro, no citas textuales; «Que nadie vea todo lo que tienes» es frase nuestra, no de Sun Tzu.
+- 079 Nietzsche: escuchar «Camello» (Whisper lo oyó «Camillo»).
+- 078 estoicos: escuchar «Premeditatio malorum» y «Epicteto».
+- 232 palabras japonesas: escuchar Kintsugi, Mono no aware, Tsundoku, Komorebi.
+- 233 Aristóteles: escuchar Ethos/pathos. «Una golondrina no hace verano» se dice como refrán que viene de él (él dijo «primavera»).
+- 234 Jung y 235 frases: escuchar Rousseau y Kierkegaard.
+- 085 Schopenhauer: escuchar el nombre (Whisper oyó «Chopin Jaguar») y el punto de talento y genio («le pega a un blanco»).
+- 084 Diógenes: escuchar «bípedo».
+- 007/008: escuchar Nagel, Parfit, Newcomb y Russell (no se oyeron claros en la revisión).
+- 157 psicología: escuchar Asch, Harlow, Milgram. 160 Musashi: escuchar «Musashi» (dura 27 s, es corto).
+- 236 palabras alemanas: escuchar TODAS (Whisper entendió solo 88 %). 237 Frankl/Auschwitz, 238 Leibniz/Molyneux/Berkeley, 239 Fromm.
+- 011/012/013: escuchar Abilene, Braess, Thomson, Hume (Whisper no los entendió).
+- 161/162/163: escuchar «Francotirador de Texas», «statu quo», Yerkes-Dodson, Sturgeon, Ringelmann.
+- 241 nórdicas: escuchar Hygge, Friluftsliv, Döstädning. 243: escuchar Hume (se oye «Guillaume»), Montaigne, Wittgenstein.
+- 088 Lao Tse: escuchar «Lao Tse» (se oye «la Oze») y «Tao Te King». (Se quitó «wu wei» porque sonaba a «¡Oh, wey!»).
+- 015/017/018: escuchar «paradoja del ahorro», Müller-Lyer, McGurk, Semmelweis, Wegener, Shechtman.
+- 165/166/167: escuchar Chesterton, Cacioppo, Harvard, «hedónica».
+- 247 filósofas: escuchar Hipatia, Christine de Pizan, Wollstonecraft, Simone Weil, Iris Murdoch y «defender a las mujeres». 245: escuchar scholé y «des-astro».
+- 019/021/022: escuchar «Los rayos X», Röntgen, Easterlin, Veblen, Diderot, «rayos N», Lavoisier.
+- 090 zen: escuchar «Lava tu tazón», Hakuin, Joshu, Ryokan, Huineng. 091: Angulimala. 092: bushidō.
+- 169/170/172: escuchar DARVO, Mehrabian, Duchenne, «7-38-55», Simónides, Quintiliano.
+- 249 Latinoamérica: escuchar Nezahualcóyotl, Texcoco, Vasconcelos. 251: Jeremy Bentham. 250: Aleph.
+- 097: escuchar Zhuangzi, Zenón, Montaigne/La Boétie y que «Porque era él; porque era yo» no suene a pregunta. 096: Nasrudín.
+- 025 tecnología: escuchar «Bentham imaginó», Collingridge, Turing. 023: Stratton. 026: Kekulé, Eratóstenes.
+- 173: escuchar Ebbinghaus y «Dormir para recordar». 174: Bowlby, Gottman. 175: «Plan si-entonces».
+- 255 aztecas: escuchar «Tlamatini» (se puede perder la Tl). 254: Thoreau, Ortega y Gasset. 252: Voltaire, Evelyn Hall, Megginson. 253: Chéjov, Wittgenstein.
+- 098: escuchar «Conatus» (se oyó «Con Atus») y «lo vence algo que amas más». 099: «Kierkegaard», «Cásate / no te cases». 100: «a quien es sereno» (se oyó «a quienes seré no»). 101: Aristipo.

@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 37.933,
+ "puntos": [
+  {
+   "grafico": "f018_aristarco",
+   "a": 0.0,
+   "m": 4.857,
+   "b": 5.859,
+   "subs": [
+    [
+     "Aristarco de Samos",
+     0.0
+    ],
+    [
+     "dijo que la Tierra gira",
+     0.895
+    ],
+    [
+     "alrededor del Sol",
+     1.739
+    ],
+    [
+     "1,800 años antes que Copérnico",
+     2.746
+    ],
+    [
+     "Nadie le hizo caso",
+     4.857
+    ]
+   ]
+  },
+  {
+   "grafico": "f018_galileo",
+   "a": 5.972,
+   "m": 11.01,
+   "b": 13.521,
+   "subs": [
+    [
+     "Galileo",
+     5.972
+    ],
+    [
+     "defendió que la Tierra",
+     6.578
+    ],
+    [
+     "se mueve",
+     7.422
+    ],
+    [
+     "y en 1633 lo obligaron",
+     7.84
+    ],
+    [
+     "a retractarse",
+     10.081
+    ],
+    [
+     "Vivió sus últimos años",
+     11.01
+    ],
+    [
+     "encerrado en su casa",
+     12.292
+    ]
+   ]
+  },
+  {
+   "grafico": "f018_semmelweis",
+   "a": 13.634,
+   "m": 17.834,
+   "b": 20.048,
+   "subs": [
+    [
+     "Semmelweis",
+     13.634
+    ],
+    [
+     "pidió a los médicos lavarse",
+     14.308
+    ],
+    [
+     "las manos",
+     15.403
+    ],
+    [
+     "y murieron muchas menos",
+     15.88
+    ],
+    [
+     "madres en el parto",
+     16.865
+    ],
+    [
+     "Se burlaron de él",
+     17.834
+    ],
+    [
+     "y murió en un manicomio",
+     18.738
+    ]
+   ]
+  },
+  {
+   "grafico": "f018_wegener",
+   "a": 20.161,
+   "m": 23.412,
+   "b": 25.788,
+   "subs": [
+    [
+     "Wegener",
+     20.161
+    ],
+    [
+     "dijo que los continentes",
+     20.717
+    ],
+    [
+     "se mueven",
+     21.791
+    ],
+    [
+     "y lo tomaron por loco",
+     22.281
+    ],
+    [
+     "Le dieron la razón décadas",
+     23.412
+    ],
+    [
+     "después de su muerte",
+     24.661
+    ]
+   ]
+  },
+  {
+   "grafico": "f018_marshall",
+   "a": 25.901,
+   "m": 29.899,
+   "b": 32.366,
+   "subs": [
+    [
+     "Barry Marshall",
+     25.901
+    ],
+    [
+     "nadie creía que una bacteria",
+     26.621
+    ],
+    [
+     "causara úlceras",
+     27.804
+    ],
+    [
+     "y se tomó un vaso de ellas",
+     28.693
+    ],
+    [
+     "Se enfermó",
+     29.899
+    ],
+    [
+     "y años después ganó el Nobel",
+     30.528
+    ]
+   ]
+  },
+  {
+   "grafico": "f018_shechtman",
+   "a": 32.479,
+   "m": 36.074,
+   "b": 37.933,
+   "subs": [
+    [
+     "Dan Shechtman",
+     32.479
+    ],
+    [
+     "halló un cristal que no debía",
+     33.388
+    ],
+    [
+     "existir",
+     34.45
+    ],
+    [
+     "y lo sacaron de su equipo",
+     35.001
+    ],
+    [
+     "Años después ganó el Nobel",
+     36.074
+    ]
+   ]
+  }
+ ]
+}

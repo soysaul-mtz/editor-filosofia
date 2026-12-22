@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 ideas del universo",
+  "que te hacen sentir pequeño"
+ ],
+ "referencia": "",
+ "archivo": "014 - 6 ideas del universo que te hacen sentir pequeño.mp4",
+ "dice": {
+  "Voyager": "Voyáyer"
+ },
+ "puntos": [
+  {
+   "grafico": "f014_punto",
+   "nombre": "El punto azul pálido",
+   "voz": [
+    "El punto azul pálido: en 1990, la sonda Voyager fotografió la Tierra desde 6 mil millones de kilómetros.",
+    "Todo lo que conoces cabe en un punto de luz."
+   ]
+  },
+  {
+   "grafico": "f014_calendario",
+   "nombre": "El calendario cósmico",
+   "voz": [
+    "El calendario cósmico: si la historia del universo fuera un año, los humanos llegamos el 31 de diciembre en la noche.",
+    "Y toda la historia escrita, en los últimos segundos."
+   ]
+  },
+  {
+   "grafico": "f014_polvo",
+   "nombre": "Polvo de estrellas",
+   "voz": [
+    "Polvo de estrellas: el calcio de tus huesos y el hierro de tu sangre se formaron dentro de estrellas."
+   ]
+  },
+  {
+   "grafico": "f014_luz",
+   "nombre": "La luz del pasado",
+   "voz": [
+    "La luz del pasado: el Sol que ves es el de hace 8 minutos.",
+    "Mirar el cielo de noche es mirar el pasado."
+   ]
+  },
+  {
+   "grafico": "f014_copernico",
+   "nombre": "El principio copernicano",
+   "voz": [
+    "El principio copernicano: primero la Tierra dejó de ser el centro, luego el Sol, luego nuestra galaxia.",
+    "No ocupamos ningún lugar especial."
+   ]
+  },
+  {
+   "grafico": "f014_antropico",
+   "nombre": "El principio antrópico",
+   "voz": [
+    "El principio antrópico: el universo parece hecho a nuestra medida.",
+    "Si no lo fuera, no estaríamos aquí para preguntarlo."
+   ]
+  }
+ ],
+ "tempo": 1.11
+}

@@ -1,0 +1,66 @@
+{
+ "titulo": [
+  "6 ideas de filósofos",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "243 - 6 ideas de filósofos que NO conoces.mp4",
+ "dice": {
+  "Hannah Arendt": "Jána Árent",
+  "Montaigne": "Montén",
+  "Voltaire": "Voltér",
+  "Simone de Beauvoir": "Simón de Bovuár",
+  "Wittgenstein": "Vítguenstain",
+  "Cándido": "Cándido"
+ },
+ "puntos": [
+  {
+   "grafico": "f243_arendt",
+   "nombre": "La banalidad del mal",
+   "voz": [
+    "La banalidad del mal: Hannah Arendt vio juzgar a un nazi y no halló un monstruo, sino un burócrata obediente.",
+    "El peor mal lo hace gente que deja de pensar."
+   ]
+  },
+  {
+   "grafico": "f243_gata",
+   "nombre": "La gata de Montaigne",
+   "voz": [
+    "La gata de Montaigne: cuando juego con mi gata, ¿quién sabe si ella se divierte más conmigo que yo con ella?",
+    "No eres el centro."
+   ]
+  },
+  {
+   "grafico": "f243_jardin",
+   "nombre": "Cultiva tu jardín",
+   "voz": [
+    "Cultiva tu jardín: así termina Cándido, de Voltaire.",
+    "Deja de pelear con el mundo y cuida lo que está en tus manos."
+   ]
+  },
+  {
+   "grafico": "f243_belleza",
+   "nombre": "Belleza en quien mira",
+   "voz": [
+    "Belleza en quien mira: para Hume, la belleza no está en las cosas, sino en la mente que las contempla.",
+    "Por eso a ti te encanta y a otro no."
+   ]
+  },
+  {
+   "grafico": "f243_vejez",
+   "nombre": "La vejez con sentido",
+   "voz": [
+    "La vejez con sentido: según Simone de Beauvoir, para no envejecer como una parodia de ti mismo, sigue persiguiendo metas."
+   ]
+  },
+  {
+   "grafico": "f243_escarabajo",
+   "nombre": "El escarabajo en la caja",
+   "voz": [
+    "El escarabajo en la caja: Wittgenstein imaginó que cada quien tiene una caja con su escarabajo, y nadie ve la del otro.",
+    "Así es tu dolor: todos lo nombran, nadie lo ve."
+   ]
+  }
+ ],
+ "tempo": 1.08
+}

@@ -1,0 +1,174 @@
+{
+ "boceto": false,
+ "voz_s": 31.423,
+ "puntos": [
+  {
+   "grafico": "f154_confirmacion",
+   "a": 0.0,
+   "m": 5.016,
+   "b": 5.016,
+   "subs": [
+    [
+     "Sesgo de confirmación",
+     0.0
+    ],
+    [
+     "solo buscas lo que confirma",
+     1.649
+    ],
+    [
+     "lo que ya crees",
+     2.832
+    ],
+    [
+     "y lo demás lo ignoras",
+     3.621
+    ]
+   ]
+  },
+  {
+   "grafico": "f154_hundido",
+   "a": 5.129,
+   "m": 8.557,
+   "b": 8.557,
+   "subs": [
+    [
+     "Costo hundido",
+     5.129
+    ],
+    [
+     "sigues en algo que ya no sirve",
+     6.039
+    ],
+    [
+     "solo porque ya le invertiste",
+     7.09
+    ],
+    [
+     "mucho",
+     8.164
+    ]
+   ]
+  },
+  {
+   "grafico": "f154_halo",
+   "a": 8.67,
+   "m": 13.195,
+   "b": 13.195,
+   "subs": [
+    [
+     "Efecto halo",
+     8.67
+    ],
+    [
+     "si alguien te cae bien",
+     9.547
+    ],
+    [
+     "en una cosa",
+     10.488
+    ],
+    [
+     "crees que es bueno en todo",
+     11.136
+    ],
+    [
+     "lo demás",
+     12.626
+    ]
+   ]
+  },
+  {
+   "grafico": "f154_anclaje",
+   "a": 13.308,
+   "m": 17.219,
+   "b": 19.291,
+   "subs": [
+    [
+     "Sesgo de anclaje",
+     13.308
+    ],
+    [
+     "el primer número que oyes",
+     14.469
+    ],
+    [
+     "marca todo lo que decides después",
+     15.498
+    ],
+    [
+     "Por eso te enseñan primero",
+     17.219
+    ],
+    [
+     "el precio tachado",
+     18.193
+    ]
+   ]
+  },
+  {
+   "grafico": "f154_superviviente",
+   "a": 19.405,
+   "m": 23.918,
+   "b": 23.918,
+   "subs": [
+    [
+     "Sesgo del superviviente",
+     19.405
+    ],
+    [
+     "solo ves a los que lo lograron",
+     20.678
+    ],
+    [
+     "y olvidas a los miles",
+     21.708
+    ],
+    [
+     "que se quedaron en el camino",
+     22.771
+    ]
+   ]
+  },
+  {
+   "grafico": "f154_retrospectivo",
+   "a": 24.031,
+   "m": 27.611,
+   "b": 27.611,
+   "subs": [
+    [
+     "Sesgo retrospectivo",
+     24.031
+    ],
+    [
+     "cuando algo ya pasó",
+     25.233
+    ],
+    [
+     "sientes que siempre lo supiste",
+     26.045
+    ]
+   ]
+  },
+  {
+   "grafico": "f154_negatividad",
+   "a": 27.724,
+   "m": 31.423,
+   "b": 31.423,
+   "subs": [
+    [
+     "Sesgo de negatividad",
+     27.724
+    ],
+    [
+     "una sola crítica pesa",
+     28.971
+    ],
+    [
+     "más que diez halagos",
+     30.012
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 paradojas matemáticas", "que te rompen la cabeza"],
+ "referencia": "",
+ "archivo": "005 - 6 paradojas matemáticas que te rompen la cabeza.mp4",
+ "dice": {"Monty Hall": "Mónti Jol", "Hilbert": "Jílbert"},
+ "puntos": [
+  {"grafico": "f005_monty", "nombre": "El problema de Monty Hall", "voz": ["El problema de Monty Hall: eliges una de tres puertas, te abren otra que está vacía y te dejan cambiar.", "Si cambias, ganas dos de cada tres veces."]},
+  {"grafico": "f005_cumple", "nombre": "La paradoja del cumpleaños", "voz": ["La paradoja del cumpleaños: con solo 23 personas en un cuarto, es más probable que dos cumplan años el mismo día que no."]},
+  {"grafico": "f005_hilbert", "nombre": "El hotel de Hilbert", "voz": ["El hotel de Hilbert: un hotel con cuartos infinitos está lleno, y aun así cabe uno más.", "Cada huésped se pasa al cuarto de al lado."]},
+  {"grafico": "f005_monton", "nombre": "La paradoja del montón", "voz": ["La paradoja del montón: un grano de arena no es un montón, y agregar un grano no cambia eso.", "¿Entonces cuándo se vuelve montón?"]},
+  {"grafico": "f005_barbero", "nombre": "La paradoja del barbero", "voz": ["La paradoja del barbero: el barbero afeita a todos los que no se afeitan solos.", "¿Quién afeita al barbero?"]},
+  {"grafico": "f005_amistad", "nombre": "La paradoja de la amistad", "voz": ["La paradoja de la amistad: en promedio, tus amigos tienen más amigos que tú.", "La gente con muchos amigos aparece en más listas, también en la tuya."]}
+ ]
+}

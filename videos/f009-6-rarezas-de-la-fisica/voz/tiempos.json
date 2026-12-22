@@ -1,0 +1,214 @@
+{
+ "boceto": false,
+ "voz_s": 43.141,
+ "puntos": [
+  {
+   "grafico": "f009_mariposa",
+   "a": 0.0,
+   "m": 5.691,
+   "b": 7.595,
+   "subs": [
+    [
+     "El efecto mariposa",
+     0.0
+    ],
+    [
+     "en el clima",
+     1.283
+    ],
+    [
+     "un cambio mínimo al inicio",
+     1.839
+    ],
+    [
+     "termina en un resultado",
+     2.958
+    ],
+    [
+     "totalmente distinto",
+     4.133
+    ],
+    [
+     "Por eso nadie predice",
+     5.691
+    ],
+    [
+     "el clima a un mes",
+     6.534
+    ]
+   ]
+  },
+  {
+   "grafico": "f009_rendija",
+   "a": 7.704,
+   "m": 12.778,
+   "b": 15.448,
+   "subs": [
+    [
+     "La doble rendija",
+     7.704
+    ],
+    [
+     "lanzas partículas una por una a dos",
+     8.784
+    ],
+    [
+     "rendijas y dibujan un patrón",
+     10.684
+    ],
+    [
+     "de ondas",
+     12.224
+    ],
+    [
+     "Si vigilas por dónde",
+     12.778
+    ],
+    [
+     "pasan",
+     13.664
+    ],
+    [
+     "el patrón desaparece",
+     14.123
+    ]
+   ]
+  },
+  {
+   "grafico": "f009_entrelazados",
+   "a": 15.557,
+   "m": 20.896,
+   "b": 23.533,
+   "subs": [
+    [
+     "El entrelazamiento",
+     15.557
+    ],
+    [
+     "al medir una partícula",
+     16.664
+    ],
+    [
+     "sabes al instante cómo",
+     17.617
+    ],
+    [
+     "está su pareja",
+     18.609
+    ],
+    [
+     "aunque esté lejísimos",
+     19.537
+    ],
+    [
+     "Einstein lo llamó acción",
+     20.896
+    ],
+    [
+     "fantasmal a distancia",
+     21.962
+    ]
+   ]
+  },
+  {
+   "grafico": "f009_incertidumbre",
+   "a": 23.642,
+   "m": 28.344,
+   "b": 28.344,
+   "subs": [
+    [
+     "El principio de incertidumbre",
+     23.642
+    ],
+    [
+     "no puedes saber a la vez",
+     25.255
+    ],
+    [
+     "dónde está una partícula",
+     26.099
+    ],
+    [
+     "y qué tan rápido va",
+     27.334
+    ]
+   ]
+  },
+  {
+   "grafico": "f009_flecha",
+   "a": 28.453,
+   "m": 32.624,
+   "b": 36.102,
+   "subs": [
+    [
+     "La flecha del tiempo",
+     28.453
+    ],
+    [
+     "casi todas las leyes",
+     29.559
+    ],
+    [
+     "de la física funcionan",
+     30.656
+    ],
+    [
+     "igual al revés",
+     31.86
+    ],
+    [
+     "Lo que marca el rumbo",
+     32.624
+    ],
+    [
+     "es el desorden",
+     33.469
+    ],
+    [
+     "un huevo roto no se vuelve",
+     34.374
+    ],
+    [
+     "a armar",
+     35.599
+    ]
+   ]
+  },
+  {
+   "grafico": "f009_mundos",
+   "a": 36.211,
+   "m": 41.14,
+   "b": 43.141,
+   "subs": [
+    [
+     "Los muchos mundos",
+     36.211
+    ],
+    [
+     "cada vez que algo cuántico",
+     37.118
+    ],
+    [
+     "puede salir de dos formas",
+     38.195
+    ],
+    [
+     "el universo se divide",
+     39.308
+    ],
+    [
+     "y pasan las dos",
+     40.237
+    ],
+    [
+     "En algún lado habría",
+     41.14
+    ],
+    [
+     "otra versión de ti",
+     41.942
+    ]
+   ]
+  }
+ ]
+}

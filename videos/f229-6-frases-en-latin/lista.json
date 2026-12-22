@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 frases en latín", "que te cambian la mente"],
+ "referencia": "",
+ "archivo": "229 - 6 frases en latín que te cambian la mente.mp4",
+ "dice": {"Sapere aude": "Sápere áude", "Alea iacta est": "Álea iácta est", "Festina lente": "Festína lénte"},
+ "puntos": [
+  {"grafico": "f229_amorfati", "nombre": "Amor fati", "voz": ["Amor fati: amar tu destino.", "Nietzsche lo explicó así: no querer que nada sea distinto, ni hacia atrás ni hacia adelante."]},
+  {"grafico": "f229_carpediem", "nombre": "Carpe diem", "voz": ["Carpe diem: aprovecha el día.", "Horacio la terminó así: y confía lo menos posible en el mañana."]},
+  {"grafico": "f229_sapereaude", "nombre": "Sapere aude", "voz": ["Sapere aude: atrévete a saber.", "Kant la volvió el lema de la Ilustración: piensa por ti mismo."]},
+  {"grafico": "f229_festina", "nombre": "Festina lente", "voz": ["Festina lente: apresúrate despacio.", "El emperador Augusto la repetía: avanza sin prisa, pero sin parar."]},
+  {"grafico": "f229_alea", "nombre": "Alea iacta est", "voz": ["Alea iacta est: la suerte está echada.", "Julio César la dijo al cruzar el río Rubicón: cuando decides, ya no hay vuelta atrás."]},
+  {"grafico": "f229_menssana", "nombre": "Mens sana in corpore sano", "voz": ["Mens sana in corpore sano: mente sana en cuerpo sano.", "Lo escribió el poeta Juvenal: si descuidas uno, el otro lo paga."]}
+ ]
+}

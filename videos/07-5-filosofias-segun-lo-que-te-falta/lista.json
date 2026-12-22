@@ -1,0 +1,12 @@
+{
+ "titulo": ["5 filosofías", "según lo que te falta"],
+ "referencia": "https://www.instagram.com/reel/DaQ-BInoSes/",
+ "archivo": "7 - 5 filosofías según lo que te falta.mp4",
+ "puntos": [
+  {"grafico": "fi_estoicismo", "nombre": "Estoicismo", "voz": ["Si te falta calma, estudia estoicismo.", "Aprende a separar lo que te pasa de cómo respondes."], "falta": "calma", "revela": "estoicismo"},
+  {"grafico": "fi_existencialismo", "nombre": "Existencialismo", "voz": ["Si te falta identidad, estudia existencialismo.", "No esperas encontrarte: te creas con tus decisiones."], "falta": "identidad", "revela": "existencialismo"},
+  {"grafico": "fi_nietzsche", "nombre": "Nietzsche", "voz": ["Si te falta rumbo, estudia a Nietzsche.", "Pregúntate si tus metas son tuyas o solo las heredaste."], "falta": "rumbo", "revela": "Nietzsche"},
+  {"grafico": "fi_budismo", "nombre": "Budismo", "voz": ["Si te falta paz, estudia budismo.", "El sufrimiento nace de aferrarte demasiado."], "falta": "paz", "revela": "budismo"},
+  {"grafico": "fi_absurdismo", "nombre": "Absurdismo", "voz": ["Si te falta sentido, estudia absurdismo.", "Elige vivir y crear aunque no tengas certeza."], "falta": "sentido", "revela": "absurdismo"}
+ ]
+}

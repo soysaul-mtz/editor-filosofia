@@ -1,0 +1,62 @@
+{
+ "titulo": [
+  "6 enigmas de la memoria",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "016 - 6 enigmas de la memoria que NO conoces.mp4",
+ "dice": {
+  "H.M.": "Ache Eme",
+  "Luke": "Luc"
+ },
+ "puntos": [
+  {
+   "grafico": "f016_oficial",
+   "nombre": "El oficial valiente",
+   "voz": [
+    "El oficial valiente: un general recuerda cuando fue oficial, y el oficial, al niño que fue.",
+    "El general no recuerda al niño. ¿Son la misma persona?"
+   ]
+  },
+  {
+   "grafico": "f016_hm",
+   "nombre": "El paciente H.M.",
+   "voz": [
+    "El paciente H.M.: no podía guardar recuerdos nuevos,",
+    "pero aprendió a dibujar en un espejo sin acordarse de practicar."
+   ]
+  },
+  {
+   "grafico": "f016_falsos",
+   "nombre": "Los falsos recuerdos",
+   "voz": [
+    "Los falsos recuerdos: les dijeron a unos adultos que de niños se perdieron en una plaza.",
+    "Nunca pasó, y uno de cada cuatro lo recordó."
+   ]
+  },
+  {
+   "grafico": "f016_mandela",
+   "nombre": "El efecto Mandela",
+   "voz": [
+    "El efecto Mandela: mucha gente recuerda que Darth Vader dice «Luke, yo soy tu padre».",
+    "En la película nunca lo dice."
+   ]
+  },
+  {
+   "grafico": "f016_pico",
+   "nombre": "El pico y el final",
+   "voz": [
+    "El pico y el final: un minuto en agua helada, o minuto y medio con un final menos frío.",
+    "La mayoría eligió repetir el más largo."
+   ]
+  },
+  {
+   "grafico": "f016_infantil",
+   "nombre": "La amnesia infantil",
+   "voz": [
+    "La amnesia infantil: casi nadie recuerda nada antes de los 3 años.",
+    "Aprendiste a caminar y a hablar, y no te acuerdas."
+   ]
+  }
+ ]
+}

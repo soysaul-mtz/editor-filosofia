@@ -1,0 +1,13 @@
+{
+ "titulo": ["Las 6 ideas de Jung", "que NO conoces"],
+ "referencia": "",
+ "archivo": "234 - Las 6 ideas de Jung que NO conoces.mp4",
+ "puntos": [
+  {"grafico": "f234_sombra", "nombre": "La sombra", "voz": ["La sombra: lo que no aceptas de ti no desaparece, se esconde.", "Muchas veces, lo que más te molesta de otros habla de ti."]},
+  {"grafico": "f234_persona", "nombre": "La persona", "voz": ["La persona: la máscara que usas frente a los demás.", "El problema empieza cuando crees que tú eres la máscara."]},
+  {"grafico": "f234_intro", "nombre": "Introvertido y extrovertido", "voz": ["Introvertido y extrovertido: Jung hizo famosas estas dos palabras.", "Unos dirigen su energía hacia adentro y otros hacia afuera."]},
+  {"grafico": "f234_colectivo", "nombre": "Inconsciente colectivo", "voz": ["Inconsciente colectivo: debajo de tu memoria hay otra que compartes con toda la humanidad.", "Por eso pueblos que nunca se conocieron cuentan mitos parecidos."]},
+  {"grafico": "f234_sincronicidad", "nombre": "Sincronicidad", "voz": ["Sincronicidad: una coincidencia que se siente con sentido.", "Piensas en alguien y en ese momento te llama."]},
+  {"grafico": "f234_individuacion", "nombre": "Individuación", "voz": ["Individuación: la tarea de toda la vida es llegar a ser tú, completo.", "Juntar lo que muestras y lo que escondes."]}
+ ]
+}

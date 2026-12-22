@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 ideas de Spinoza", "para vivir mejor"],
+ "referencia": "",
+ "archivo": "098 - 6 ideas de Spinoza para vivir mejor.mp4",
+ "dice": {"Conatus": "Conátus"},
+ "puntos": [
+  {"grafico": "f098_conatus", "nombre": "Conatus", "voz": ["Conatus: para Spinoza, cada cosa se esfuerza por seguir siendo lo que es.", "Una flor busca la luz aunque la pises."]},
+  {"grafico": "f098_piedra", "nombre": "La piedra que se cree libre", "voz": ["La piedra que se cree libre: si una piedra lanzada pudiera pensar, creería que vuela porque quiere.", "Así nosotros: sentimos el deseo, no sus causas."]},
+  {"grafico": "f098_afecto", "nombre": "Un afecto vence a otro", "voz": ["Un afecto vence a otro: un sentimiento no se quita con razones, solo con otro más fuerte.", "Al miedo lo vence algo que amas más."]},
+  {"grafico": "f098_alegria", "nombre": "La alegría es fuerza", "voz": ["La alegría es fuerza: para Spinoza, lo que te alegra aumenta tu poder de actuar.", "Y la tristeza te lo quita."]},
+  {"grafico": "f098_entender", "nombre": "Entender, no juzgar", "voz": ["Entender, no juzgar: Spinoza se propuso no burlarse de lo que hace la gente, ni lamentarlo, ni odiarlo.", "Solo entenderlo."]},
+  {"grafico": "f098_vida", "nombre": "Meditar la vida", "voz": ["Meditar la vida: el hombre libre en nada piensa menos que en la muerte.", "Su sabiduría es pensar en la vida."]}
+ ]
+}

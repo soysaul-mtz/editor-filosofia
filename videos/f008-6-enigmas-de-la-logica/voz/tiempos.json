@@ -1,0 +1,218 @@
+{
+ "boceto": false,
+ "voz_s": 42.583,
+ "puntos": [
+  {
+   "grafico": "f008_newcomb",
+   "a": 0.0,
+   "m": 6.027,
+   "b": 8.043,
+   "subs": [
+    [
+     "El problema de Newcomb",
+     0.0
+    ],
+    [
+     "una caja trae mil",
+     1.418
+    ],
+    [
+     "otra",
+     2.528
+    ],
+    [
+     "un millón solo si un adivino",
+     2.797
+    ],
+    [
+     "predijo que tomarías",
+     4.328
+    ],
+    [
+     "nada más esa",
+     5.221
+    ],
+    [
+     "¿Te llevas las dos o solo una?",
+     6.027
+    ]
+   ]
+  },
+  {
+   "grafico": "f008_pascal",
+   "a": 8.154,
+   "m": 13.444,
+   "b": 15.218,
+   "subs": [
+    [
+     "La apuesta de Pascal",
+     8.154
+    ],
+    [
+     "si crees en Dios y existe",
+     9.501
+    ],
+    [
+     "lo ganas todo",
+     10.942
+    ],
+    [
+     "si no existe",
+     11.763
+    ],
+    [
+     "pierdes poco",
+     12.547
+    ],
+    [
+     "Para él",
+     13.444
+    ],
+    [
+     "era la apuesta más segura",
+     13.9
+    ]
+   ]
+  },
+  {
+   "grafico": "f008_examen",
+   "a": 15.329,
+   "m": 20.159,
+   "b": 21.935,
+   "subs": [
+    [
+     "La paradoja del examen",
+     15.329
+    ],
+    [
+     "sorpresa",
+     16.308
+    ],
+    [
+     "un alumno demuestra que no puede",
+     16.89
+    ],
+    [
+     "haber examen sorpresa",
+     18.367
+    ],
+    [
+     "ningún día",
+     19.529
+    ],
+    [
+     "El miércoles le cae y lo sorprende",
+     20.159
+    ]
+   ]
+  },
+  {
+   "grafico": "f008_protagoras",
+   "a": 22.046,
+   "m": 26.338,
+   "b": 29.68,
+   "subs": [
+    [
+     "La paradoja de Protágoras",
+     22.046
+    ],
+    [
+     "su alumno le pagaría",
+     23.301
+    ],
+    [
+     "al ganar su primer juicio",
+     24.088
+    ],
+    [
+     "y Protágoras lo demandó",
+     25.142
+    ],
+    [
+     "Si el alumno gana",
+     26.338
+    ],
+    [
+     "paga por el trato",
+     27.162
+    ],
+    [
+     "si pierde",
+     28.213
+    ],
+    [
+     "por orden del juez",
+     28.807
+    ]
+   ]
+  },
+  {
+   "grafico": "f008_pollo",
+   "a": 29.791,
+   "m": 34.542,
+   "b": 36.183,
+   "subs": [
+    [
+     "El pollo de Russell",
+     29.791
+    ],
+    [
+     "el granjero le da de comer",
+     31.087
+    ],
+    [
+     "cada mañana",
+     32.044
+    ],
+    [
+     "y el pollo concluye que siempre",
+     32.591
+    ],
+    [
+     "será así",
+     33.913
+    ],
+    [
+     "Hasta el día en que le tuerce",
+     34.542
+    ],
+    [
+     "el cuello",
+     35.682
+    ]
+   ]
+  },
+  {
+   "grafico": "f008_reloj",
+   "a": 36.294,
+   "m": 40.202,
+   "b": 42.583,
+   "subs": [
+    [
+     "El reloj parado",
+     36.294
+    ],
+    [
+     "ves un reloj que marca",
+     37.314
+    ],
+    [
+     "las tres",
+     38.356
+    ],
+    [
+     "y sí son las tres",
+     38.909
+    ],
+    [
+     "Pero estaba parado",
+     40.202
+    ],
+    [
+     "¿De verdad sabías la hora?",
+     41.259
+    ]
+   ]
+  }
+ ]
+}

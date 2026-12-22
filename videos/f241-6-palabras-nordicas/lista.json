@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 palabras nórdicas", "sin traducción"],
+ "referencia": "",
+ "archivo": "241 - 6 palabras nórdicas sin traducción.mp4",
+ "dice": {"Hygge": "Júgue", "Lagom": "Lágom", "Fika": "Fíka", "Sisu": "Sísu", "Friluftsliv": "Frílufts-liv", "Döstädning": "Destédning"},
+ "puntos": [
+  {"grafico": "f241_hygge", "nombre": "Hygge", "voz": ["Hygge, en danés: estar a gusto con una vela, una cobija y la gente que quieres.", "No se compra, se arma."]},
+  {"grafico": "f241_lagom", "nombre": "Lagom", "voz": ["Lagom, en sueco: ni mucho ni poco, lo justo.", "Lo suficiente también es una forma de tener."]},
+  {"grafico": "f241_fika", "nombre": "Fika", "voz": ["Fika, en sueco: parar a tomar un café con alguien, aunque haya trabajo.", "No es el café, es la pausa."]},
+  {"grafico": "f241_sisu", "nombre": "Sisu", "voz": ["Sisu, en finlandés: la fuerza para seguir cuando ya no te queda fuerza.", "Empieza donde se acaba el valor."]},
+  {"grafico": "f241_friluftsliv", "nombre": "Friluftsliv", "voz": ["Friluftsliv, en noruego: vida al aire libre, haga el clima que haga.", "La naturaleza no es un paseo: es tu casa."]},
+  {"grafico": "f241_dostadning", "nombre": "Döstädning", "voz": ["Döstädning, en sueco: la limpieza de la muerte. Ordenar y regalar tus cosas en vida, para no dejarle esa carga a tu familia.", "Y de paso, vivir más ligero."]}
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "boceto": false,
+ "voz_s": 37.105,
+ "puntos": [
+  {
+   "grafico": "f084_sol",
+   "a": 0.0,
+   "m": 3.355,
+   "b": 5.745,
+   "subs": [
+    [
+     "Quítate de mi sol",
+     0.0
+    ],
+    [
+     "Alejandro Magno le ofreció",
+     1.195
+    ],
+    [
+     "lo que quisiera",
+     2.465
+    ],
+    [
+     "Diógenes le pidió que se moviera",
+     3.355
+    ],
+    [
+     "porque le tapaba el sol",
+     4.626
+    ]
+   ]
+  },
+  {
+   "grafico": "f084_lampara",
+   "a": 5.858,
+   "m": 8.712,
+   "b": 10.731,
+   "subs": [
+    [
+     "La lámpara",
+     5.858
+    ],
+    [
+     "caminaba de día con una lámpara",
+     6.551
+    ],
+    [
+     "encendida",
+     8.062
+    ],
+    [
+     "Decía que andaba buscando",
+     8.712
+    ],
+    [
+     "un hombre",
+     10.223
+    ]
+   ]
+  },
+  {
+   "grafico": "f084_vaso",
+   "a": 10.844,
+   "m": 14.582,
+   "b": 16.393,
+   "subs": [
+    [
+     "El vaso",
+     10.844
+    ],
+    [
+     "vio a un niño beber agua",
+     11.402
+    ],
+    [
+     "con las manos y tiró",
+     12.465
+    ],
+    [
+     "su único vaso",
+     13.592
+    ],
+    [
+     "Un niño me ganó en sencillez",
+     14.582
+    ],
+    [
+     "dijo",
+     15.999
+    ]
+   ]
+  },
+  {
+   "grafico": "f084_pollo",
+   "a": 16.506,
+   "m": 20.098,
+   "b": 22.272,
+   "subs": [
+    [
+     "El hombre de Platón",
+     16.506
+    ],
+    [
+     "Platón dijo que el hombre",
+     17.744
+    ],
+    [
+     "era un bípedo sin plumas",
+     18.725
+    ],
+    [
+     "Diógenes desplumó un pollo",
+     20.098
+    ],
+    [
+     "y lo llevó a su escuela",
+     21.116
+    ]
+   ]
+  },
+  {
+   "grafico": "f084_mundo",
+   "a": 22.385,
+   "m": 25.874,
+   "b": 25.874,
+   "subs": [
+    [
+     "Ciudadano del mundo",
+     22.385
+    ],
+    [
+     "le preguntaron de dónde",
+     23.36
+    ],
+    [
+     "era y contestó que del mundo",
+     24.171
+    ]
+   ]
+  },
+  {
+   "grafico": "f084_estatua",
+   "a": 25.988,
+   "m": 28.981,
+   "b": 30.698,
+   "subs": [
+    [
+     "Pedirle a una estatua",
+     25.988
+    ],
+    [
+     "le pedía limosna a las estatuas",
+     27.221
+    ],
+    [
+     "Así se entrenaba para que le dijeran",
+     28.981
+    ],
+    [
+     "que no",
+     30.406
+    ]
+   ]
+  },
+  {
+   "grafico": "f084_amo",
+   "a": 30.811,
+   "m": 33.213,
+   "b": 37.105,
+   "subs": [
+    [
+     "Véndeme a ese",
+     30.811
+    ],
+    [
+     "lo iban a vender como esclavo",
+     31.796
+    ],
+    [
+     "Señaló a un rico y dijo",
+     33.213
+    ],
+    [
+     "véndanme a ese",
+     34.731
+    ],
+    [
+     "que necesita un amo",
+     35.804
+    ]
+   ]
+  }
+ ]
+}

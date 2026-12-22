@@ -1,0 +1,66 @@
+{
+ "titulo": [
+  "6 accidentes",
+  "que cambiaron el mundo"
+ ],
+ "referencia": "",
+ "archivo": "019 - 6 accidentes que cambiaron el mundo.mp4",
+ "dice": {
+  "Fleming": "Fléming",
+  "Röntgen": "Réntguen",
+  "Percy Spencer": "Pérsi Spénser",
+  "Roy Plunkett": "Roi Plánket",
+  "Post-it": "Póstit",
+  "teflón": "teflón"
+ },
+ "puntos": [
+  {
+   "grafico": "f019_penicilina",
+   "nombre": "La penicilina",
+   "voz": [
+    "La penicilina: en 1928, Fleming vio que un hongo había matado las bacterias de una placa sin lavar.",
+    "Ese descuido salvó millones de vidas."
+   ]
+  },
+  {
+   "grafico": "f019_rayosx",
+   "nombre": "Los rayos X",
+   "voz": [
+    "Los rayos X: en 1895, Röntgen vio brillar una pantalla aunque su tubo estaba tapado.",
+    "Luego fotografió los huesos de la mano de su esposa."
+   ]
+  },
+  {
+   "grafico": "f019_microondas",
+   "nombre": "El horno de microondas",
+   "voz": [
+    "El microondas: a Percy Spencer se le derritió un chocolate en el bolsillo junto a un aparato de radar.",
+    "Luego probó con maíz: palomitas."
+   ]
+  },
+  {
+   "grafico": "f019_sacarina",
+   "nombre": "La sacarina",
+   "voz": [
+    "La sacarina: en 1879, un químico cenó sin lavarse las manos y el pan le supo dulce.",
+    "Venía del laboratorio."
+   ]
+  },
+  {
+   "grafico": "f019_teflon",
+   "nombre": "El teflón",
+   "voz": [
+    "El teflón: Roy Plunkett abrió un tanque de gas que parecía vacío y halló un polvo resbaloso.",
+    "Hoy está en tu sartén."
+   ]
+  },
+  {
+   "grafico": "f019_postit",
+   "nombre": "El Post-it",
+   "voz": [
+    "El Post-it: buscaban un pegamento fuerte y salió uno que apenas pegaba.",
+    "Un colega lo usó para marcar su libro de cantos."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "titulo": [
+  "6 cuentos de sabiduría",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "096 - 6 cuentos de sabiduría que NO conoces.mp4",
+ "dice": {
+  "Nasrudín": "Nasrudín"
+ },
+ "puntos": [
+  {
+   "grafico": "f096_caballo",
+   "nombre": "El caballo del viejo",
+   "voz": [
+    "El caballo del viejo: su hijo se cayó del caballo y quedó cojo. Luego llegó la guerra, y a él no se lo llevaron.",
+    "¿Mala suerte? Quién sabe."
+   ]
+  },
+  {
+   "grafico": "f096_rana",
+   "nombre": "La rana del pozo",
+   "voz": [
+    "La rana del pozo: creía que su pozo era el mundo, hasta que una tortuga le habló del mar.",
+    "No le hables del mar a una rana de pozo."
+   ]
+  },
+  {
+   "grafico": "f096_conejo",
+   "nombre": "El conejo y el tronco",
+   "voz": [
+    "El conejo y el tronco: un campesino vio a un conejo estrellarse contra un tronco.",
+    "Dejó de sembrar y se sentó a esperar otro."
+   ]
+  },
+  {
+   "grafico": "f096_llave",
+   "nombre": "La llave de Nasrudín",
+   "voz": [
+    "La llave de Nasrudín: perdió la llave en su casa, pero la buscaba en la calle.",
+    "«Es que aquí hay más luz»."
+   ]
+  },
+  {
+   "grafico": "f096_abrigo",
+   "nombre": "Come, abrigo",
+   "voz": [
+    "Come, abrigo: a Nasrudín lo ignoraron en un banquete por ir mal vestido. Volvió con un abrigo fino y lo atendieron.",
+    "Le dio de comer al abrigo: «a ti te invitaron»."
+   ]
+  },
+  {
+   "grafico": "f096_plumas",
+   "nombre": "Las plumas al viento",
+   "voz": [
+    "Las plumas al viento: a un chismoso, un sabio le pidió soltar al viento las plumas de una almohada.",
+    "Ahora, recógelas todas."
+   ]
+  }
+ ],
+ "tempo": 1.09
+}

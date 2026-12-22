@@ -1,0 +1,15 @@
+{
+ "nombre": "Martin Osborne - Polished and Expressive (la que eligió Saúl; está en la Biblioteca de voces de ElevenLabs)",
+ "voice_id": "erKgR0s8Y67t4iiHuA9R",
+ "modelo": "eleven_multilingual_v2",
+ "ajustes": {
+  "stability": 0.45,
+  "similarity_boost": 0.8,
+  "style": 0.25,
+  "speed": 1.2
+ },
+ "hueco": 0.12,
+ "tempo": 1.06,
+ "pausa": 0.11,
+ "letras_por_segundo": 19
+}

@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 34.479,
+ "puntos": [
+  {
+   "grafico": "f089_absurdo",
+   "a": 0.0,
+   "m": 3.409,
+   "b": 5.162,
+   "subs": [
+    [
+     "El absurdo",
+     0.0
+    ],
+    [
+     "tú le pides sentido al mundo",
+     0.651
+    ],
+    [
+     "y el mundo se queda callado",
+     1.944
+    ],
+    [
+     "De ese choque nace el absurdo",
+     3.409
+    ]
+   ]
+  },
+  {
+   "grafico": "f089_sisifo",
+   "a": 5.275,
+   "m": 8.694,
+   "b": 11.604,
+   "subs": [
+    [
+     "Sísifo feliz",
+     5.275
+    ],
+    [
+     "condenado a subir una piedra",
+     6.132
+    ],
+    [
+     "que siempre vuelve a caer",
+     7.261
+    ],
+    [
+     "Camus dijo",
+     8.694
+    ],
+    [
+     "hay que imaginar a Sísifo feliz",
+     9.385
+    ]
+   ]
+  },
+  {
+   "grafico": "f089_verano",
+   "a": 11.717,
+   "m": 15.768,
+   "b": 15.768,
+   "subs": [
+    [
+     "Un verano invencible",
+     11.717
+    ],
+    [
+     "en medio del invierno",
+     12.71
+    ],
+    [
+     "descubrió que había en él",
+     13.667
+    ],
+    [
+     "un verano invencible",
+     14.61
+    ]
+   ]
+  },
+  {
+   "grafico": "f089_portero",
+   "a": 15.881,
+   "m": 18.107,
+   "b": 20.354,
+   "subs": [
+    [
+     "El portero",
+     15.881
+    ],
+    [
+     "Camus jugó de portero",
+     16.544
+    ],
+    [
+     "en Argelia",
+     17.507
+    ],
+    [
+     "Dijo que lo que sabía",
+     18.107
+    ],
+    [
+     "de moral se lo debía",
+     18.852
+    ],
+    [
+     "al futbol",
+     19.79
+    ]
+   ]
+  },
+  {
+   "grafico": "f089_extranjero",
+   "a": 20.468,
+   "m": 25.063,
+   "b": 25.063,
+   "subs": [
+    [
+     "El extranjero",
+     20.468
+    ],
+    [
+     "en su novela condenan",
+     21.345
+    ],
+    [
+     "a un hombre",
+     22.287
+    ],
+    [
+     "en parte",
+     22.868
+    ],
+    [
+     "por no llorar en el entierro",
+     23.445
+    ],
+    [
+     "de su madre",
+     24.485
+    ]
+   ]
+  },
+  {
+   "grafico": "f089_peste",
+   "a": 25.176,
+   "m": 28.349,
+   "b": 30.371,
+   "subs": [
+    [
+     "La peste",
+     25.176
+    ],
+    [
+     "contra la peste",
+     25.77
+    ],
+    [
+     "la única arma es la honestidad",
+     26.623
+    ],
+    [
+     "Es decir",
+     28.349
+    ],
+    [
+     "hacer bien tu trabajo",
+     29.06
+    ]
+   ]
+  },
+  {
+   "grafico": "f089_presente",
+   "a": 30.484,
+   "m": 34.479,
+   "b": 34.479,
+   "subs": [
+    [
+     "Darlo todo al presente",
+     30.484
+    ],
+    [
+     "la verdadera generosidad",
+     31.765
+    ],
+    [
+     "con el futuro es darlo",
+     32.772
+    ],
+    [
+     "todo hoy",
+     33.912
+    ]
+   ]
+  }
+ ]
+}

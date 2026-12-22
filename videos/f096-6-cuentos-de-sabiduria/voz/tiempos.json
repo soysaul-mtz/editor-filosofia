@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 38.789,
+ "puntos": [
+  {
+   "grafico": "f096_caballo",
+   "a": 0.0,
+   "m": 5.52,
+   "b": 6.793,
+   "subs": [
+    [
+     "El caballo del viejo",
+     0.0
+    ],
+    [
+     "su hijo se cayó del caballo",
+     1.223
+    ],
+    [
+     "y quedó cojo",
+     2.235
+    ],
+    [
+     "Luego llegó la guerra",
+     2.973
+    ],
+    [
+     "y a él no se lo llevaron",
+     3.996
+    ],
+    [
+     "¿Mala suerte? Quién sabe",
+     5.52
+    ]
+   ]
+  },
+  {
+   "grafico": "f096_rana",
+   "a": 6.903,
+   "m": 11.003,
+   "b": 13.076,
+   "subs": [
+    [
+     "La rana del pozo",
+     6.903
+    ],
+    [
+     "creía que su pozo era",
+     7.755
+    ],
+    [
+     "el mundo",
+     8.565
+    ],
+    [
+     "hasta que una tortuga",
+     9.043
+    ],
+    [
+     "le habló del mar",
+     10.087
+    ],
+    [
+     "No le hables del mar",
+     11.003
+    ],
+    [
+     "a una rana de pozo",
+     11.769
+    ]
+   ]
+  },
+  {
+   "grafico": "f096_conejo",
+   "a": 13.186,
+   "m": 17.004,
+   "b": 19.22,
+   "subs": [
+    [
+     "El conejo y el tronco",
+     13.186
+    ],
+    [
+     "un campesino vio a un conejo",
+     14.417
+    ],
+    [
+     "estrellarse contra un tronco",
+     15.513
+    ],
+    [
+     "Dejó de sembrar y se sentó",
+     17.004
+    ],
+    [
+     "a esperar otro",
+     18.398
+    ]
+   ]
+  },
+  {
+   "grafico": "f096_llave",
+   "a": 19.33,
+   "m": 22.919,
+   "b": 24.394,
+   "subs": [
+    [
+     "La llave de Nasrudín",
+     19.33
+    ],
+    [
+     "perdió la llave en su casa",
+     20.489
+    ],
+    [
+     "pero la buscaba en la calle",
+     21.639
+    ],
+    [
+     "«Es que aquí hay más luz»",
+     22.919
+    ]
+   ]
+  },
+  {
+   "grafico": "f096_abrigo",
+   "a": 24.504,
+   "m": 29.73,
+   "b": 32.01,
+   "subs": [
+    [
+     "Come",
+     24.504
+    ],
+    [
+     "abrigo",
+     24.845
+    ],
+    [
+     "a Nasrudín lo ignoraron",
+     25.325
+    ],
+    [
+     "en un banquete por ir",
+     26.294
+    ],
+    [
+     "mal vestido",
+     27.22
+    ],
+    [
+     "Volvió con un abrigo",
+     27.886
+    ],
+    [
+     "fino y lo atendieron",
+     28.589
+    ],
+    [
+     "Le dio de comer al abrigo",
+     29.73
+    ],
+    [
+     "«a ti te invitaron»",
+     30.873
+    ]
+   ]
+  },
+  {
+   "grafico": "f096_plumas",
+   "a": 32.12,
+   "m": 37.064,
+   "b": 38.789,
+   "subs": [
+    [
+     "Las plumas al viento",
+     32.12
+    ],
+    [
+     "a un chismoso",
+     33.416
+    ],
+    [
+     "un sabio le pidió soltar",
+     34.155
+    ],
+    [
+     "al viento las plumas",
+     35.252
+    ],
+    [
+     "de una almohada",
+     36.19
+    ],
+    [
+     "Ahora",
+     37.064
+    ],
+    [
+     "recógelas todas",
+     37.656
+    ]
+   ]
+  }
+ ]
+}

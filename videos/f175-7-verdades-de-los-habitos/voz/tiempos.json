@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 36.498,
+ "puntos": [
+  {
+   "grafico": "f175_piloto",
+   "a": 0.0,
+   "m": 5.079,
+   "b": 5.079,
+   "subs": [
+    [
+     "Piloto automático",
+     0.0
+    ],
+    [
+     "casi la mitad de lo que haces",
+     1.128
+    ],
+    [
+     "cada día lo repites en el mismo",
+     2.278
+    ],
+    [
+     "lugar y sin pensarlo",
+     3.719
+    ]
+   ]
+  },
+  {
+   "grafico": "f175_21dias",
+   "a": 5.192,
+   "m": 10.562,
+   "b": 10.562,
+   "subs": [
+    [
+     "El mito de los 21 días",
+     5.192
+    ],
+    [
+     "en un estudio",
+     6.588
+    ],
+    [
+     "un hábito nuevo tardó",
+     7.31
+    ],
+    [
+     "unos 66 días en volverse",
+     8.176
+    ],
+    [
+     "automático",
+     9.894
+    ]
+   ]
+  },
+  {
+   "grafico": "f175_sientonces",
+   "a": 10.675,
+   "m": 15.98,
+   "b": 15.98,
+   "subs": [
+    [
+     "Plan si-entonces",
+     10.675
+    ],
+    [
+     "decir «si son las 7",
+     11.599
+    ],
+    [
+     "salgo a caminar» funciona",
+     12.783
+    ],
+    [
+     "mejor que solo decir",
+     13.954
+    ],
+    [
+     "«voy a hacer ejercicio»",
+     14.819
+    ]
+   ]
+  },
+  {
+   "grafico": "f175_tanque",
+   "a": 16.093,
+   "m": 21.124,
+   "b": 21.124,
+   "subs": [
+    [
+     "¿Se agota la voluntad?",
+     16.093
+    ],
+    [
+     "La famosa idea de que se gasta",
+     17.112
+    ],
+    [
+     "como gasolina no se pudo",
+     18.218
+    ],
+    [
+     "repetir en 23 laboratorios",
+     19.369
+    ]
+   ]
+  },
+  {
+   "grafico": "f175_tentacion",
+   "a": 21.237,
+   "m": 24.522,
+   "b": 26.029,
+   "subs": [
+    [
+     "Lejos de la tentación",
+     21.237
+    ],
+    [
+     "la gente con más autocontrol",
+     22.369
+    ],
+    [
+     "no resiste más",
+     23.585
+    ],
+    [
+     "Se pone menos tentaciones",
+     24.522
+    ],
+    [
+     "enfrente",
+     25.541
+    ]
+   ]
+  },
+  {
+   "grafico": "f175_atar",
+   "a": 26.142,
+   "m": 31.026,
+   "b": 31.026,
+   "subs": [
+    [
+     "Atar tentaciones",
+     26.142
+    ],
+    [
+     "quienes solo podían oír",
+     27.346
+    ],
+    [
+     "su audiolibro en el gimnasio",
+     28.267
+    ],
+    [
+     "fueron más a entrenar",
+     29.724
+    ]
+   ]
+  },
+  {
+   "grafico": "f175_cuenta",
+   "a": 31.139,
+   "m": 36.498,
+   "b": 36.498,
+   "subs": [
+    [
+     "Borrón y cuenta nueva",
+     31.139
+    ],
+    [
+     "los lunes",
+     32.306
+    ],
+    [
+     "al empezar el mes y después",
+     32.898
+    ],
+    [
+     "de tu cumpleaños",
+     34.157
+    ],
+    [
+     "la gente va más al gimnasio",
+     35.101
+    ]
+   ]
+  }
+ ]
+}

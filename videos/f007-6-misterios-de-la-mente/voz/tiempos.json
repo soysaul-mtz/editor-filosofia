@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 40.861,
+ "puntos": [
+  {
+   "grafico": "f007_dificil",
+   "a": 0.0,
+   "m": 6.136,
+   "b": 8.066,
+   "subs": [
+    [
+     "El problema difícil de la conciencia",
+     0.0
+    ],
+    [
+     "sabemos qué partes del cerebro",
+     1.877
+    ],
+    [
+     "se encienden",
+     3.496
+    ],
+    [
+     "pero no por qué se siente algo",
+     4.283
+    ],
+    [
+     "¿Cómo se vuelve experiencia",
+     6.136
+    ],
+    [
+     "la química?",
+     7.41
+    ]
+   ]
+  },
+  {
+   "grafico": "f007_zombi",
+   "a": 8.179,
+   "m": 13.322,
+   "b": 15.054,
+   "subs": [
+    [
+     "El zombi filosófico",
+     8.179
+    ],
+    [
+     "alguien idéntico a ti",
+     9.703
+    ],
+    [
+     "que habla y se ríe",
+     10.708
+    ],
+    [
+     "pero por dentro no siente nada",
+     11.662
+    ],
+    [
+     "¿Cómo notarías la diferencia?",
+     13.322
+    ]
+   ]
+  },
+  {
+   "grafico": "f007_murcielago",
+   "a": 15.167,
+   "m": 18.703,
+   "b": 21.986,
+   "subs": [
+    [
+     "El murciélago de Nagel",
+     15.167
+    ],
+    [
+     "puedes saber todo de cómo",
+     16.536
+    ],
+    [
+     "se guía con ecos",
+     17.719
+    ],
+    [
+     "y aun así nunca sabrás",
+     18.703
+    ],
+    [
+     "qué se siente ser murciélago",
+     20.129
+    ]
+   ]
+  },
+  {
+   "grafico": "f007_espectro",
+   "a": 22.099,
+   "m": 25.39,
+   "b": 27.676,
+   "subs": [
+    [
+     "El espectro invertido",
+     22.099
+    ],
+    [
+     "¿y si el rojo que tú",
+     23.274
+    ],
+    [
+     "ves es el verde que veo yo?",
+     23.996
+    ],
+    [
+     "Los dos le diríamos rojo",
+     25.39
+    ],
+    [
+     "y nunca lo sabríamos",
+     26.682
+    ]
+   ]
+  },
+  {
+   "grafico": "f007_teletransporte",
+   "a": 27.789,
+   "m": 32.662,
+   "b": 33.706,
+   "subs": [
+    [
+     "El teletransportador",
+     27.789
+    ],
+    [
+     "de Parfit",
+     28.896
+    ],
+    [
+     "una máquina te copia",
+     29.571
+    ],
+    [
+     "átomo por átomo en Marte",
+     30.315
+    ],
+    [
+     "y destruye el original",
+     31.4
+    ],
+    [
+     "¿El que llega eres tú?",
+     32.662
+    ]
+   ]
+  },
+  {
+   "grafico": "f007_dividido",
+   "a": 33.819,
+   "m": 38.475,
+   "b": 40.861,
+   "subs": [
+    [
+     "El cerebro dividido",
+     33.819
+    ],
+    [
+     "si separas las dos mitades",
+     35.085
+    ],
+    [
+     "del cerebro",
+     36.147
+    ],
+    [
+     "cada una sabe cosas que la otra",
+     36.703
+    ],
+    [
+     "no",
+     38.259
+    ],
+    [
+     "Una mano escoge un objeto",
+     38.475
+    ],
+    [
+     "que la boca no puede nombrar",
+     39.57
+    ]
+   ]
+  }
+ ]
+}

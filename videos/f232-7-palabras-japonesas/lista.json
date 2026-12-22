@@ -1,0 +1,75 @@
+{
+ "titulo": [
+  "7 palabras japonesas",
+  "sin traducción"
+ ],
+ "referencia": "",
+ "archivo": "232 - 7 palabras japonesas sin traducción.mp4",
+ "dice": {
+  "Ikigai": "Ikigái",
+  "Wabi-sabi": "Uábi sábi",
+  "Kintsugi": "Kintsúgui",
+  "Ichigo ichie": "Íchigo íchie",
+  "Mono no aware": "Móno no awáre",
+  "Tsundoku": "Tsundóku",
+  "Komorebi": "Komorébi"
+ },
+ "puntos": [
+  {
+   "grafico": "f232_ikigai",
+   "nombre": "Ikigai",
+   "voz": [
+    "Ikigai: tu razón para levantarte cada mañana.",
+    "No tiene que ser algo grande: basta con que sea tuyo."
+   ]
+  },
+  {
+   "grafico": "f232_wabisabi",
+   "nombre": "Wabi-sabi",
+   "voz": [
+    "Wabi-sabi: la belleza de lo imperfecto y de lo que envejece.",
+    "Una taza gastada tiene más historia que una nueva."
+   ]
+  },
+  {
+   "grafico": "f232_kintsugi",
+   "nombre": "Kintsugi",
+   "voz": [
+    "Kintsugi: reparar con oro una pieza rota.",
+    "La grieta no se esconde: se vuelve la parte más valiosa."
+   ]
+  },
+  {
+   "grafico": "f232_ichigo",
+   "nombre": "Ichigo ichie",
+   "voz": [
+    "Ichigo ichie: una vez, un encuentro.",
+    "Cada momento con alguien es único y no se va a repetir igual."
+   ]
+  },
+  {
+   "grafico": "f232_mononoaware",
+   "nombre": "Mono no aware",
+   "voz": [
+    "Mono no aware: la ternura por lo que dura poco, como la flor del cerezo.",
+    "Es bonita justo porque se acaba."
+   ]
+  },
+  {
+   "grafico": "f232_tsundoku",
+   "nombre": "Tsundoku",
+   "voz": [
+    "Tsundoku: comprar libros y dejarlos apilados sin leer.",
+    "Si te pasa, ya tiene nombre."
+   ]
+  },
+  {
+   "grafico": "f232_komorebi",
+   "nombre": "Komorebi",
+   "voz": [
+    "Komorebi: la luz del sol que se cuela entre las hojas de los árboles.",
+    "Es tan bonita que le dieron su propia palabra."
+   ]
+  }
+ ]
+}

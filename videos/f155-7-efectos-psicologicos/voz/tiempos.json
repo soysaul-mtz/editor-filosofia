@@ -1,0 +1,178 @@
+{
+ "boceto": false,
+ "voz_s": 32.749,
+ "puntos": [
+  {
+   "grafico": "f155_zeigarnik",
+   "a": 0.0,
+   "m": 4.358,
+   "b": 4.358,
+   "subs": [
+    [
+     "Efecto Zeigarnik",
+     0.0
+    ],
+    [
+     "recuerdas mucho mejor",
+     1.333
+    ],
+    [
+     "lo que dejaste a medias",
+     2.243
+    ],
+    [
+     "que lo que ya terminaste",
+     3.25
+    ]
+   ]
+  },
+  {
+   "grafico": "f155_pigmalion",
+   "a": 4.471,
+   "m": 8.635,
+   "b": 8.635,
+   "subs": [
+    [
+     "Efecto Pigmalión",
+     4.471
+    ],
+    [
+     "la gente rinde más cuando alguien",
+     6.032
+    ],
+    [
+     "espera mucho de ella",
+     7.434
+    ]
+   ]
+  },
+  {
+   "grafico": "f155_barnum",
+   "a": 8.748,
+   "m": 13.416,
+   "b": 13.416,
+   "subs": [
+    [
+     "Efecto Barnum",
+     8.748
+    ],
+    [
+     "crees que una descripción",
+     9.823
+    ],
+    [
+     "vaga",
+     10.885
+    ],
+    [
+     "como la de un horóscopo",
+     11.214
+    ],
+    [
+     "habla justo de ti",
+     12.251
+    ]
+   ]
+  },
+  {
+   "grafico": "f155_espectador",
+   "a": 13.529,
+   "m": 17.705,
+   "b": 19.945,
+   "subs": [
+    [
+     "Efecto espectador",
+     13.529
+    ],
+    [
+     "entre más gente ve una emergencia",
+     14.583
+    ],
+    [
+     "menos probable es que alguien",
+     16.261
+    ],
+    [
+     "ayude",
+     17.333
+    ],
+    [
+     "Si necesitas ayuda",
+     17.705
+    ],
+    [
+     "señala a una persona",
+     18.716
+    ]
+   ]
+  },
+  {
+   "grafico": "f155_franklin",
+   "a": 20.058,
+   "m": 24.147,
+   "b": 24.147,
+   "subs": [
+    [
+     "Efecto Ben Franklin",
+     20.058
+    ],
+    [
+     "le caes mejor a alguien",
+     21.616
+    ],
+    [
+     "después de que él te hace",
+     22.481
+    ],
+    [
+     "un favor",
+     23.588
+    ]
+   ]
+  },
+  {
+   "grafico": "f155_exposicion",
+   "a": 24.261,
+   "m": 28.501,
+   "b": 28.501,
+   "subs": [
+    [
+     "Efecto de mera exposición",
+     24.261
+    ],
+    [
+     "algo te gusta más solo",
+     25.871
+    ],
+    [
+     "porque lo has visto muchas veces",
+     26.79
+    ]
+   ]
+  },
+  {
+   "grafico": "f155_reflector",
+   "a": 28.614,
+   "m": 30.932,
+   "b": 32.749,
+   "subs": [
+    [
+     "Efecto reflector",
+     28.614
+    ],
+    [
+     "crees que todos se fijan en ti",
+     29.685
+    ],
+    [
+     "En realidad",
+     30.932
+    ],
+    [
+     "casi nadie lo nota",
+     31.578
+    ]
+   ]
+  }
+ ]
+}

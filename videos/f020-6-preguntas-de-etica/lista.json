@@ -1,0 +1,14 @@
+{
+ "titulo": ["6 preguntas de ética", "sin respuesta fácil"],
+ "referencia": "",
+ "archivo": "020 - 6 preguntas de ética sin respuesta fácil.mp4",
+ "dice": {"Bentham": "Béntam", "Bernard Williams": "Bernard Wíliams", "Omelas": "Omélas", "Le Guin": "Le Guín"},
+ "puntos": [
+  {"grafico": "f020_animales", "nombre": "¿Los animales sufren?", "voz": ["¿Los animales sufren? Bentham dijo que la pregunta no es si pueden razonar ni si pueden hablar.", "Es si pueden sufrir."]},
+  {"grafico": "f020_recuerdo", "nombre": "¿Borrarías un recuerdo?", "voz": ["¿Borrarías un recuerdo? La ciencia ya estudia cómo quitarle el dolor a un recuerdo.", "Pero sin ese dolor, ¿seguirías siendo tú?"]},
+  {"grafico": "f020_genes", "nombre": "¿Hijos a la carta?", "voz": ["¿Hijos a la carta? En 2018 nacieron en China las primeras bebés con genes editados.", "¿Elegirías cómo va a ser tu hijo?"]},
+  {"grafico": "f020_eterno", "nombre": "¿Vivir para siempre?", "voz": ["¿Vivir para siempre? El filósofo Bernard Williams pensaba que una vida sin final acabaría en aburrimiento.", "Lo que se acaba es lo que vale."]},
+  {"grafico": "f020_omelas", "nombre": "La ciudad de Omelas", "voz": ["La ciudad de Omelas: todos son felices, pero esa dicha depende de un niño encerrado en un sótano.", "En el cuento de Le Guin, algunos se van."]},
+  {"grafico": "f020_clon", "nombre": "¿El clon es tu perro?", "voz": ["¿El clon es tu perro? Ya hay quien clona a su mascota cuando se muere.", "Tiene el mismo ADN, pero no te recuerda."]}
+ ]
+}

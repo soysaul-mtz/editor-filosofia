@@ -1,0 +1,15 @@
+{
+ "titulo": ["7 filosofías", "para lo que te falta"],
+ "referencia": "",
+ "archivo": "080 - 7 filosofías para lo que te falta.mp4",
+ "dice": {"Kierkegaard": "Kírkegor"},
+ "puntos": [
+  {"grafico": "f080_epicuro", "nombre": "Epicureísmo", "voz": ["Si te falta alegría, estudia epicureísmo.", "La felicidad cabe en poco: pan, agua y buenos amigos."], "falta": "alegría", "revela": "epicureísmo"},
+  {"grafico": "f080_cinismo", "nombre": "Cinismo", "voz": ["Si te falta libertad, estudia cinismo.", "Diógenes vivía en una tinaja: entre menos necesitas, más libre eres."], "falta": "libertad", "revela": "cinismo"},
+  {"grafico": "f080_tao", "nombre": "Taoísmo", "voz": ["Si te falta paciencia, estudia taoísmo.", "El agua es lo más suave que existe, y aun así vence a la roca."], "falta": "paciencia", "revela": "taoísmo"},
+  {"grafico": "f080_zen", "nombre": "Zen", "voz": ["Si te falta presencia, estudia zen.", "Cuando comas, solo come; cuando camines, solo camina."], "falta": "presencia", "revela": "zen"},
+  {"grafico": "f080_kierkegaard", "nombre": "Kierkegaard", "voz": ["Si te falta valor para decidir, estudia a Kierkegaard.", "La angustia es el vértigo de la libertad: si te da miedo elegir, es porque eres libre."], "falta": "valor", "revela": "Kierkegaard"},
+  {"grafico": "f080_spinoza", "nombre": "Spinoza", "voz": ["Si te falta control, estudia a Spinoza.", "Una emoción deja de dominarte cuando la entiendes."], "falta": "control", "revela": "Spinoza"},
+  {"grafico": "f080_confucio", "nombre": "Confucio", "voz": ["Si te falta orden, estudia a Confucio.", "Primero pon orden en ti, luego en tu casa y luego en lo demás."], "falta": "orden", "revela": "Confucio"}
+ ]
+}

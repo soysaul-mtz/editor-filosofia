@@ -1,0 +1,62 @@
+{
+ "titulo": [
+  "6 misterios de la mente",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "007 - 6 misterios de la mente que NO conoces.mp4",
+ "dice": {
+  "Nagel": "Néiguel",
+  "Parfit": "Párfit"
+ },
+ "puntos": [
+  {
+   "grafico": "f007_dificil",
+   "nombre": "El problema difícil",
+   "voz": [
+    "El problema difícil de la conciencia: sabemos qué partes del cerebro se encienden, pero no por qué se siente algo.",
+    "¿Cómo se vuelve experiencia la química?"
+   ]
+  },
+  {
+   "grafico": "f007_zombi",
+   "nombre": "El zombi filosófico",
+   "voz": [
+    "El zombi filosófico: alguien idéntico a ti, que habla y se ríe, pero por dentro no siente nada.",
+    "¿Cómo notarías la diferencia?"
+   ]
+  },
+  {
+   "grafico": "f007_murcielago",
+   "nombre": "El murciélago de Nagel",
+   "voz": [
+    "El murciélago de Nagel: puedes saber todo de cómo se guía con ecos,",
+    "y aun así nunca sabrás qué se siente ser murciélago."
+   ]
+  },
+  {
+   "grafico": "f007_espectro",
+   "nombre": "El espectro invertido",
+   "voz": [
+    "El espectro invertido: ¿y si el rojo que tú ves es el verde que veo yo?",
+    "Los dos le diríamos rojo y nunca lo sabríamos."
+   ]
+  },
+  {
+   "grafico": "f007_teletransporte",
+   "nombre": "El teletransportador",
+   "voz": [
+    "El teletransportador de Parfit: una máquina te copia átomo por átomo en Marte y destruye el original.",
+    "¿El que llega eres tú?"
+   ]
+  },
+  {
+   "grafico": "f007_dividido",
+   "nombre": "El cerebro dividido",
+   "voz": [
+    "El cerebro dividido: si separas las dos mitades del cerebro, cada una sabe cosas que la otra no.",
+    "Una mano escoge un objeto que la boca no puede nombrar."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "boceto": false,
+ "voz_s": 40.084,
+ "puntos": [
+  {
+   "grafico": "carlson",
+   "a": 0.0,
+   "m": 4.103,
+   "b": 9.098,
+   "subs": [
+    [
+     "Ley de Carlson",
+     0.0
+    ],
+    [
+     "un trabajo interrumpido",
+     0.878
+    ],
+    [
+     "cuesta muchísimo más que uno",
+     1.951
+    ],
+    [
+     "hecho de corrido",
+     3.309
+    ],
+    [
+     "Cada vez que miras el celular",
+     4.103
+    ],
+    [
+     "no pierdes 2 minutos",
+     5.144
+    ],
+    [
+     "pierdes los 20 que tardas",
+     6.429
+    ],
+    [
+     "en volver a concentrarte",
+     7.699
+    ]
+   ]
+  },
+  {
+   "grafico": "illich",
+   "a": 9.211,
+   "m": 13.623,
+   "b": 17.298,
+   "subs": [
+    [
+     "Ley de Illich",
+     9.211
+    ],
+    [
+     "a partir de cierto punto",
+     10.009
+    ],
+    [
+     "cuantas más horas le echas",
+     11.139
+    ],
+    [
+     "peor lo haces",
+     12.55
+    ],
+    [
+     "Reventarte a trabajar",
+     13.623
+    ],
+    [
+     "no es disciplina",
+     14.575
+    ],
+    [
+     "es no saber parar a tiempo",
+     15.547
+    ]
+   ]
+  },
+  {
+   "grafico": "pareto",
+   "a": 17.411,
+   "m": 21.42,
+   "b": 23.864,
+   "subs": [
+    [
+     "Ley de Pareto",
+     17.411
+    ],
+    [
+     "el 80% de tus resultados",
+     18.507
+    ],
+    [
+     "sale del 20% de lo que haces",
+     19.744
+    ],
+    [
+     "El resto del día te lo pasas",
+     21.42
+    ],
+    [
+     "ocupado en lo que no cambia nada",
+     22.471
+    ]
+   ]
+  },
+  {
+   "grafico": "moore",
+   "a": 23.977,
+   "m": 28.165,
+   "b": 31.543,
+   "subs": [
+    [
+     "Ley de Moore",
+     23.977
+    ],
+    [
+     "la potencia de los chips",
+     24.622
+    ],
+    [
+     "se duplica cada 2 años",
+     25.641
+    ],
+    [
+     "sin que se note el cambio",
+     27.005
+    ],
+    [
+     "Igual que tú",
+     28.165
+    ],
+    [
+     "mejoras un poco cada día",
+     28.804
+    ],
+    [
+     "y al año no te reconoces",
+     30.042
+    ]
+   ]
+  },
+  {
+   "grafico": "hofstadter",
+   "a": 31.656,
+   "m": 36.226,
+   "b": 40.084,
+   "subs": [
+    [
+     "Ley de Hofstadter",
+     31.656
+    ],
+    [
+     "todo tarda más de lo que crees",
+     33.02
+    ],
+    [
+     "incluso contando con que va",
+     34.352
+    ],
+    [
+     "a tardar más",
+     35.481
+    ],
+    [
+     "Y por eso abandonas",
+     36.226
+    ],
+    [
+     "porque esperas en una semana",
+     37.257
+    ],
+    [
+     "lo que se cocina en un año entero",
+     38.493
+    ]
+   ]
+  }
+ ]
+}

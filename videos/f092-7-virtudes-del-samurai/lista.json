@@ -1,0 +1,68 @@
+{
+ "titulo": [
+  "Las 7 virtudes del samurái",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "092 - Las 7 virtudes del samurái que NO conoces.mp4",
+ "dice": {
+  "bushidō": "bushidó"
+ },
+ "puntos": [
+  {
+   "grafico": "f092_hueso",
+   "nombre": "Rectitud",
+   "voz": [
+    "Rectitud: el bushidō, el código samurái, la llamaba el hueso que te sostiene de pie.",
+    "Sin ella, ni el talento ni el estudio hacen a un samurái."
+   ]
+  },
+  {
+   "grafico": "f092_valor",
+   "nombre": "Valor",
+   "voz": [
+    "Valor: ver lo que es justo y no hacerlo es falta de valor.",
+    "Lo dijo Confucio, y el samurái lo hizo regla."
+   ]
+  },
+  {
+   "grafico": "f092_compasion",
+   "nombre": "Compasión",
+   "voz": [
+    "Compasión: al más fuerte se le exigía ser el más compasivo.",
+    "La llamaban la ternura del guerrero."
+   ]
+  },
+  {
+   "grafico": "f092_sombrilla",
+   "nombre": "Cortesía",
+   "voz": [
+    "Cortesía: si tú no traías sombrilla, el samurái cerraba la suya para quedarse al sol contigo."
+   ]
+  },
+  {
+   "grafico": "f092_palabra",
+   "nombre": "Sinceridad",
+   "voz": [
+    "Sinceridad: el samurái no necesitaba firmar nada.",
+    "Bastaba decir «palabra de samurái»."
+   ]
+  },
+  {
+   "grafico": "f092_arbol",
+   "nombre": "Honor",
+   "voz": [
+    "Honor: decían que la deshonra es como la herida en un árbol.",
+    "El tiempo no la borra, la agranda."
+   ]
+  },
+  {
+   "grafico": "f092_calma",
+   "nombre": "Dominio de sí",
+   "voz": [
+    "Dominio de sí: no mostraba en la cara ni el enojo ni la alegría.",
+    "Sentía todo, pero no lo mandaba lo que sentía."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "titulo": [
+  "7 ideas de Camus",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "089 - 7 ideas de Camus que NO conoces.mp4",
+ "dice": {
+  "Camus": "Camú"
+ },
+ "puntos": [
+  {
+   "grafico": "f089_absurdo",
+   "nombre": "El absurdo",
+   "voz": [
+    "El absurdo: tú le pides sentido al mundo y el mundo se queda callado.",
+    "De ese choque nace el absurdo."
+   ]
+  },
+  {
+   "grafico": "f089_sisifo",
+   "nombre": "Sísifo feliz",
+   "voz": [
+    "Sísifo feliz: condenado a subir una piedra que siempre vuelve a caer.",
+    "Camus dijo: hay que imaginar a Sísifo feliz."
+   ]
+  },
+  {
+   "grafico": "f089_verano",
+   "nombre": "Un verano invencible",
+   "voz": [
+    "Un verano invencible: en medio del invierno, descubrió que había en él un verano invencible."
+   ]
+  },
+  {
+   "grafico": "f089_portero",
+   "nombre": "El portero",
+   "voz": [
+    "El portero: Camus jugó de portero en Argelia.",
+    "Dijo que lo que sabía de moral se lo debía al futbol."
+   ]
+  },
+  {
+   "grafico": "f089_extranjero",
+   "nombre": "El extranjero",
+   "voz": [
+    "El extranjero: en su novela condenan a un hombre, en parte, por no llorar en el entierro de su madre."
+   ]
+  },
+  {
+   "grafico": "f089_peste",
+   "nombre": "La peste",
+   "voz": [
+    "La peste: contra la peste, la única arma es la honestidad.",
+    "Es decir, hacer bien tu trabajo."
+   ]
+  },
+  {
+   "grafico": "f089_presente",
+   "nombre": "Darlo todo al presente",
+   "voz": [
+    "Darlo todo al presente: la verdadera generosidad con el futuro es darlo todo hoy."
+   ]
+  }
+ ]
+}

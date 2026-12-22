@@ -1,0 +1,198 @@
+{
+ "boceto": true,
+ "voz_s": 37.413,
+ "puntos": [
+  {
+   "grafico": "f258_peras",
+   "a": 0.0,
+   "m": 4.22,
+   "b": 5.852,
+   "subs": [
+    [
+     "Las peras de Agustín",
+     0.0
+    ],
+    [
+     "de joven robó peras que ni",
+     1.092
+    ],
+    [
+     "se comió",
+     2.433
+    ],
+    [
+     "se las tiró a los cerdos",
+     2.88
+    ],
+    [
+     "Le gustaba hacer lo prohibido",
+     4.22
+    ]
+   ]
+  },
+  {
+   "grafico": "f258_volante",
+   "a": 5.965,
+   "m": 10.731,
+   "b": 13.058,
+   "subs": [
+    [
+     "El hombre volante",
+     5.965
+    ],
+    [
+     "Avicena imaginó a un hombre",
+     6.908
+    ],
+    [
+     "flotando",
+     8.298
+    ],
+    [
+     "con los ojos tapados",
+     8.795
+    ],
+    [
+     "y sin tocar nada",
+     9.838
+    ],
+    [
+     "Aun sin sentir su cuerpo",
+     10.731
+    ],
+    [
+     "sabría que existe",
+     12.022
+    ]
+   ]
+  },
+  {
+   "grafico": "f258_comentador",
+   "a": 13.171,
+   "m": 17.044,
+   "b": 19.42,
+   "subs": [
+    [
+     "El Comentador",
+     13.171
+    ],
+    [
+     "así llamaban en Europa",
+     13.916
+    ],
+    [
+     "a Averroes",
+     15.058
+    ],
+    [
+     "por explicar a Aristóteles",
+     15.653
+    ],
+    [
+     "Para él",
+     17.044
+    ],
+    [
+     "la verdad no contradice",
+     17.491
+    ],
+    [
+     "a la verdad",
+     18.682
+    ]
+   ]
+  },
+  {
+   "grafico": "f258_escalera",
+   "a": 19.533,
+   "m": 22.015,
+   "b": 24.888,
+   "subs": [
+    [
+     "La escalera de Maimónides",
+     19.533
+    ],
+    [
+     "ocho grados de ayudar",
+     20.824
+    ],
+    [
+     "El más alto es ayudar",
+     22.015
+    ],
+    [
+     "a alguien a valerse por sí mismo",
+     23.108
+    ]
+   ]
+  },
+  {
+   "grafico": "f258_sino",
+   "a": 25.001,
+   "m": 27.93,
+   "b": 30.803,
+   "subs": [
+    [
+     "Sí y no",
+     25.001
+    ],
+    [
+     "Abelardo mostró dónde",
+     25.448
+    ],
+    [
+     "se contradecían los sabios",
+     26.491
+    ],
+    [
+     "Dudando llegamos a preguntar",
+     27.93
+    ],
+    [
+     "preguntando",
+     29.37
+    ],
+    [
+     "a la verdad",
+     30.066
+    ]
+   ]
+  },
+  {
+   "grafico": "f258_buey",
+   "a": 30.916,
+   "m": 34.441,
+   "b": 37.413,
+   "subs": [
+    [
+     "El buey mudo",
+     30.916
+    ],
+    [
+     "así le decían a Tomás",
+     31.611
+    ],
+    [
+     "de Aquino",
+     32.704
+    ],
+    [
+     "porque casi no hablaba",
+     33.2
+    ],
+    [
+     "Su maestro dijo",
+     34.441
+    ],
+    [
+     "sus mugidos se oirán",
+     35.286
+    ],
+    [
+     "en el mundo entero",
+     36.328
+    ]
+   ]
+  }
+ ]
+}

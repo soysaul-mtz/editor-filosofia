@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 39.39,
+ "puntos": [
+  {
+   "grafico": "f094_talcual",
+   "a": 0.0,
+   "m": 6.553,
+   "b": 8.584,
+   "subs": [
+    [
+     "Descríbelo tal cual",
+     0.0
+    ],
+    [
+     "para Marco Aurelio",
+     1.24
+    ],
+    [
+     "el vino fino era jugo",
+     2.105
+    ],
+    [
+     "de uva",
+     3.442
+    ],
+    [
+     "y la púrpura",
+     3.906
+    ],
+    [
+     "lana con sangre de caracol",
+     4.818
+    ],
+    [
+     "Así",
+     6.553
+    ],
+    [
+     "lo que deseas pierde",
+     6.849
+    ],
+    [
+     "su brillo",
+     8.013
+    ]
+   ]
+  },
+  {
+   "grafico": "f094_impide",
+   "a": 8.697,
+   "m": 12.682,
+   "b": 14.966,
+   "subs": [
+    [
+     "Si nada lo impide",
+     8.697
+    ],
+    [
+     "Séneca planeaba así",
+     9.642
+    ],
+    [
+     "«navegaré",
+     10.826
+    ],
+    [
+     "si nada lo impide»",
+     11.571
+    ],
+    [
+     "Si algo falla",
+     12.682
+    ],
+    [
+     "ya lo tenías contado",
+     13.559
+    ]
+   ]
+  },
+  {
+   "grafico": "f094_testigo",
+   "a": 15.079,
+   "m": 19.107,
+   "b": 21.473,
+   "subs": [
+    [
+     "Alguien que te mire",
+     15.079
+    ],
+    [
+     "Séneca aconsejaba vivir",
+     16.154
+    ],
+    [
+     "como si alguien que admiras",
+     17.205
+    ],
+    [
+     "te estuviera viendo",
+     18.278
+    ],
+    [
+     "Con testigo",
+     19.107
+    ],
+    [
+     "muchas faltas no pasan",
+     19.72
+    ]
+   ]
+  },
+  {
+   "grafico": "f094_orejas",
+   "a": 21.586,
+   "m": 25.59,
+   "b": 27.245,
+   "subs": [
+    [
+     "Dos orejas y una boca",
+     21.586
+    ],
+    [
+     "Zenón decía que por algo",
+     23.015
+    ],
+    [
+     "tenemos dos orejas y una sola",
+     23.957
+    ],
+    [
+     "boca",
+     25.227
+    ],
+    [
+     "Escucha el doble de lo que hablas",
+     25.59
+    ]
+   ]
+  },
+  {
+   "grafico": "f094_quien",
+   "a": 27.358,
+   "m": 30.961,
+   "b": 32.811,
+   "subs": [
+    [
+     "Primero",
+     27.358
+    ],
+    [
+     "quién quieres ser",
+     27.767
+    ],
+    [
+     "Epicteto pedía decidir",
+     28.693
+    ],
+    [
+     "eso antes que nada",
+     29.876
+    ],
+    [
+     "Lo que haces cada día",
+     30.961
+    ],
+    [
+     "sale de ahí",
+     32.004
+    ]
+   ]
+  },
+  {
+   "grafico": "f094_ninguna",
+   "a": 32.925,
+   "m": 37.665,
+   "b": 39.39,
+   "subs": [
+    [
+     "En todas partes",
+     32.925
+    ],
+    [
+     "en ninguna",
+     33.866
+    ],
+    [
+     "para Séneca",
+     34.64
+    ],
+    [
+     "quien está en todas partes",
+     35.286
+    ],
+    [
+     "no está en ninguna",
+     36.567
+    ],
+    [
+     "Pocos libros",
+     37.665
+    ],
+    [
+     "pero a fondo",
+     38.388
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "boceto": true,
+ "voz_s": 34.732,
+ "puntos": [
+  {
+   "grafico": "f103_cristal",
+   "a": 0.0,
+   "m": 5.362,
+   "b": 7.242,
+   "subs": [
+    [
+     "La cristalización",
+     0.0
+    ],
+    [
+     "Stendhal contó que una rama",
+     0.943
+    ],
+    [
+     "seca",
+     2.334
+    ],
+    [
+     "echada en una mina de sal",
+     2.632
+    ],
+    [
+     "sale cubierta de cristales",
+     3.972
+    ],
+    [
+     "Así llenas de brillos",
+     5.362
+    ],
+    [
+     "a quien amas",
+     6.455
+    ]
+   ]
+  },
+  {
+   "grafico": "f103_atencion",
+   "a": 7.355,
+   "m": 11.923,
+   "b": 13.554,
+   "subs": [
+    [
+     "Cosa de atención",
+     7.355
+    ],
+    [
+     "para Ortega y Gasset",
+     8.199
+    ],
+    [
+     "enamorarse es fijar la atención",
+     9.291
+    ],
+    [
+     "en una sola persona",
+     10.88
+    ],
+    [
+     "hasta que lo demás desaparece",
+     11.923
+    ]
+   ]
+  },
+  {
+   "grafico": "f103_direccion",
+   "a": 13.667,
+   "m": 17.689,
+   "b": 19.817,
+   "subs": [
+    [
+     "La misma dirección",
+     13.667
+    ],
+    [
+     "Saint-Exupéry escribió",
+     14.611
+    ],
+    [
+     "que amar no es mirarse",
+     15.753
+    ],
+    [
+     "el uno al otro",
+     16.895
+    ],
+    [
+     "sino mirar juntos en la misma",
+     17.689
+    ],
+    [
+     "dirección",
+     19.179
+    ]
+   ]
+  },
+  {
+   "grafico": "f103_soledades",
+   "a": 19.93,
+   "m": 24.54,
+   "b": 24.54,
+   "subs": [
+    [
+     "Dos soledades",
+     19.93
+    ],
+    [
+     "para Rilke",
+     20.675
+    ],
+    [
+     "el amor son dos soledades",
+     21.271
+    ],
+    [
+     "que se cuidan",
+     22.562
+    ],
+    [
+     "se tocan y se saludan",
+     23.306
+    ]
+   ]
+  },
+  {
+   "grafico": "f103_amable",
+   "a": 24.653,
+   "m": 27.335,
+   "b": 29.164,
+   "subs": [
+    [
+     "Para ser amado",
+     24.653
+    ],
+    [
+     "Ovidio lo escribió hace",
+     25.448
+    ],
+    [
+     "dos mil años",
+     26.64
+    ],
+    [
+     "si quieres que te amen",
+     27.335
+    ],
+    [
+     "sé amable",
+     28.526
+    ]
+   ]
+  },
+  {
+   "grafico": "f103_cautela",
+   "a": 29.278,
+   "m": 34.732,
+   "b": 34.732,
+   "subs": [
+    [
+     "Cuidarte de más",
+     29.278
+    ],
+    [
+     "Bertrand Russell escribió",
+     30.072
+    ],
+    [
+     "que la cautela en el amor",
+     31.363
+    ],
+    [
+     "es quizá lo más fatal",
+     32.604
+    ],
+    [
+     "para la felicidad",
+     33.697
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "titulo": ["6 palabras griegas", "sin traducción"],
+ "referencia": "",
+ "archivo": "228 - 6 palabras griegas sin traducción.mp4",
+ "puntos": [
+  {"grafico": "f228_eudaimonia", "nombre": "Eudaimonía", "voz": ["Eudaimonía: no es la felicidad de un rato, es una vida bien vivida.", "Para Aristóteles, la meta de todo lo que haces."]},
+  {"grafico": "f228_arete", "nombre": "Areté", "voz": ["Areté: la excelencia de cada cosa.", "La de un cuchillo es cortar bien; la tuya, llegar a lo mejor que puedes ser."]},
+  {"grafico": "f228_kairos", "nombre": "Kairós", "voz": ["Kairós: no es el tiempo del reloj, es el momento justo.", "Si llegas antes o después, se te va."]},
+  {"grafico": "f228_ataraxia", "nombre": "Ataraxia", "voz": ["Ataraxia: la paz de una mente que nada sacude.", "Para Epicuro, era el placer más alto."]},
+  {"grafico": "f228_fronesis", "nombre": "Frónesis", "voz": ["Frónesis: la sabiduría práctica.", "No basta con saber qué es lo correcto: hay que saber hacerlo en cada caso."]},
+  {"grafico": "f228_filautia", "nombre": "Filautía", "voz": ["Filautía: el amor propio.", "Aristóteles distinguía el sano, que te hace mejor, del egoísta, que solo toma para sí."]}
+ ]
+}

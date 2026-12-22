@@ -1,0 +1,218 @@
+{
+ "boceto": false,
+ "voz_s": 40.479,
+ "puntos": [
+  {
+   "grafico": "f240_narciso",
+   "a": 0.0,
+   "m": 4.229,
+   "b": 6.895,
+   "subs": [
+    [
+     "Narciso",
+     0.0
+    ],
+    [
+     "se enamoró de su reflejo",
+     0.71
+    ],
+    [
+     "en el agua y no pudo",
+     2.079
+    ],
+    [
+     "dejar de mirarlo",
+     3.157
+    ],
+    [
+     "Quien solo se mira a sí",
+     4.229
+    ],
+    [
+     "mismo",
+     5.292
+    ],
+    [
+     "se queda solo",
+     5.826
+    ]
+   ]
+  },
+  {
+   "grafico": "f240_icaro",
+   "a": 7.008,
+   "m": 10.304,
+   "b": 12.148,
+   "subs": [
+    [
+     "Ícaro",
+     7.008
+    ],
+    [
+     "con alas de cera voló",
+     7.499
+    ],
+    [
+     "tan cerca del sol que se derritieron",
+     8.375
+    ],
+    [
+     "La ambición sin medida",
+     10.304
+    ],
+    [
+     "te tumba",
+     11.51
+    ]
+   ]
+  },
+  {
+   "grafico": "f240_pandora",
+   "a": 12.262,
+   "m": 15.705,
+   "b": 17.403,
+   "subs": [
+    [
+     "La caja de Pandora",
+     12.262
+    ],
+    [
+     "al abrirla salieron todos",
+     13.48
+    ],
+    [
+     "los males del mundo",
+     14.663
+    ],
+    [
+     "Pero adentro se quedó",
+     15.705
+    ],
+    [
+     "la esperanza",
+     16.669
+    ]
+   ]
+  },
+  {
+   "grafico": "f240_tantalo",
+   "a": 17.516,
+   "m": 21.157,
+   "b": 23.275,
+   "subs": [
+    [
+     "Tántalo",
+     17.516
+    ],
+    [
+     "el agua y la fruta se alejaban",
+     18.147
+    ],
+    [
+     "cada vez que quería tomarlas",
+     19.603
+    ],
+    [
+     "Así se siente desear",
+     21.157
+    ],
+    [
+     "siempre lo que falta",
+     22.11
+    ]
+   ]
+  },
+  {
+   "grafico": "f240_midas",
+   "a": 23.388,
+   "m": 26.581,
+   "b": 28.561,
+   "subs": [
+    [
+     "El rey Midas",
+     23.388
+    ],
+    [
+     "todo lo que tocaba se volvía",
+     24.26
+    ],
+    [
+     "oro",
+     25.279
+    ],
+    [
+     "hasta la comida",
+     25.587
+    ],
+    [
+     "Lo que más deseas puede",
+     26.581
+    ],
+    [
+     "ser tu castigo",
+     27.669
+    ]
+   ]
+  },
+  {
+   "grafico": "f240_casandra",
+   "a": 28.674,
+   "m": 31.293,
+   "b": 33.388,
+   "subs": [
+    [
+     "Casandra",
+     28.674
+    ],
+    [
+     "veía el futuro",
+     29.329
+    ],
+    [
+     "pero nadie le creía",
+     30.15
+    ],
+    [
+     "Tener razón no basta",
+     31.293
+    ],
+    [
+     "si nadie te escucha",
+     32.355
+    ]
+   ]
+  },
+  {
+   "grafico": "f240_procusto",
+   "a": 33.501,
+   "m": 37.501,
+   "b": 40.479,
+   "subs": [
+    [
+     "El lecho de Procusto",
+     33.501
+    ],
+    [
+     "estiraba o cortaba a sus huéspedes",
+     34.772
+    ],
+    [
+     "para que cupieran en su cama",
+     36.228
+    ],
+    [
+     "Como tú cuando fuerzas",
+     37.501
+    ],
+    [
+     "la realidad para que quepa",
+     38.618
+    ],
+    [
+     "en tus ideas",
+     39.735
+    ]
+   ]
+  }
+ ]
+}

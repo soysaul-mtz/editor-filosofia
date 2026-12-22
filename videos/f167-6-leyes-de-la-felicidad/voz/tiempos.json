@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 39.558,
+ "puntos": [
+  {
+   "grafico": "f167_adaptacion",
+   "a": 0.0,
+   "m": 5.7,
+   "b": 5.7,
+   "subs": [
+    [
+     "Adaptación hedónica",
+     0.0
+    ],
+    [
+     "lo nuevo te emociona",
+     1.472
+    ],
+    [
+     "pero en unos meses se vuelve",
+     2.533
+    ],
+    [
+     "normal y regresas a como estabas",
+     3.673
+    ]
+   ]
+  },
+  {
+   "grafico": "f167_gratitud",
+   "a": 5.814,
+   "m": 11.936,
+   "b": 11.936,
+   "subs": [
+    [
+     "Efecto de la gratitud",
+     5.814
+    ],
+    [
+     "en un estudio",
+     7.166
+    ],
+    [
+     "quienes anotaban cada semana",
+     7.839
+    ],
+    [
+     "cosas por agradecer se sentían",
+     9.0
+    ],
+    [
+     "mejor con su vida",
+     10.763
+    ]
+   ]
+  },
+  {
+   "grafico": "f167_bronce",
+   "a": 12.049,
+   "m": 17.122,
+   "b": 21.032,
+   "subs": [
+    [
+     "Bronce contra plata",
+     12.049
+    ],
+    [
+     "en las Olimpiadas",
+     13.505
+    ],
+    [
+     "los de bronce se ven",
+     14.525
+    ],
+    [
+     "más felices que los de plata",
+     15.465
+    ],
+    [
+     "El de plata piensa en el oro",
+     17.122
+    ],
+    [
+     "el de bronce",
+     18.484
+    ],
+    [
+     "en que casi se queda",
+     19.275
+    ],
+    [
+     "sin nada",
+     20.403
+    ]
+   ]
+  },
+  {
+   "grafico": "f167_flujo",
+   "a": 21.145,
+   "m": 26.09,
+   "b": 26.09,
+   "subs": [
+    [
+     "Estado de flujo",
+     21.145
+    ],
+    [
+     "eres más feliz cuando un reto",
+     22.109
+    ],
+    [
+     "está justo a tu medida",
+     23.336
+    ],
+    [
+     "y se te olvida la hora",
+     24.659
+    ]
+   ]
+  },
+  {
+   "grafico": "f167_dar",
+   "a": 26.204,
+   "m": 31.82,
+   "b": 31.82,
+   "subs": [
+    [
+     "Gastar en otros",
+     26.204
+    ],
+    [
+     "en un experimento",
+     27.054
+    ],
+    [
+     "quien gastaba un dinero",
+     28.014
+    ],
+    [
+     "en alguien más acababa",
+     28.793
+    ],
+    [
+     "el día más feliz que quien",
+     29.754
+    ],
+    [
+     "lo gastaba en sí mismo",
+     30.762
+    ]
+   ]
+  },
+  {
+   "grafico": "f167_harvard",
+   "a": 31.933,
+   "m": 35.897,
+   "b": 39.558,
+   "subs": [
+    [
+     "El estudio de Harvard",
+     31.933
+    ],
+    [
+     "sigue a cientos de personas",
+     33.218
+    ],
+    [
+     "desde 1938",
+     34.358
+    ],
+    [
+     "Lo que más predice una vida",
+     35.897
+    ],
+    [
+     "feliz y sana son las buenas",
+     37.058
+    ],
+    [
+     "relaciones",
+     38.915
+    ]
+   ]
+  }
+ ]
+}

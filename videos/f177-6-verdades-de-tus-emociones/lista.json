@@ -1,0 +1,56 @@
+{
+ "titulo": [
+  "6 verdades de tus emociones",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "177 - 6 verdades de tus emociones que NO conoces.mp4",
+ "dice": {
+  "Facebook": "Féisbuk"
+ },
+ "puntos": [
+  {
+   "grafico": "f177_nombre",
+   "nombre": "Ponerle nombre",
+   "voz": [
+    "Ponerle nombre: en un escáner, nombrar la emoción de una cara calmó la alarma del cerebro."
+   ]
+  },
+  {
+   "grafico": "f177_granular",
+   "nombre": "Granularidad emocional",
+   "voz": [
+    "Granularidad emocional: quien distingue frustrado, decepcionado y cansado maneja mejor lo que siente que quien dice «estoy mal»."
+   ]
+  },
+  {
+   "grafico": "f177_tercera",
+   "nombre": "Háblate por tu nombre",
+   "voz": [
+    "Háblate por tu nombre: antes de un discurso, quienes se hablaban por su nombre se pusieron menos nerviosos."
+   ]
+  },
+  {
+   "grafico": "f177_desahogo",
+   "nombre": "El mito del desahogo",
+   "voz": [
+    "El mito del desahogo: quienes golpearon un saco de box pensando en quien los hizo enojar no se calmaron.",
+    "Terminaron más enojados."
+   ]
+  },
+  {
+   "grafico": "f177_karaoke",
+   "nombre": "Nervios o emoción",
+   "voz": [
+    "Nervios o emoción: antes de cantar karaoke, decir «estoy emocionado» en vez de «estoy nervioso» los hizo cantar mejor."
+   ]
+  },
+  {
+   "grafico": "f177_contagio",
+   "nombre": "Las emociones se contagian",
+   "voz": [
+    "Las emociones se contagian: Facebook mostró menos publicaciones alegres a casi 700 mil usuarios, y escribieron más negativo."
+   ]
+  }
+ ]
+}

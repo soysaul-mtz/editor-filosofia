@@ -1,0 +1,198 @@
+{
+ "boceto": false,
+ "voz_s": 35.743,
+ "puntos": [
+  {
+   "grafico": "f079_retorno",
+   "a": 0.0,
+   "m": 4.769,
+   "b": 6.211,
+   "subs": [
+    [
+     "El eterno retorno",
+     0.0
+    ],
+    [
+     "imagina que vas a vivir",
+     1.192
+    ],
+    [
+     "tu vida igual",
+     2.057
+    ],
+    [
+     "una y otra vez",
+     2.971
+    ],
+    [
+     "para siempre",
+     4.047
+    ],
+    [
+     "¿La vivirías de la misma manera?",
+     4.769
+    ]
+   ]
+  },
+  {
+   "grafico": "f079_superhombre",
+   "a": 6.324,
+   "m": 8.436,
+   "b": 11.134,
+   "subs": [
+    [
+     "El superhombre",
+     6.324
+    ],
+    [
+     "no es alguien con poderes",
+     7.163
+    ],
+    [
+     "Es quien crea sus propios",
+     8.436
+    ],
+    [
+     "valores en lugar de copiar",
+     9.404
+    ],
+    [
+     "los de otros",
+     10.488
+    ]
+   ]
+  },
+  {
+   "grafico": "f079_voluntad",
+   "a": 11.247,
+   "m": 14.367,
+   "b": 16.115,
+   "subs": [
+    [
+     "La voluntad de poder",
+     11.247
+    ],
+    [
+     "todo ser vivo no solo",
+     12.646
+    ],
+    [
+     "quiere sobrevivir",
+     13.511
+    ],
+    [
+     "Quiere crecer y superarse",
+     14.367
+    ]
+   ]
+  },
+  {
+   "grafico": "f079_camello",
+   "a": 16.228,
+   "m": 21.237,
+   "b": 22.938,
+   "subs": [
+    [
+     "Camello",
+     16.228
+    ],
+    [
+     "león y niño",
+     16.863
+    ],
+    [
+     "primero cargas lo que te imponen",
+     18.016
+    ],
+    [
+     "luego aprendes a decir no",
+     19.763
+    ],
+    [
+     "Y al final creas algo nuevo",
+     21.237
+    ]
+   ]
+  },
+  {
+   "grafico": "f079_porque",
+   "a": 23.051,
+   "m": 26.58,
+   "b": 26.58,
+   "subs": [
+    [
+     "Un porqué para vivir",
+     23.051
+    ],
+    [
+     "quien tiene un porqué",
+     24.054
+    ],
+    [
+     "para vivir soporta casi cualquier",
+     24.655
+    ],
+    [
+     "cómo",
+     26.21
+    ]
+   ]
+  },
+  {
+   "grafico": "f079_abismo",
+   "a": 26.694,
+   "m": 30.987,
+   "b": 30.987,
+   "subs": [
+    [
+     "El abismo",
+     26.694
+    ],
+    [
+     "si miras mucho tiempo",
+     27.354
+    ],
+    [
+     "al abismo",
+     28.34
+    ],
+    [
+     "el abismo también mira",
+     28.895
+    ],
+    [
+     "dentro de ti",
+     30.243
+    ]
+   ]
+  },
+  {
+   "grafico": "f079_fuerte",
+   "a": 31.1,
+   "m": 32.636,
+   "b": 35.743,
+   "subs": [
+    [
+     "Lo que no me mata me hace",
+     31.1
+    ],
+    [
+     "más fuerte",
+     32.01
+    ],
+    [
+     "Lo escribió un hombre",
+     32.636
+    ],
+    [
+     "que pasó enfermo gran",
+     33.49
+    ],
+    [
+     "parte de su vida",
+     34.651
+    ]
+   ]
+  }
+ ]
+}

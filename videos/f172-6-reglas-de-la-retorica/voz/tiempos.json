@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 39.522,
+ "puntos": [
+  {
+   "grafico": "f172_tres",
+   "a": 0.0,
+   "m": 5.778,
+   "b": 5.778,
+   "subs": [
+    [
+     "Enseñar",
+     0.0
+    ],
+    [
+     "deleitar y mover",
+     0.723
+    ],
+    [
+     "para Cicerón",
+     1.939
+    ],
+    [
+     "un buen orador explica",
+     2.515
+    ],
+    [
+     "hace disfrutar y toca",
+     3.648
+    ],
+    [
+     "el corazón",
+     4.974
+    ]
+   ]
+  },
+  {
+   "grafico": "f172_entrada",
+   "a": 5.891,
+   "m": 11.944,
+   "b": 11.944,
+   "subs": [
+    [
+     "La entrada",
+     5.891
+    ],
+    [
+     "según Cicerón",
+     6.467
+    ],
+    [
+     "el inicio sirve para que te escuchen",
+     7.347
+    ],
+    [
+     "con buena voluntad",
+     8.914
+    ],
+    [
+     "atentos y dispuestos",
+     9.985
+    ],
+    [
+     "a aprender",
+     11.355
+    ]
+   ]
+  },
+  {
+   "grafico": "f172_decoro",
+   "a": 12.057,
+   "m": 15.026,
+   "b": 17.08,
+   "subs": [
+    [
+     "El decoro",
+     12.057
+    ],
+    [
+     "no se habla igual en un funeral",
+     12.792
+    ],
+    [
+     "que en una boda",
+     14.107
+    ],
+    [
+     "Lo que dices tiene que quedarle",
+     15.026
+    ],
+    [
+     "a quien te oye",
+     16.307
+    ]
+   ]
+  },
+  {
+   "grafico": "f172_entender",
+   "a": 17.193,
+   "m": 23.075,
+   "b": 23.075,
+   "subs": [
+    [
+     "Imposible no entenderte",
+     17.193
+    ],
+    [
+     "para Quintiliano no basta",
+     18.675
+    ],
+    [
+     "con que te puedan entender",
+     19.704
+    ],
+    [
+     "habla de modo que sea",
+     20.781
+    ],
+    [
+     "imposible no entenderte",
+     21.525
+    ]
+   ]
+  },
+  {
+   "grafico": "f172_palacio",
+   "a": 23.188,
+   "m": 28.4,
+   "b": 31.243,
+   "subs": [
+    [
+     "El palacio de la memoria",
+     23.188
+    ],
+    [
+     "Simónides recordó a cada invitado",
+     24.671
+    ],
+    [
+     "de un banquete por el lugar",
+     26.161
+    ],
+    [
+     "donde estaba sentado",
+     27.278
+    ],
+    [
+     "Guarda cada idea en un cuarto",
+     28.4
+    ],
+    [
+     "y recórrelo al hablar",
+     29.813
+    ]
+   ]
+  },
+  {
+   "grafico": "f172_accion",
+   "a": 31.356,
+   "m": 36.524,
+   "b": 39.522,
+   "subs": [
+    [
+     "La acción",
+     31.356
+    ],
+    [
+     "a Demóstenes le preguntaron",
+     32.09
+    ],
+    [
+     "qué era lo primero al hablar",
+     33.262
+    ],
+    [
+     "en público",
+     34.513
+    ],
+    [
+     "y dijo",
+     35.17
+    ],
+    [
+     "la acción",
+     35.813
+    ],
+    [
+     "Lo segundo",
+     36.524
+    ],
+    [
+     "la acción",
+     37.11
+    ],
+    [
+     "y lo tercero",
+     37.918
+    ],
+    [
+     "la acción",
+     38.709
+    ]
+   ]
+  }
+ ]
+}

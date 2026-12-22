@@ -1,0 +1,61 @@
+{
+ "titulo": [
+  "6 rarezas de la física",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "009 - 6 rarezas de la física que NO conoces.mp4",
+ "dice": {
+  "Einstein": "Áinstain"
+ },
+ "puntos": [
+  {
+   "grafico": "f009_mariposa",
+   "nombre": "El efecto mariposa",
+   "voz": [
+    "El efecto mariposa: en el clima, un cambio mínimo al inicio termina en un resultado totalmente distinto.",
+    "Por eso nadie predice el clima a un mes."
+   ]
+  },
+  {
+   "grafico": "f009_rendija",
+   "nombre": "La doble rendija",
+   "voz": [
+    "La doble rendija: lanzas partículas una por una a dos rendijas y dibujan un patrón de ondas.",
+    "Si vigilas por dónde pasan, el patrón desaparece."
+   ]
+  },
+  {
+   "grafico": "f009_entrelazados",
+   "nombre": "El entrelazamiento",
+   "voz": [
+    "El entrelazamiento: al medir una partícula, sabes al instante cómo está su pareja, aunque esté lejísimos.",
+    "Einstein lo llamó acción fantasmal a distancia."
+   ]
+  },
+  {
+   "grafico": "f009_incertidumbre",
+   "nombre": "La incertidumbre",
+   "voz": [
+    "El principio de incertidumbre: no puedes saber a la vez dónde está una partícula y qué tan rápido va."
+   ]
+  },
+  {
+   "grafico": "f009_flecha",
+   "nombre": "La flecha del tiempo",
+   "voz": [
+    "La flecha del tiempo: casi todas las leyes de la física funcionan igual al revés.",
+    "Lo que marca el rumbo es el desorden: un huevo roto no se vuelve a armar."
+   ]
+  },
+  {
+   "grafico": "f009_mundos",
+   "nombre": "Los muchos mundos",
+   "voz": [
+    "Los muchos mundos: cada vez que algo cuántico puede salir de dos formas, el universo se divide y pasan las dos.",
+    "En algún lado habría otra versión de ti."
+   ]
+  }
+ ],
+ "tempo": 1.1
+}

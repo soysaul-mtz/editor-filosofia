@@ -1,0 +1,178 @@
+{
+ "boceto": false,
+ "voz_s": 37.919,
+ "puntos": [
+  {
+   "grafico": "f246_gafas",
+   "a": 0.0,
+   "m": 3.805,
+   "b": 5.992,
+   "subs": [
+    [
+     "Las gafas de tu mente",
+     0.0
+    ],
+    [
+     "no ves el mundo como es",
+     1.152
+    ],
+    [
+     "sino como tu mente lo ordena",
+     2.217
+    ],
+    [
+     "El mundo en sí",
+     3.805
+    ],
+    [
+     "nunca lo vas a ver",
+     4.693
+    ]
+   ]
+  },
+  {
+   "grafico": "f246_voluntad",
+   "a": 6.105,
+   "m": 10.031,
+   "b": 12.375,
+   "subs": [
+    [
+     "La buena voluntad",
+     6.105
+    ],
+    [
+     "lo único bueno sin condición",
+     7.056
+    ],
+    [
+     "es querer hacer el bien",
+     8.595
+    ],
+    [
+     "Aunque no logre nada",
+     10.031
+    ],
+    [
+     "brilla como una joya",
+     10.995
+    ]
+   ]
+  },
+  {
+   "grafico": "f246_sublime",
+   "a": 12.488,
+   "m": 16.099,
+   "b": 18.855,
+   "subs": [
+    [
+     "Lo sublime",
+     12.488
+    ],
+    [
+     "ante una tormenta o un mar",
+     13.161
+    ],
+    [
+     "inmenso te sientes pequeño",
+     14.333
+    ],
+    [
+     "pero tu mente se descubre",
+     16.099
+    ],
+    [
+     "más grande que todo eso",
+     17.271
+    ]
+   ]
+  },
+  {
+   "grafico": "f246_madera",
+   "a": 18.968,
+   "m": 23.134,
+   "b": 25.138,
+   "subs": [
+    [
+     "La madera torcida",
+     18.968
+    ],
+    [
+     "de una madera tan torcida",
+     20.058
+    ],
+    [
+     "como la humana no se talla",
+     21.054
+    ],
+    [
+     "nada del todo recto",
+     22.147
+    ],
+    [
+     "No esperes perfección",
+     23.134
+    ],
+    [
+     "de nadie",
+     24.567
+    ]
+   ]
+  },
+  {
+   "grafico": "f246_paseo",
+   "a": 25.251,
+   "m": 30.006,
+   "b": 31.471,
+   "subs": [
+    [
+     "El paseo de Kant",
+     25.251
+    ],
+    [
+     "era tan puntual que",
+     26.161
+    ],
+    [
+     "cuentan",
+     27.24
+    ],
+    [
+     "sus vecinos ajustaban",
+     27.773
+    ],
+    [
+     "el reloj al verlo pasar",
+     28.771
+    ],
+    [
+     "Casi nunca salió de su ciudad",
+     30.006
+    ]
+   ]
+  },
+  {
+   "grafico": "f246_57",
+   "a": 31.584,
+   "m": 36.024,
+   "b": 37.919,
+   "subs": [
+    [
+     "A los 57 años",
+     31.584
+    ],
+    [
+     "publicó su gran libro",
+     32.872
+    ],
+    [
+     "la Crítica de la razón pura",
+     34.251
+    ],
+    [
+     "Nunca es tarde para tu mejor obra",
+     36.024
+    ]
+   ]
+  }
+ ]
+}

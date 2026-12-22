@@ -1,0 +1,19 @@
+{
+ "titulo": ["Las mejores frases de", "los 10 hombres", "más importantes de la historia"],
+ "referencia": "https://www.instagram.com/reel/DbbqCHXjZsl/",
+ "archivo": "6 - Las mejores frases de los 10 hombres.mp4",
+ "tempo": 1.06,
+ "autor_al_final": true,
+ "puntos": [
+  {"grafico": "f_jesus", "nombre": "Jesucristo", "voz": ["¿De qué le sirve al hombre ganar el mundo entero si se pierde a sí mismo?", "Jesucristo."], "pausa_m": 0.2},
+  {"grafico": "f_buda", "nombre": "Buda", "voz": ["Un momento puede cambiar un día, un día puede cambiar una vida y una vida puede cambiar el mundo.", "Buda."], "pausa_m": 0.2},
+  {"grafico": "f_napoleon", "nombre": "Napoleón", "voz": ["El hombre más peligroso es aquel que ya no tiene nada que perder.", "Napoleón."], "pausa_m": 0.2},
+  {"grafico": "f_marco", "nombre": "Marco Aurelio", "voz": ["El alma se tiñe del color de sus pensamientos.", "Marco Aurelio."], "pausa_m": 0.2},
+  {"grafico": "f_socrates", "nombre": "Sócrates", "voz": ["Cuidado con el vacío de una vida demasiado ocupada.", "Sócrates."], "pausa_m": 0.2},
+  {"grafico": "f_gandhi", "nombre": "Gandhi", "voz": ["Sé el cambio que quieres ver en el mundo.", "Gandhi."], "pausa_m": 0.2},
+  {"grafico": "f_confucio", "nombre": "Confucio", "voz": ["El hombre que mueve una montaña comienza cargando pequeñas piedras.", "Confucio."], "pausa_m": 0.2},
+  {"grafico": "f_jung", "nombre": "Carl Jung", "voz": ["Hasta que no hagas consciente lo inconsciente, dirigirá tu vida y tú lo llamarás destino.", "Carl Jung."], "pausa_m": 0.2},
+  {"grafico": "f_mandela", "nombre": "Nelson Mandela", "voz": ["Aprendí que el valor no es la ausencia de miedo, sino el triunfo sobre él.", "Nelson Mandela."], "pausa_m": 0.2},
+  {"grafico": "f_einstein", "nombre": "Albert Einstein", "voz": ["Si juzgas a un pez por su forma de trepar un árbol, siempre lo vas a considerar un inútil.", "Albert Einstein."], "pausa_m": 0.2}
+ ]
+}

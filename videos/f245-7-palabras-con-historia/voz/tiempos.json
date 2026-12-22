@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 35.918,
+ "puntos": [
+  {
+   "grafico": "f245_entusiasmo",
+   "a": 0.0,
+   "m": 3.232,
+   "b": 4.812,
+   "subs": [
+    [
+     "Entusiasmo",
+     0.0
+    ],
+    [
+     "en griego significaba",
+     0.873
+    ],
+    [
+     "tener un dios por dentro",
+     1.957
+    ],
+    [
+     "Por eso se nota desde fuera",
+     3.232
+    ]
+   ]
+  },
+  {
+   "grafico": "f245_idiota",
+   "a": 4.926,
+   "m": 8.86,
+   "b": 10.7,
+   "subs": [
+    [
+     "Idiota",
+     4.926
+    ],
+    [
+     "en Grecia era el que solo",
+     5.686
+    ],
+    [
+     "se ocupaba de lo suyo",
+     6.824
+    ],
+    [
+     "y no de su ciudad",
+     7.812
+    ],
+    [
+     "Lo contrario de un ciudadano",
+     8.86
+    ]
+   ]
+  },
+  {
+   "grafico": "f245_escuela",
+   "a": 10.813,
+   "m": 14.296,
+   "b": 16.88,
+   "subs": [
+    [
+     "Escuela",
+     10.813
+    ],
+    [
+     "viene del griego scholé",
+     11.424
+    ],
+    [
+     "que significaba tiempo libre",
+     12.76
+    ],
+    [
+     "Aprender era lo que hacías",
+     14.296
+    ],
+    [
+     "cuando no tenías que trabajar",
+     15.402
+    ]
+   ]
+  },
+  {
+   "grafico": "f245_trabajo",
+   "a": 16.994,
+   "m": 21.299,
+   "b": 21.299,
+   "subs": [
+    [
+     "Trabajo",
+     16.994
+    ],
+    [
+     "viene del latín tripalium",
+     17.523
+    ],
+    [
+     "un instrumento de tortura",
+     19.128
+    ],
+    [
+     "hecho con tres palos",
+     20.147
+    ]
+   ]
+  },
+  {
+   "grafico": "f245_candidato",
+   "a": 21.412,
+   "m": 24.683,
+   "b": 26.561,
+   "subs": [
+    [
+     "Candidato",
+     21.412
+    ],
+    [
+     "en Roma",
+     22.126
+    ],
+    [
+     "quien pedía un cargo",
+     22.576
+    ],
+    [
+     "vestía una toga blanqueada",
+     23.288
+    ],
+    [
+     "Cándido quiere decir blanco",
+     24.683
+    ]
+   ]
+  },
+  {
+   "grafico": "f245_desastre",
+   "a": 26.675,
+   "m": 28.412,
+   "b": 29.853,
+   "subs": [
+    [
+     "Desastre",
+     26.675
+    ],
+    [
+     "viene de des y astro",
+     27.291
+    ],
+    [
+     "Nacer bajo una mala estrella",
+     28.412
+    ]
+   ]
+  },
+  {
+   "grafico": "f245_crisis",
+   "a": 29.966,
+   "m": 33.369,
+   "b": 35.918,
+   "subs": [
+    [
+     "Crisis",
+     29.966
+    ],
+    [
+     "en griego",
+     30.561
+    ],
+    [
+     "krísis era separar y decidir",
+     31.116
+    ],
+    [
+     "Una crisis es el momento",
+     33.369
+    ],
+    [
+     "en que te toca elegir",
+     34.585
+    ]
+   ]
+  }
+ ]
+}

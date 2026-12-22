@@ -1,0 +1,158 @@
+{
+ "boceto": false,
+ "voz_s": 25.751,
+ "puntos": [
+  {
+   "grafico": "f160_rectitud",
+   "a": 0.0,
+   "m": 3.481,
+   "b": 3.481,
+   "subs": [
+    [
+     "Piensa con rectitud",
+     0.0
+    ],
+    [
+     "un pensamiento torcido",
+     0.997
+    ],
+    [
+     "te lleva por un camino torcido",
+     2.081
+    ]
+   ]
+  },
+  {
+   "grafico": "f160_entrenar",
+   "a": 3.595,
+   "m": 7.693,
+   "b": 7.693,
+   "subs": [
+    [
+     "El camino es entrenar",
+     3.595
+    ],
+    [
+     "mil días de práctica",
+     4.925
+    ],
+    [
+     "para forjarte y diez",
+     5.757
+    ],
+    [
+     "mil para pulirte",
+     6.667
+    ]
+   ]
+  },
+  {
+   "grafico": "f160_artes",
+   "a": 7.806,
+   "m": 11.707,
+   "b": 11.707,
+   "subs": [
+    [
+     "Conoce otras artes",
+     7.806
+    ],
+    [
+     "Musashi",
+     8.828
+    ],
+    [
+     "el gran espadachín",
+     9.419
+    ],
+    [
+     "también pintaba y escribía",
+     10.329
+    ]
+   ]
+  },
+  {
+   "grafico": "f160_ganancia",
+   "a": 11.82,
+   "m": 15.332,
+   "b": 15.332,
+   "subs": [
+    [
+     "Ganancia y pérdida",
+     11.82
+    ],
+    [
+     "antes de actuar",
+     12.763
+    ],
+    [
+     "distingue bien qué ganas",
+     13.615
+    ],
+    [
+     "y qué pierdes",
+     14.524
+    ]
+   ]
+  },
+  {
+   "grafico": "f160_noseve",
+   "a": 15.445,
+   "m": 18.65,
+   "b": 18.65,
+   "subs": [
+    [
+     "Mira lo que no se ve",
+     15.445
+    ],
+    [
+     "lo que decide casi nunca",
+     16.294
+    ],
+    [
+     "está a la vista",
+     17.471
+    ]
+   ]
+  },
+  {
+   "grafico": "f160_pequeno",
+   "a": 18.763,
+   "m": 21.91,
+   "b": 21.91,
+   "subs": [
+    [
+     "Cuida lo pequeño",
+     18.763
+    ],
+    [
+     "pon atención incluso",
+     19.613
+    ],
+    [
+     "a lo que parece no importar",
+     20.347
+    ]
+   ]
+  },
+  {
+   "grafico": "f160_inutil",
+   "a": 22.023,
+   "m": 24.165,
+   "b": 25.751,
+   "subs": [
+    [
+     "Nada inútil",
+     22.023
+    ],
+    [
+     "no hagas nada que no sirva",
+     22.924
+    ],
+    [
+     "Cada movimiento de más te cuesta",
+     24.165
+    ]
+   ]
+  }
+ ]
+}

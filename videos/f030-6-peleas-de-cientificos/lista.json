@@ -1,0 +1,68 @@
+{
+ "titulo": [
+  "6 peleas de científicos",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "030 - 6 peleas de científicos que NO conoces.mp4",
+ "dice": {
+  "Bohr": "Bor",
+  "Leibniz": "Láibnits",
+  "Hoyle": "Jóil",
+  "Big Bang": "Big Beng",
+  "Boltzmann": "Bóltsman",
+  "Mach": "Maj",
+  "Cope": "Coup",
+  "Marsh": "Marsh"
+ },
+ "puntos": [
+  {
+   "grafico": "f030_dados",
+   "nombre": "Einstein contra Bohr",
+   "voz": [
+    "Einstein contra Bohr: Einstein decía que Dios no juega a los dados.",
+    "Bohr defendía el azar, y los experimentos le dan la razón."
+   ]
+  },
+  {
+   "grafico": "f030_calculo",
+   "nombre": "Newton contra Leibniz",
+   "voz": [
+    "Newton contra Leibniz: los dos inventaron el cálculo y se acusaron de robo.",
+    "El informe a favor de Newton lo escribió Newton."
+   ]
+  },
+  {
+   "grafico": "f030_corriente",
+   "nombre": "Edison contra Tesla",
+   "voz": [
+    "Edison contra Tesla: corriente directa contra alterna.",
+    "Ganó la alterna, aunque la directa volvió en tus cargadores."
+   ]
+  },
+  {
+   "grafico": "f030_bigbang",
+   "nombre": "Hoyle contra el Big Bang",
+   "voz": [
+    "Hoyle contra el Big Bang: negaba que el universo tuviera inicio, y él le puso el nombre.",
+    "El nombre se quedó, y la teoría también."
+   ]
+  },
+  {
+   "grafico": "f030_huesos",
+   "nombre": "La guerra de los huesos",
+   "voz": [
+    "La guerra de los huesos: Cope y Marsh rompían fósiles para que el otro no los tuviera.",
+    "Aun así, hallaron decenas de dinosaurios."
+   ]
+  },
+  {
+   "grafico": "f030_atomos",
+   "nombre": "Boltzmann contra Mach",
+   "voz": [
+    "Boltzmann contra Mach: Boltzmann defendía los átomos; Mach decía que nadie los había visto.",
+    "En 1905, Einstein los usó para explicar el polvo que tiembla en el agua."
+   ]
+  }
+ ]
+}

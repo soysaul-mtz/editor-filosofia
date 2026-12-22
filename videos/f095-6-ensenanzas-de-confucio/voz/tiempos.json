@@ -1,0 +1,190 @@
+{
+ "boceto": false,
+ "voz_s": 38.268,
+ "puntos": [
+  {
+   "grafico": "f095_tres",
+   "a": 0.0,
+   "m": 3.951,
+   "b": 6.438,
+   "subs": [
+    [
+     "Tres que caminan",
+     0.0
+    ],
+    [
+     "entre tres personas que caminan",
+     0.88
+    ],
+    [
+     "siempre hay alguien de quien",
+     2.323
+    ],
+    [
+     "aprender",
+     3.386
+    ],
+    [
+     "Lo bueno lo imitas",
+     3.951
+    ],
+    [
+     "lo malo lo corriges en ti",
+     5.236
+    ]
+   ]
+  },
+  {
+   "grafico": "f095_edades",
+   "a": 6.551,
+   "m": 10.479,
+   "b": 13.924,
+   "subs": [
+    [
+     "Las edades",
+     6.551
+    ],
+    [
+     "a los 15 años se puso",
+     7.312
+    ],
+    [
+     "a aprender",
+     8.418
+    ],
+    [
+     "a los 40 ya no dudaba",
+     9.081
+    ],
+    [
+     "Y a los 70 hacía lo que quería",
+     10.479
+    ],
+    [
+     "sin pasarse de la raya",
+     12.341
+    ]
+   ]
+  },
+  {
+   "grafico": "f095_pensar",
+   "a": 14.037,
+   "m": 16.97,
+   "b": 18.423,
+   "subs": [
+    [
+     "Aprender y pensar",
+     14.037
+    ],
+    [
+     "aprender sin pensar es inútil",
+     15.275
+    ],
+    [
+     "Pensar sin aprender es peligroso",
+     16.97
+    ]
+   ]
+  },
+  {
+   "grafico": "f095_hechos",
+   "a": 18.536,
+   "m": 22.106,
+   "b": 24.14,
+   "subs": [
+    [
+     "Mira lo que hacen",
+     18.536
+    ],
+    [
+     "Confucio confesó que antes",
+     19.412
+    ],
+    [
+     "creía lo que la gente",
+     20.683
+    ],
+    [
+     "le decía",
+     21.571
+    ],
+    [
+     "Ahora oía sus palabras",
+     22.106
+    ],
+    [
+     "y miraba sus actos",
+     23.19
+    ]
+   ]
+  },
+  {
+   "grafico": "f095_pino",
+   "a": 24.253,
+   "m": 28.929,
+   "b": 30.958,
+   "subs": [
+    [
+     "El pino en invierno",
+     24.253
+    ],
+    [
+     "solo cuando llega el frío",
+     25.466
+    ],
+    [
+     "ves que el pino es el último",
+     26.455
+    ],
+    [
+     "en perder sus hojas",
+     27.835
+    ],
+    [
+     "En tiempos duros se ve",
+     28.929
+    ],
+    [
+     "quién es quién",
+     30.035
+    ]
+   ]
+  },
+  {
+   "grafico": "f095_palabra",
+   "a": 31.071,
+   "m": 36.063,
+   "b": 38.268,
+   "subs": [
+    [
+     "Una sola palabra",
+     31.071
+    ],
+    [
+     "le pidieron una palabra",
+     32.169
+    ],
+    [
+     "para guiar toda la vida",
+     32.989
+    ],
+    [
+     "y respondió",
+     34.172
+    ],
+    [
+     "reciprocidad",
+     35.128
+    ],
+    [
+     "Lo que no quieres para ti",
+     36.063
+    ],
+    [
+     "no lo hagas a otros",
+     37.084
+    ]
+   ]
+  }
+ ]
+}

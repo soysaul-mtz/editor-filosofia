@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 38.679,
+ "puntos": [
+  {
+   "grafico": "f166_envidia",
+   "a": 0.0,
+   "m": 4.994,
+   "b": 6.631,
+   "subs": [
+    [
+     "La envidia",
+     0.0
+    ],
+    [
+     "Aristóteles notó que no envidias",
+     0.786
+    ],
+    [
+     "a quien está muy lejos",
+     2.298
+    ],
+    [
+     "de ti",
+     3.152
+    ],
+    [
+     "sino a quien se parece a ti",
+     3.506
+    ],
+    [
+     "El alfarero envidia al alfarero",
+     4.994
+    ]
+   ]
+  },
+  {
+   "grafico": "f166_culpa",
+   "a": 6.744,
+   "m": 10.566,
+   "b": 13.729,
+   "subs": [
+    [
+     "La culpa dice «hice algo",
+     6.744
+    ],
+    [
+     "malo»",
+     8.203
+    ],
+    [
+     "la vergüenza dice «soy malo»",
+     8.607
+    ],
+    [
+     "La culpa te lleva a reparar",
+     10.566
+    ],
+    [
+     "la vergüenza",
+     12.023
+    ],
+    [
+     "a esconderte",
+     12.748
+    ]
+   ]
+  },
+  {
+   "grafico": "f166_miedo",
+   "a": 13.842,
+   "m": 17.621,
+   "b": 20.761,
+   "subs": [
+    [
+     "El miedo",
+     13.842
+    ],
+    [
+     "Séneca escribió que sufrimos",
+     14.548
+    ],
+    [
+     "más en la imaginación",
+     15.753
+    ],
+    [
+     "que en la realidad",
+     16.86
+    ],
+    [
+     "Quien sufre antes de tiempo",
+     17.621
+    ],
+    [
+     "sufre más de lo necesario",
+     19.042
+    ]
+   ]
+  },
+  {
+   "grafico": "f166_soledad",
+   "a": 20.874,
+   "m": 26.499,
+   "b": 26.499,
+   "subs": [
+    [
+     "La soledad",
+     20.874
+    ],
+    [
+     "el psicólogo John Cacioppo",
+     21.406
+    ],
+    [
+     "la explicó como el hambre",
+     22.515
+    ],
+    [
+     "una señal del cuerpo",
+     24.078
+    ],
+    [
+     "que te avisa que te falta gente",
+     24.932
+    ]
+   ]
+  },
+  {
+   "grafico": "f166_nostalgia",
+   "a": 26.612,
+   "m": 33.078,
+   "b": 33.078,
+   "subs": [
+    [
+     "La nostalgia",
+     26.612
+    ],
+    [
+     "la palabra se inventó",
+     27.431
+    ],
+    [
+     "en 1688 para nombrar",
+     28.339
+    ],
+    [
+     "una enfermedad",
+     30.278
+    ],
+    [
+     "el dolor de querer volver a casa",
+     30.944
+    ]
+   ]
+  },
+  {
+   "grafico": "f166_resentimiento",
+   "a": 33.191,
+   "m": 36.154,
+   "b": 38.679,
+   "subs": [
+    [
+     "El resentimiento",
+     33.191
+    ],
+    [
+     "la palabra lo dice",
+     34.194
+    ],
+    [
+     "re-sentir",
+     35.187
+    ],
+    [
+     "Volver a sentir la misma",
+     36.154
+    ],
+    [
+     "herida una y otra vez",
+     37.151
+    ]
+   ]
+  }
+ ]
+}

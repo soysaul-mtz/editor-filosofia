@@ -1,0 +1,58 @@
+{
+ "titulo": [
+  "Las 6 leyes de la memoria",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "173 - Las 6 leyes de la memoria que NO conoces.mp4",
+ "dice": {
+  "Ebbinghaus": "Ébinjaus"
+ },
+ "puntos": [
+  {
+   "grafico": "f173_olvido",
+   "nombre": "Curva del olvido",
+   "voz": [
+    "Curva del olvido: Ebbinghaus se aprendió listas de sílabas sin sentido, y en un día ya había olvidado más de la mitad."
+   ]
+  },
+  {
+   "grafico": "f173_espaciado",
+   "nombre": "Repaso espaciado",
+   "voz": [
+    "Repaso espaciado: repasar un poco en varios días se te queda más que estudiar todo de golpe la noche anterior."
+   ]
+  },
+  {
+   "grafico": "f173_prueba",
+   "nombre": "Efecto de prueba",
+   "voz": [
+    "Efecto de prueba: cerrar el libro y tratar de recordar te enseña más que volver a leer.",
+    "Cada vez que lo sacas de tu cabeza, se te graba más."
+   ]
+  },
+  {
+   "grafico": "f173_vozalta",
+   "nombre": "Efecto de producción",
+   "voz": [
+    "Efecto de producción: lo que lees en voz alta lo recuerdas mejor que lo que lees en silencio."
+   ]
+  },
+  {
+   "grafico": "f173_posicion",
+   "nombre": "Primero y último",
+   "voz": [
+    "Primero y último: de una lista recuerdas mejor lo del principio y lo del final.",
+    "Lo de en medio es lo que se pierde."
+   ]
+  },
+  {
+   "grafico": "f173_dormir",
+   "nombre": "Dormir para recordar",
+   "voz": [
+    "Dormir para recordar: mientras duermes, tu cerebro guarda lo que aprendiste en el día.",
+    "Por eso desvelarte antes de un examen sale caro."
+   ]
+  }
+ ]
+}

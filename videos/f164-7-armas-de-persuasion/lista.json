@@ -1,0 +1,14 @@
+{
+ "titulo": ["Las 7 armas de persuasión", "que usan contigo", "según Robert Cialdini"],
+ "referencia": "",
+ "archivo": "164 - Las 7 armas de persuasión que usan contigo.mp4",
+ "puntos": [
+  {"grafico": "f164_reciprocidad", "nombre": "Reciprocidad", "voz": ["Reciprocidad: si alguien te da algo primero, sientes que le debes.", "Por eso en el súper te regalan probaditas."]},
+  {"grafico": "f164_compromiso", "nombre": "Compromiso", "voz": ["Compromiso: si ya le dijiste que sí a algo pequeño, te cuesta decir que no a algo más grande."]},
+  {"grafico": "f164_prueba", "nombre": "Prueba social", "voz": ["Prueba social: si ves a muchos haciéndolo, crees que es lo correcto.", "La fila larga en los tacos convence más que cualquier letrero."]},
+  {"grafico": "f164_autoridad", "nombre": "Autoridad", "voz": ["Autoridad: le haces más caso a quien parece experto, aunque solo traiga una bata blanca."]},
+  {"grafico": "f164_simpatia", "nombre": "Simpatía", "voz": ["Simpatía: le dices que sí más fácil a quien te cae bien o se parece a ti."]},
+  {"grafico": "f164_escasez", "nombre": "Escasez", "voz": ["Escasez: lo que se está acabando te parece más valioso.", "«Últimas piezas», «solo por hoy»."]},
+  {"grafico": "f164_unidad", "nombre": "Unidad", "voz": ["Unidad: confías más en quien sientes de los tuyos: tu familia, tu tierra, tu equipo.", "Conocerlas es tu mejor defensa."]}
+ ]
+}

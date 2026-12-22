@@ -1,0 +1,186 @@
+{
+ "boceto": false,
+ "voz_s": 38.853,
+ "puntos": [
+  {
+   "grafico": "f015_eleccion",
+   "a": 0.0,
+   "m": 4.617,
+   "b": 6.354,
+   "subs": [
+    [
+     "La paradoja de la elección",
+     0.0
+    ],
+    [
+     "con 24 mermeladas para probar",
+     1.254
+    ],
+    [
+     "compraron mucho menos",
+     3.013
+    ],
+    [
+     "que con 6",
+     3.901
+    ],
+    [
+     "Demasiadas opciones paralizan",
+     4.617
+    ]
+   ]
+  },
+  {
+   "grafico": "f015_jevons",
+   "a": 6.467,
+   "m": 11.685,
+   "b": 13.514,
+   "subs": [
+    [
+     "La paradoja de Jevons",
+     6.467
+    ],
+    [
+     "las máquinas de vapor",
+     7.874
+    ],
+    [
+     "gastaron menos carbón",
+     8.608
+    ],
+    [
+     "e Inglaterra quemó más que nunca",
+     9.718
+    ],
+    [
+     "Lo que rinde más",
+     11.685
+    ],
+    [
+     "se usa más",
+     12.475
+    ]
+   ]
+  },
+  {
+   "grafico": "f015_ahorro",
+   "a": 13.627,
+   "m": 17.316,
+   "b": 19.292,
+   "subs": [
+    [
+     "La paradoja del ahorro",
+     13.627
+    ],
+    [
+     "si todos ahorran a la vez",
+     14.707
+    ],
+    [
+     "nadie compra y bajan",
+     15.719
+    ],
+    [
+     "los sueldos",
+     16.704
+    ],
+    [
+     "Al final",
+     17.316
+    ],
+    [
+     "todos ahorran menos",
+     17.849
+    ]
+   ]
+  },
+  {
+   "grafico": "f015_valor",
+   "a": 19.405,
+   "m": 24.101,
+   "b": 25.189,
+   "subs": [
+    [
+     "La paradoja del valor",
+     19.405
+    ],
+    [
+     "el agua te da vida y es casi gratis",
+     20.502
+    ],
+    [
+     "un diamante no",
+     22.164
+    ],
+    [
+     "y cuesta una fortuna",
+     22.818
+    ],
+    [
+     "Lo notó Adam Smith",
+     24.101
+    ]
+   ]
+  },
+  {
+   "grafico": "f015_cobra",
+   "a": 25.302,
+   "m": 30.655,
+   "b": 32.163,
+   "subs": [
+    [
+     "El efecto cobra",
+     25.302
+    ],
+    [
+     "en Hanói pagaban por cada cola",
+     26.439
+    ],
+    [
+     "de rata",
+     28.081
+    ],
+    [
+     "y la gente se puso a criar ratas",
+     28.598
+    ],
+    [
+     "El premio creó el problema",
+     30.655
+    ]
+   ]
+  },
+  {
+   "grafico": "f015_preparacion",
+   "a": 32.276,
+   "m": 37.257,
+   "b": 38.853,
+   "subs": [
+    [
+     "La paradoja de la preparación",
+     32.276
+    ],
+    [
+     "en el año 2000 arreglaron",
+     33.704
+    ],
+    [
+     "las computadoras a tiempo",
+     34.744
+    ],
+    [
+     "y no pasó nada",
+     35.91
+    ],
+    [
+     "Y dijeron que todo fue",
+     37.257
+    ],
+    [
+     "exagerado",
+     38.167
+    ]
+   ]
+  }
+ ]
+}

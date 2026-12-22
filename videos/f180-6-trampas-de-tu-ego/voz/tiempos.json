@@ -1,0 +1,178 @@
+{
+ "boceto": true,
+ "voz_s": 35.328,
+ "puntos": [
+  {
+   "grafico": "f180_autoservicio",
+   "a": 0.0,
+   "m": 2.88,
+   "b": 5.405,
+   "subs": [
+    [
+     "Sesgo de autoservicio",
+     0.0
+    ],
+    [
+     "si te va bien",
+     1.142
+    ],
+    [
+     "es por tu esfuerzo",
+     1.887
+    ],
+    [
+     "Si te va mal",
+     2.88
+    ],
+    [
+     "fue la suerte o la culpa",
+     3.575
+    ],
+    [
+     "de otros",
+     4.816
+    ]
+   ]
+  },
+  {
+   "grafico": "f180_superior",
+   "a": 5.518,
+   "m": 11.667,
+   "b": 11.667,
+   "subs": [
+    [
+     "Ilusión de superioridad",
+     5.518
+    ],
+    [
+     "el 93 % de unos estudiantes",
+     6.858
+    ],
+    [
+     "de Estados Unidos se creyó",
+     8.348
+    ],
+    [
+     "mejor conductor que la mayoría",
+     9.838
+    ]
+   ]
+  },
+  {
+   "grafico": "f180_impacto",
+   "a": 11.781,
+   "m": 17.036,
+   "b": 17.036,
+   "subs": [
+    [
+     "Sesgo de impacto",
+     11.781
+    ],
+    [
+     "crees que una mala noticia",
+     12.674
+    ],
+    [
+     "te va a doler mucho más tiempo",
+     14.015
+    ],
+    [
+     "del que en verdad te duele",
+     15.554
+    ]
+   ]
+  },
+  {
+   "grafico": "f180_profundidad",
+   "a": 17.149,
+   "m": 22.604,
+   "b": 22.604,
+   "subs": [
+    [
+     "Ilusión de profundidad",
+     17.149
+    ],
+    [
+     "crees que sabes cómo",
+     18.341
+    ],
+    [
+     "funciona un cierre",
+     19.384
+    ],
+    [
+     "hasta que te piden explicarlo",
+     20.377
+    ],
+    [
+     "paso a paso",
+     21.866
+    ]
+   ]
+  },
+  {
+   "grafico": "f180_disonancia",
+   "a": 22.717,
+   "m": 28.179,
+   "b": 30.058,
+   "subs": [
+    [
+     "Disonancia cognitiva",
+     22.717
+    ],
+    [
+     "a unos les pagaron 1",
+     23.809
+    ],
+    [
+     "dólar y a otros 20 por decir",
+     24.852
+    ],
+    [
+     "que una tarea aburrida",
+     26.292
+    ],
+    [
+     "era divertida",
+     27.434
+    ],
+    [
+     "Los de 1 dólar acabaron",
+     28.179
+    ],
+    [
+     "creyéndolo",
+     29.37
+    ]
+   ]
+  },
+  {
+   "grafico": "f180_fin",
+   "a": 30.171,
+   "m": 35.328,
+   "b": 35.328,
+   "subs": [
+    [
+     "El fin de la historia",
+     30.171
+    ],
+    [
+     "a cualquier edad",
+     31.313
+    ],
+    [
+     "crees que ya cambiaste",
+     32.207
+    ],
+    [
+     "mucho y que ya casi no vas",
+     33.349
+    ],
+    [
+     "a cambiar",
+     34.69
+    ]
+   ]
+  }
+ ]
+}

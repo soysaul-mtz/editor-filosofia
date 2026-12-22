@@ -1,0 +1,206 @@
+{
+ "boceto": false,
+ "voz_s": 33.532,
+ "puntos": [
+  {
+   "grafico": "f083_levantate",
+   "a": 0.0,
+   "m": 3.508,
+   "b": 6.043,
+   "subs": [
+    [
+     "Levántate",
+     0.0
+    ],
+    [
+     "cuando le costaba salir",
+     0.703
+    ],
+    [
+     "de la cama",
+     1.515
+    ],
+    [
+     "el emperador se repetía",
+     1.898
+    ],
+    [
+     "una frase",
+     2.905
+    ],
+    [
+     "Me levanto a hacer mi trabajo",
+     3.508
+    ],
+    [
+     "de ser humano",
+     4.943
+    ]
+   ]
+  },
+  {
+   "grafico": "f083_venganza",
+   "a": 6.157,
+   "m": 8.504,
+   "b": 10.162,
+   "subs": [
+    [
+     "La mejor venganza",
+     6.157
+    ],
+    [
+     "no parecerte a quien",
+     7.062
+    ],
+    [
+     "te hizo daño",
+     7.851
+    ],
+    [
+     "Si le respondes igual",
+     8.504
+    ],
+    [
+     "ya te ganó",
+     9.573
+    ]
+   ]
+  },
+  {
+   "grafico": "f083_discutir",
+   "a": 10.275,
+   "m": 13.156,
+   "b": 13.156,
+   "subs": [
+    [
+     "Deja de discutir cómo",
+     10.275
+    ],
+    [
+     "debe ser una buena persona",
+     11.283
+    ],
+    [
+     "y sé una",
+     12.461
+    ]
+   ]
+  },
+  {
+   "grafico": "f083_color",
+   "a": 13.27,
+   "m": 17.026,
+   "b": 18.969,
+   "subs": [
+    [
+     "El color de tu mente",
+     13.27
+    ],
+    [
+     "tu alma se tiñe del color",
+     14.573
+    ],
+    [
+     "de tus pensamientos",
+     15.887
+    ],
+    [
+     "Cuida en qué piensas",
+     17.026
+    ],
+    [
+     "todo el día",
+     18.034
+    ]
+   ]
+  },
+  {
+   "grafico": "f083_abeja",
+   "a": 19.082,
+   "m": 23.488,
+   "b": 25.967,
+   "subs": [
+    [
+     "La abeja y la colmena",
+     19.082
+    ],
+    [
+     "lo que no le hace bien",
+     20.416
+    ],
+    [
+     "a la colmena",
+     21.139
+    ],
+    [
+     "tampoco le hace bien",
+     21.796
+    ],
+    [
+     "a la abeja",
+     22.837
+    ],
+    [
+     "Lo que dañas a tu alrededor",
+     23.488
+    ],
+    [
+     "te alcanza a ti",
+     24.792
+    ]
+   ]
+  },
+  {
+   "grafico": "f083_verdad",
+   "a": 26.08,
+   "m": 27.262,
+   "b": 28.736,
+   "subs": [
+    [
+     "Si no está bien",
+     26.08
+    ],
+    [
+     "no lo hagas",
+     26.683
+    ],
+    [
+     "Si no es verdad",
+     27.262
+    ],
+    [
+     "no lo digas",
+     28.003
+    ]
+   ]
+  },
+  {
+   "grafico": "f083_simismo",
+   "a": 28.849,
+   "m": 30.594,
+   "b": 33.532,
+   "subs": [
+    [
+     "Para sí mismo",
+     28.849
+    ],
+    [
+     "así se llama su libro",
+     29.576
+    ],
+    [
+     "Eran notas que el emperador",
+     30.594
+    ],
+    [
+     "de Roma escribía solo",
+     31.645
+    ],
+    [
+     "para corregirse",
+     32.686
+    ]
+   ]
+  }
+ ]
+}

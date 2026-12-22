@@ -1,0 +1,210 @@
+{
+ "boceto": false,
+ "voz_s": 40.684,
+ "puntos": [
+  {
+   "grafico": "f101_tengo",
+   "a": 0.0,
+   "m": 4.375,
+   "b": 6.271,
+   "subs": [
+    [
+     "Lo tengo",
+     0.0
+    ],
+    [
+     "no me tiene",
+     0.537
+    ],
+    [
+     "Aristipo vivía para el placer",
+     1.06
+    ],
+    [
+     "del momento",
+     2.472
+    ],
+    [
+     "pero sin ser su esclavo",
+     3.121
+    ],
+    [
+     "«Yo lo tengo",
+     4.375
+    ],
+    [
+     "él no me tiene»",
+     5.141
+    ]
+   ]
+  },
+  {
+   "grafico": "f101_verduras",
+   "a": 6.384,
+   "m": 11.997,
+   "b": 15.098,
+   "subs": [
+    [
+     "Verduras o reyes",
+     6.384
+    ],
+    [
+     "Diógenes",
+     7.395
+    ],
+    [
+     "lavando verduras",
+     7.965
+    ],
+    [
+     "le dijo a Aristipo",
+     8.885
+    ],
+    [
+     "si comieras esto",
+     9.807
+    ],
+    [
+     "no adularías al rey",
+     10.689
+    ],
+    [
+     "Y él",
+     11.997
+    ],
+    [
+     "si supieras tratar reyes",
+     12.457
+    ],
+    [
+     "no comerías esto",
+     13.756
+    ]
+   ]
+  },
+  {
+   "grafico": "f101_cerdito",
+   "a": 15.212,
+   "m": 21.007,
+   "b": 23.237,
+   "subs": [
+    [
+     "El cerdito de Pirrón",
+     15.212
+    ],
+    [
+     "en una tormenta",
+     16.811
+    ],
+    [
+     "todos en el barco gritaban",
+     17.618
+    ],
+    [
+     "y un cerdito seguía comiendo",
+     19.238
+    ],
+    [
+     "Así de sereno debe estar",
+     21.007
+    ],
+    [
+     "el sabio",
+     22.594
+    ]
+   ]
+  },
+  {
+   "grafico": "f101_esponja",
+   "a": 23.351,
+   "m": 28.239,
+   "b": 30.101,
+   "subs": [
+    [
+     "La esponja de Apeles",
+     23.351
+    ],
+    [
+     "un pintor no lograba",
+     24.426
+    ],
+    [
+     "pintar la espuma de un caballo",
+     25.117
+    ],
+    [
+     "y",
+     26.3
+    ],
+    [
+     "furioso",
+     26.453
+    ],
+    [
+     "aventó la esponja",
+     27.062
+    ],
+    [
+     "La mancha fue la espuma",
+     28.239
+    ],
+    [
+     "perfecta",
+     29.433
+    ]
+   ]
+  },
+  {
+   "grafico": "f101_reia",
+   "a": 30.214,
+   "m": 34.648,
+   "b": 36.084,
+   "subs": [
+    [
+     "El filósofo que reía",
+     30.214
+    ],
+    [
+     "ante el mismo mundo",
+     31.432
+    ],
+    [
+     "Heráclito lloraba y Demócrito",
+     32.424
+    ],
+    [
+     "reía",
+     34.154
+    ],
+    [
+     "Él buscaba el buen ánimo",
+     34.648
+    ]
+   ]
+  },
+  {
+   "grafico": "f101_mercado",
+   "a": 36.198,
+   "m": 40.684,
+   "b": 40.684,
+   "subs": [
+    [
+     "Lo que no necesito",
+     36.198
+    ],
+    [
+     "Sócrates paseaba por el mercado",
+     37.14
+    ],
+    [
+     "y decía",
+     38.367
+    ],
+    [
+     "¡cuántas cosas que no necesito!",
+     38.905
+    ]
+   ]
+  }
+ ]
+}

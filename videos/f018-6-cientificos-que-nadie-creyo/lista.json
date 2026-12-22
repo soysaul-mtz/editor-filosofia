@@ -1,0 +1,65 @@
+{
+ "titulo": [
+  "6 científicos que",
+  "nadie quiso creer"
+ ],
+ "referencia": "",
+ "archivo": "018 - 6 científicos que nadie quiso creer.mp4",
+ "dice": {
+  "Semmelweis": "Sémelvais",
+  "Wegener": "Végener",
+  "Shechtman": "Shéctman",
+  "Marshall": "Márshal",
+  "Barry": "Bári"
+ },
+ "puntos": [
+  {
+   "grafico": "f018_aristarco",
+   "nombre": "Aristarco de Samos",
+   "voz": [
+    "Aristarco de Samos: dijo que la Tierra gira alrededor del Sol, 1,800 años antes que Copérnico.",
+    "Nadie le hizo caso."
+   ]
+  },
+  {
+   "grafico": "f018_galileo",
+   "nombre": "Galileo",
+   "voz": [
+    "Galileo: defendió que la Tierra se mueve, y en 1633 lo obligaron a retractarse.",
+    "Vivió sus últimos años encerrado en su casa."
+   ]
+  },
+  {
+   "grafico": "f018_semmelweis",
+   "nombre": "Semmelweis",
+   "voz": [
+    "Semmelweis: pidió a los médicos lavarse las manos, y murieron muchas menos madres en el parto.",
+    "Se burlaron de él, y murió en un manicomio."
+   ]
+  },
+  {
+   "grafico": "f018_wegener",
+   "nombre": "Wegener",
+   "voz": [
+    "Wegener: dijo que los continentes se mueven, y lo tomaron por loco.",
+    "Le dieron la razón décadas después de su muerte."
+   ]
+  },
+  {
+   "grafico": "f018_marshall",
+   "nombre": "Barry Marshall",
+   "voz": [
+    "Barry Marshall: nadie creía que una bacteria causara úlceras, y se tomó un vaso de ellas.",
+    "Se enfermó, y años después ganó el Nobel."
+   ]
+  },
+  {
+   "grafico": "f018_shechtman",
+   "nombre": "Dan Shechtman",
+   "voz": [
+    "Dan Shechtman: halló un cristal que no debía existir, y lo sacaron de su equipo.",
+    "Años después ganó el Nobel."
+   ]
+  }
+ ]
+}

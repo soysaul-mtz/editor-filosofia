@@ -1,0 +1,64 @@
+{
+ "titulo": [
+  "6 misterios del universo",
+  "que NO conoces"
+ ],
+ "referencia": "",
+ "archivo": "006 - 6 misterios del universo que NO conoces.mp4",
+ "dice": {
+  "Olbers": "Ólbers",
+  "Laplace": "Laplás",
+  "Schrödinger": "Shródinguer"
+ },
+ "puntos": [
+  {
+   "grafico": "f006_fermi",
+   "nombre": "La paradoja de Fermi",
+   "voz": [
+    "La paradoja de Fermi: el universo es tan grande y tan viejo que debería estar lleno de vida.",
+    "Entonces, ¿dónde están todos?"
+   ]
+  },
+  {
+   "grafico": "f006_olbers",
+   "nombre": "La paradoja de Olbers",
+   "voz": [
+    "La paradoja de Olbers: con estrellas sin fin en todas direcciones, la noche debería brillar como el día.",
+    "Es oscura porque la luz de las más lejanas aún no llega."
+   ]
+  },
+  {
+   "grafico": "f006_gemelos",
+   "nombre": "La paradoja de los gemelos",
+   "voz": [
+    "La paradoja de los gemelos: si un gemelo viaja casi a la velocidad de la luz,",
+    "al volver encuentra a su hermano más viejo que él."
+   ]
+  },
+  {
+   "grafico": "f006_abuelo",
+   "nombre": "La paradoja del abuelo",
+   "voz": [
+    "La paradoja del abuelo: si viajas al pasado y evitas que tus abuelos se conozcan, no naces.",
+    "¿Y entonces quién viajó?"
+   ]
+  },
+  {
+   "grafico": "f006_laplace",
+   "nombre": "El demonio de Laplace",
+   "voz": [
+    "El demonio de Laplace: un ser que conociera cada átomo podría calcular todo el futuro.",
+    "¿Ya está escrito lo que harás mañana?"
+   ]
+  },
+  {
+   "grafico": "f006_gato",
+   "nombre": "El gato de Schrödinger",
+   "voz": [
+    "El gato de Schrödinger: un gato encerrado con un veneno que depende del azar de un átomo.",
+    "Según la física cuántica, estaría vivo y muerto a la vez hasta que abres."
+   ]
+  }
+ ],
+ "tempo": 1.08
+}

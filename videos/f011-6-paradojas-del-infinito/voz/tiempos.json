@@ -1,0 +1,202 @@
+{
+ "boceto": false,
+ "voz_s": 42.728,
+ "puntos": [
+  {
+   "grafico": "f011_grandi",
+   "a": 0.0,
+   "m": 3.955,
+   "b": 7.289,
+   "subs": [
+    [
+     "La serie de Grandi",
+     0.0
+    ],
+    [
+     "1 menos 1",
+     0.918
+    ],
+    [
+     "más 1",
+     1.62
+    ],
+    [
+     "menos 1, sin fin",
+     2.382
+    ],
+    [
+     "Agrúpala de una forma",
+     3.955
+    ],
+    [
+     "y da 0",
+     5.03
+    ],
+    [
+     "de otra, da 1",
+     5.86
+    ]
+   ]
+  },
+  {
+   "grafico": "f011_shandy",
+   "a": 7.399,
+   "m": 10.805,
+   "b": 14.048,
+   "subs": [
+    [
+     "Tristram Shandy tardó",
+     7.399
+    ],
+    [
+     "2 años en contar sus 2",
+     8.5
+    ],
+    [
+     "primeros días de vida",
+     9.8
+    ],
+    [
+     "Si viviera para siempre",
+     10.805
+    ],
+    [
+     "¿acabaría su historia?",
+     11.806
+    ],
+    [
+     "Russell dijo que sí",
+     12.893
+    ]
+   ]
+  },
+  {
+   "grafico": "f011_lampara",
+   "a": 14.158,
+   "m": 18.467,
+   "b": 20.946,
+   "subs": [
+    [
+     "La lámpara de Thomson",
+     14.158
+    ],
+    [
+     "la prendes medio minuto",
+     15.339
+    ],
+    [
+     "la apagas un cuarto",
+     16.33
+    ],
+    [
+     "la prendes un octavo, y así",
+     17.235
+    ],
+    [
+     "Al llegar al minuto",
+     18.467
+    ],
+    [
+     "¿quedó prendida o apagada?",
+     19.331
+    ]
+   ]
+  },
+  {
+   "grafico": "f011_trompeta",
+   "a": 21.056,
+   "m": 24.396,
+   "b": 26.278,
+   "subs": [
+    [
+     "La trompeta de Gabriel",
+     21.056
+    ],
+    [
+     "una figura sin fin que sí",
+     22.443
+    ],
+    [
+     "puedes llenar de pintura",
+     23.348
+    ],
+    [
+     "Pero nunca alcanzaría",
+     24.396
+    ],
+    [
+     "para pintarla por fuera",
+     25.195
+    ]
+   ]
+  },
+  {
+   "grafico": "f011_galileo",
+   "a": 26.388,
+   "m": 29.226,
+   "b": 33.04,
+   "subs": [
+    [
+     "La paradoja de Galileo",
+     26.388
+    ],
+    [
+     "hay tantos cuadrados",
+     27.492
+    ],
+    [
+     "como números",
+     28.498
+    ],
+    [
+     "1 y 1",
+     29.226
+    ],
+    [
+     "2 y 4",
+     29.939
+    ],
+    [
+     "3 y 9",
+     30.72
+    ],
+    [
+     "a cada número le toca el suyo",
+     31.492
+    ]
+   ]
+  },
+  {
+   "grafico": "f011_nueves",
+   "a": 33.15,
+   "m": 36.579,
+   "b": 42.728,
+   "subs": [
+    [
+     "0.999… es igual a 1",
+     33.15
+    ],
+    [
+     "no casi",
+     34.466
+    ],
+    [
+     "exactamente",
+     35.265
+    ],
+    [
+     "Un tercio es 0.333…",
+     36.579
+    ],
+    [
+     "por 3",
+     38.465
+    ],
+    [
+     "da 0.999… Y 3 tercios son 1",
+     39.364
+    ]
+   ]
+  }
+ ]
+}
