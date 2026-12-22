@@ -46,5 +46,5 @@ YT=""; [[ -x .venv/bin/yt-dlp ]] && YT=.venv/bin/yt-dlp || YT=$(command -v yt-dl
 PY=python3; [[ -x .venv/bin/python ]] && PY=.venv/bin/python
 if $PY -c "import faster_whisper" 2>/dev/null || command -v whisper >/dev/null; then ok "Whisper (transcribir y comprobar la voz)"; else nota "Sin Whisper: para transcribir reels y comprobar la voz corre  ./instalar.sh replicas"; fi
 # llave de la voz
-if [[ -n "$ELEVENLABS_API_KEY" || -s "$HOME/.config/videos-lista/elevenlabs" ]] || { [[ "$(uname)" == "Darwin" ]] && security find-generic-password -s videos-lista.elevenlabs -w >/dev/null 2>&1; }; then ok "Llave de ElevenLabs"; else nota "Sin llave de ElevenLabs todavía (hace falta para voces NUEVAS; los 8 ejemplos ya traen su voz): la persona corre ./llave.sh"; fi
+if [[ -n "$ELEVENLABS_API_KEY" || -s "$HOME/.config/videos-lista/elevenlabs" ]] || { [[ "$(uname)" == "Darwin" ]] && security find-generic-password -s videos-lista.elevenlabs -w >/dev/null 2>&1; }; then ok "Llave de ElevenLabs"; else nota "Sin llave de ElevenLabs todavía (hace falta para voces NUEVAS; los videos hechos ya traen su voz en tomas/): la persona corre ./llave.sh"; fi
 [[ $falta -eq 1 ]] && exit 1; echo; echo "Instalado. Ahora corre ./verificar.sh"
