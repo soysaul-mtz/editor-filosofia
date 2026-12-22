@@ -22,7 +22,7 @@ def clave():
         for s in ("videos-lista.elevenlabs", "videos-voz-ia.elevenlabs"):   # en la Mac de Saúl la llave vive en videos-voz-ia
             r = subprocess.run(["security", "find-generic-password", "-s", s, "-w"], capture_output=True, text=True)
             if r.returncode == 0 and r.stdout.strip(): return r.stdout.strip()
-    sys.exit("Falta la llave de ElevenLabs. La persona corre ./llave.sh en su terminal (no la pegues en el chat).")
+    sys.exit("Falta la llave de ElevenLabs. Claude: corre «sh instalar.sh llave» (Mac) o «powershell -ExecutionPolicy Bypass -File instalar.ps1 llave» (Windows): sale una ventanita donde la persona la pega. Nunca en el chat.")
 
 def dicho(s, extra=None):
     """Cómo se le manda el texto a la voz: cambia nombres que la voz diría mal (Nietzsche → Niche), sin cambiar lo que se ve."""

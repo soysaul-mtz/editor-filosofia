@@ -27,7 +27,7 @@ if q: avisos.append("Hay tramos donde no se mueve nada: mira esos segundos con  
 norm = lambda s: re.sub(r"[^a-z0-9ñ ]", " ", "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("ñ", "\0")) if unicodedata.category(c) != "Mn").replace("\0", "ñ")).split()
 guion = ([lista["intro"]] if lista.get("intro") else []) + [f for p in lista["puntos"] for f in p["voz"]]
 voz = proy / "voz/voz_final.wav"; txt = oir(voz) if voz.exists() else None
-if txt is None: print("Voz: no hay Whisper en esta computadora, no se comprobó lo que dice (./instalar.sh replicas  lo instala).")
+if txt is None: print("Voz: no hay Whisper en esta computadora, no se comprobó lo que dice (repite el instalador: lo instala).")
 else:
     dichas = set(norm(txt)); pal = [w for w in norm(" ".join(guion)) if len(w) > 3 and not w.isdigit()]; faltan = [w for w in pal if w not in dichas]
     pc = 100 * (1 - len(faltan) / max(1, len(pal)))

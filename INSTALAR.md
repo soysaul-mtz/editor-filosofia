@@ -1,71 +1,103 @@
-# Instalar el editor de filosofía (instrucciones para Claude)
+# Instalar el Editor de filosofía · instrucciones para Claude
 
-Eres el Claude de otra computadora. Saúl te pasó este repositorio para que sigas haciendo los videos de su página de Facebook de filosofía. **Saúl solo entiende español:** háblale en español, con mensajes cortos, un paso a la vez.
+Vas a instalar el editor de los videos de filosofía de Saúl en otra compu. Saúl solo entiende español. Háblale simple y corto («estoy bajando las herramientas, son unos minutos») y avísale antes de cada ventana que le vaya a salir. **No le pidas que abra la Terminal ni que edite archivos.**
 
-Sigue estos pasos en orden. No te saltes la prueba.
+Todo se instala **dentro de la carpeta del editor**. No hace falta contraseña de administrador y no se instala nada en el sistema. **En Windows no hace falta Ubuntu ni WSL: no los instales ni los propongas.**
 
-## 1 · Revisa la computadora
+## 1. Revisa la compu
 
-- Funciona en **Mac** y en **Linux**.
-- **En Windows no está probado.** Los comandos son de bash. Si la computadora es Windows, díselo a Saúl antes de instalar nada y no uses WSL ni Ubuntu sin que él lo autorice.
-- Necesita Node 18 o más nuevo, Python 3, ffmpeg y git. `./instalar.sh` dice qué falta y con qué comando se instala. En Mac, por ejemplo: `brew install node ffmpeg`.
-- Necesita unos 2 GB libres: el motor, Whisper y el modelo de Whisper. Cada video terminado pesa de 10 a 20 MB.
+| | Windows | Mac |
+|---|---|---|
+| Equipo | 64 bits (Intel o AMD) | Chip Apple: `uname -m` da `arm64` |
+| Sistema | Windows 10 u 11 | macOS 13 o más nuevo |
+| Disco | 5 GB libres | 5 GB libres |
+| Navegador | Edge (ya viene en Windows) o Chrome | Chrome. Si falta, el instalador baja uno propio |
 
-## 2 · Baja el repositorio
+Si no cumple, por ejemplo Windows de 32 bits o una Mac con Intel, díselo claro y detente.
 
-```bash
-git clone https://github.com/soysaul-mtz/editor-filosofia.git ~/editor-filosofia
-cd ~/editor-filosofia
+## 2. Baja el editor
+
+**Windows** (PowerShell). Si la carpeta de usuario tiene acentos, «ñ» u otros símbolos, usa `C:\editor-filosofia` en vez de `$env:USERPROFILE\editor-filosofia`.
+```
+$d = "$env:USERPROFILE\editor-filosofia"; New-Item -ItemType Directory -Force $d | Out-Null
+curl.exe -L https://github.com/soysaul-mtz/editor-filosofia/archive/refs/heads/main.tar.gz -o "$env:TEMP\editor-filosofia.tar.gz"
+tar -xzf "$env:TEMP\editor-filosofia.tar.gz" --strip-components 1 -C $d
 ```
 
-## 3 · Instala
-
-```bash
-./instalar.sh replicas
+**Mac**
+```
+mkdir -p ~/editor-filosofia && curl -L https://github.com/soysaul-mtz/editor-filosofia/archive/refs/heads/main.tar.gz | tar -xz --strip-components 1 -C ~/editor-filosofia
 ```
 
-`replicas` instala además Whisper en `.venv/`. Hace falta porque la revisión de cada video escucha la voz para encontrar nombres mal dichos. Si algo sale con ✗, instala lo que indica y vuelve a correrlo.
+Si la carpeta ya existe y tiene videos hechos, **no la bajes encima**: eso pisaría `serie/registro.md` y `PENDIENTES.md`. Para actualizar, primero pregúntale a Saúl.
 
-## 4 · Prueba sin gastar créditos
+## 3. Instala
 
-```bash
-./verificar.sh
-```
+Desde la carpeta del editor:
 
-Arma completo el video f001 «Las 7 paradojas que NO conoces» con la voz que ya viene guardada en `tomas/`. Tiene que terminar con **«TODO FUNCIONA»**. Abre con Read `videos/f001-7-paradojas/salida/hoja.jpg` y revisa que se vea bien: fondo negro, líneas blancas y un gráfico por punto.
+- **Windows:** `powershell -ExecutionPolicy Bypass -File instalar.ps1`
+- **Mac:** `sh instalar.sh`
 
-## 5 · La llave de ElevenLabs (de Saúl, no tuya)
+Qué hace:
 
-Las voces nuevas se pagan con **la cuenta de ElevenLabs de esta computadora**, no con la de la Mac de Saúl. Así que esta computadora necesita su propia llave.
+- Tarda de 5 a 10 minutos y baja unos 800 MB. Son solo cuatro cosas:
+  - ffmpeg, para armar el video;
+  - Node, que dibuja las animaciones con el navegador;
+  - Python;
+  - el modelo que escucha la voz (unos 480 MB), para revisar que diga bien cada nombre.
+- Nada más.
+- Córrelo **en segundo plano** y avísale a Saúl que puede seguir usando su compu.
+- Son 6 pasos y cada uno termina con ✓. Si se corta el internet, córrelo otra vez: sigue donde se quedó. Si un paso marca ✗, lee el mensaje, que dice qué hacer.
 
-1. Saúl (o quien tenga la cuenta) entra a ElevenLabs y busca en la **Biblioteca de voces (Voice Library)** la voz **«Martin Osborne - Polished and Expressive»**, con id `erKgR0s8Y67t4iiHuA9R`. La agrega a **«Mis voces»**. Sin ese paso la cuenta no puede usar la voz.
-2. Saca su llave de API en ElevenLabs, en Developers → API Keys.
-3. **Él mismo** la guarda: abre la app Terminal, entra a la carpeta y corre `./llave.sh`. La llave se escribe escondida. **Nunca le pidas la llave en el chat** ni la escribas en un archivo de esta carpeta.
-   - En Mac se guarda en el Llavero, con el nombre `videos-lista.elevenlabs`. En Linux queda en `~/.config/videos-lista/elevenlabs`.
-   - Otra opción: la variable de entorno `ELEVENLABS_API_KEY`.
-4. Comprueba que funciona con `./lista cuanto f177-6-verdades-de-tus-emociones`. No gasta: solo dice cuántos créditos costaría.
+## 4. La voz: su propia llave de ElevenLabs
 
-Cuánto cuesta:
+Las voces nuevas se pagan con **la cuenta de ElevenLabs de Saúl en esta compu**. Pídele estas dos cosas en un solo mensaje, con palabras simples:
 
-- La voz usa el modelo `eleven_multilingual_v2` con los ajustes de `motor/voz.json`. **No los cambies.**
-- Cada video gasta unos 800 créditos.
-- Los 196 que faltan son unos 160,000 créditos. El plan Creator de ElevenLabs trae 100,000 al mes y el Pro 500,000. Si un error dice que no hay créditos, para y avísale a Saúl.
+1. Que entre a ElevenLabs y, en la **Biblioteca de voces (Voice Library)**, busque **«Martin Osborne - Polished and Expressive»** y la agregue a **«Mis voces»**. Sin esto la voz no funciona en su cuenta. Su id es `erKgR0s8Y67t4iiHuA9R`.
+2. Que copie su llave en Developers → API Keys.
 
-## 6 · La carpeta de entrega
+Cuando la tenga copiada, avísale: «te va a salir una ventanita, pega ahí tu llave y da Aceptar». Luego corre:
 
-En `config.json`, `entrega` es la carpeta donde se copian los videos terminados. Viene con `~/Filosofia/Editados`. Pregúntale a Saúl si la quiere ahí o en otro lado, por ejemplo un disco externo. Si la pone en un disco externo y el disco se desconecta, `./lista` dice ALTO y se para.
+- **Windows:** `powershell -ExecutionPolicy Bypass -File instalar.ps1 llave`
+- **Mac:** `sh instalar.sh llave`
 
-## 7 · Listo: dile a Saúl
+Dónde queda la llave:
 
-Mándale un mensaje corto. Dile:
+- En Windows queda en su carpeta de usuario (`.config\videos-lista\elevenlabs`). En Mac queda en el Llavero. Nunca se guarda dentro del editor.
+- **Nunca le pidas la llave en el chat** ni la escribas en un archivo.
+- Para comprobarla sin gastar: `.\lista cuanto f177-6-verdades-de-tus-emociones` en Windows o `./lista cuanto …` en Mac.
 
-- que quedó instalado y la prueba salió bien;
-- dónde quedan los videos;
-- que faltan 196, y que se empieza por los 14 que estaban a medias;
-- y pregúntale **cuántos videos quiere** en esta tanda.
+**Créditos:** cada video gasta unos 800, así que los 196 que faltan son unos 160 mil. Si ElevenLabs contesta que no hay créditos, para y avísale.
+
+**No cambies la voz** ni sus ajustes de `motor/voz.json`: modelo `eleven_multilingual_v2`.
+
+## 5. Dónde quedan los videos
+
+En `config.json`, `entrega` es la carpeta a donde se copia cada video terminado. Viene `~/Filosofia/Editados`, que es la carpeta `Filosofia\Editados` dentro de su carpeta de usuario.
+
+Pregúntale a Saúl si la quiere ahí o en otro lado, por ejemplo un disco externo como `D:/Filosofia/Editados`. Si elige un disco externo y se desconecta, `lista` dice ALTO y se para todo.
+
+## 6. Prueba
+
+- **Windows:** `powershell -ExecutionPolicy Bypass -File instalar.ps1 verificar`
+- **Mac:** `sh instalar.sh verificar`
+
+Revisa cada pieza y arma completo el video f001 «Las 7 paradojas que NO conoces» con la voz que ya viene guardada, así que no gasta créditos. Tarda unos minutos.
+
+Cuando diga «Todo funciona», ábrele el video a Saúl. Está en `videos/f001-7-paradojas/salida/1 - Las 7 paradojas que NO conoces.mp4`: en Windows se abre con `start ""` y en Mac con `open`.
+
+## 7. Cierra
+
+El instalador dejó la skill `editor-filosofia` en `~/.claude/skills/`, así que cualquier conversación nueva sabe hacer estos videos. Dile a Saúl, corto:
+
+- que ya quedó instalado y dónde quedan los videos;
+- cómo se usa: «Haz 10 videos de filosofía» (o los que quiera);
+- que faltan 196 para llegar a 300 y que se empieza por los 14 que quedaron a medias.
 
 Antes de hacer el primero, lee en este orden `SERIE-FILOSOFIA.md`, `PENDIENTES.md`, `CLAUDE.md` y los cuatro `docs/`.
 
-## Actualizar
+**Los comandos del editor:**
 
-Si Saúl cambia algo en su Mac y lo sube, corre `git pull` en la carpeta. Los videos que hagas aquí no se suben a GitHub: se quedan en la carpeta de entrega.
+- En Windows, desde PowerShell, se escriben `.\lista <comando> <id>`. Desde Git Bash, `./lista`.
+- En Mac, `./lista <comando> <id>`.
+- Las guías escriben `./lista`: en PowerShell es lo mismo con `.\`.

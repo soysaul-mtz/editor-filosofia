@@ -21,7 +21,7 @@ Los que dibujan hacen fila solos: si uno tarda en arrancar, es que hay otro en t
 
 ## El orden, con sus paradas
 
-1. `herramientas/referencia.sh <liga>` → leer transcripción y hoja.
+1. (Solo réplicas, no en filosofía) `herramientas/referencia.sh <liga>` → leer transcripción y hoja.
 2. `./lista nuevo <id>` → llenar `lista.json`.
 3. `./lista boceto <id>` → **si pasa de 45 s, parar y resolver** (`docs/2-GUION.md`, paso 5).
 4. Dibujar los gráficos sobre el boceto, mirando hojas y cuadros.
@@ -40,7 +40,7 @@ Si Saúl pide un cambio de texto en un punto: cambia `lista.json`, corre `./list
 - Cada punto es una toma aparte y se guarda en `tomas/`. Si dos videos comparten un punto con el mismo texto, se paga una sola vez. Cambiar una coma del texto hace que esa toma se pague de nuevo.
 - Costo: un crédito por letra, más o menos. Un video de 45 s son unas 850 letras.
 - El motor aprieta solo las pausas largas, pone 0.12 s entre punto y punto y acelera todo 1.06.
-- La llave: `./llave.sh` (la persona, en su terminal) o la variable `ELEVENLABS_API_KEY`. En Linux queda en `~/.config/videos-lista/elevenlabs`, fuera de esta carpeta.
+- La llave: el instalador con `llave` (`instalar.ps1 llave` en Windows, `sh instalar.sh llave` en Mac) abre una ventanita donde la persona la pega. Queda fuera de esta carpeta: en Windows en `~/.config/videos-lista/elevenlabs`, en Mac en el Llavero. También sirve la variable `ELEVENLABS_API_KEY`.
 
 ## Lista de revisión antes de entregar
 
@@ -77,15 +77,14 @@ No digas que quedó publicado ni programado: eso no lo haces tú.
 
 | Qué sale | Qué hacer |
 |---|---|
-| «No encontré Chrome ni Chromium» | `./instalar.sh` baja uno a `.navegador/`. O `export CHROME=/ruta/al/navegador` |
-| «No pude abrir el navegador» / faltan librerías (`libnss3`, `libatk`…) | En Linux: `sudo npx --yes playwright install-deps chromium`, o la lista de `apt-get` que imprime `./instalar.sh`. Sin `sudo`, avísale a la persona |
+| «No encontré Chrome ni Edge» | Repite el instalador (encuentra Chrome o Edge; en Mac sin Chrome baja uno a `herramientas/chrome/`) |
 | «Failed to launch the browser process» una sola vez | Suele ser pasajero: repite el comando |
 | «No hay gráfico para X» | El `grafico` de `lista.json` no existe en `graficos/`: falta dibujarlo o está mal escrito |
 | «ERROR al cargar los gráficos» | Error de escritura en un archivo de `graficos/`. Revísalo con `node --check graficos/<archivo>.js` |
 | «ERROR al dibujar t=…» | Un gráfico truena en ese segundo: casi siempre una variable que no existe o una pieza mal llamada |
 | «La lista cambió después de armar la voz» | Corre `./lista voz <id>` (o `boceto`) otra vez |
 | «Este video solo tiene BOCETO» | Para el video final falta `./lista voz <id>` |
-| «Falta la llave de ElevenLabs» | La persona corre `./llave.sh`. No la pidas en el chat |
+| «Falta la llave de ElevenLabs» | Corre el instalador con `llave`: sale una ventanita y la persona la pega. No la pidas en el chat |
 | ElevenLabs contesta 401 | La llave está mal o vencida |
 | ElevenLabs contesta que no encuentra la voz | Agregarla desde la Biblioteca de voces (ver «La voz») |
 | ElevenLabs contesta que no hay créditos (`quota_exceeded`) | Avísale a la persona cuántos faltan (`./lista cuanto <id>`) |

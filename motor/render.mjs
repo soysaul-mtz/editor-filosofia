@@ -35,9 +35,9 @@ function buscar(dir, nombres, prof = 7) {
 const NOMBRES = ['chrome-headless-shell', 'headless_shell', 'chrome', 'Google Chrome for Testing', 'chromium'];
 const NAVEGADOR = [process.env.CHROME, '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Chromium.app/Contents/MacOS/Chromium',
   '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/snap/bin/chromium',
-  'C:/Program Files/Google/Chrome/Application/chrome.exe', '/mnt/c/Program Files/Google/Chrome/Application/chrome.exe'].filter(Boolean).find(f => fs.existsSync(f))
+  'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Microsoft/Edge/Application/msedge.exe'].filter(Boolean).find(f => fs.existsSync(f))
   || buscar(path.join(RAIZ, '.navegador'), NOMBRES) || buscar(path.join(os.homedir(), '.cache/ms-playwright'), NOMBRES) || buscar(path.join(os.homedir(), '.cache/puppeteer'), NOMBRES);
-if (!NAVEGADOR) { console.log('No encontré Chrome ni Chromium. Corre ./instalar.sh (baja uno a .navegador/) o di dónde está con la variable CHROME=/ruta/al/navegador'); process.exit(1); }
+if (!NAVEGADOR) { console.log('No encontré Chrome ni Edge. Repite el instalador (sh instalar.sh  o  instalar.ps1)'); process.exit(1); }
 const CASCARON = /headless[-_]shell/.test(path.basename(NAVEGADOR));
 const GPU_MAC = process.platform === 'darwin' && !process.env.LISTA_SIN_GPU;
 
@@ -59,7 +59,7 @@ const srv = http.createServer((req, res) => {
 await new Promise(r => srv.once('listening', r));
 const browser = await puppeteer.launch({ executablePath: NAVEGADOR, headless: CASCARON ? 'shell' : true,
   args: ['--force-color-profile=srgb', '--hide-scrollbars', '--font-render-hinting=none', ...(GPU_MAC ? ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'] : ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage', '--disable-gpu'])] })
-  .catch(e => { console.log(`No pude abrir el navegador (${NAVEGADOR}):\n  ${e.message.split('\n').slice(0, 6).join('\n  ')}\nEn Linux suelen faltar librerías: mira docs/4-PRODUCCION.md, «Si algo falla».`); process.exit(1); });
+  .catch(e => { console.log(`No pude abrir el navegador (${NAVEGADOR}):\n  ${e.message.split('\n').slice(0, 6).join('\n  ')}\nRepite el comando; si sigue, mira docs/4-PRODUCCION.md, «Si algo falla».`); process.exit(1); });
 const page = await browser.newPage(); const errores = [];
 page.on('console', m => { if (m.type() === 'error' && !m.text().includes('404')) errores.push(m.text()); });
 page.on('pageerror', e => errores.push(e.message));

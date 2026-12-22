@@ -16,9 +16,11 @@ Cómo se ve el resultado: abre con Read `videos/f001-7-paradojas/salida/hoja.jpg
 
 ## La primera vez en una computadora
 
-1. `./instalar.sh` — revisa Node, Python, ffmpeg y el navegador, y avisa qué falta con el comando exacto. Si vas a replicar reels, corre también `./instalar.sh replicas` (yt-dlp y Whisper).
-2. `./verificar.sh` — arma f001 completo sin gastar créditos (todos los videos hechos ya traen su voz en `tomas/`). Debe terminar con «TODO FUNCIONA».
-3. Llave de voz: hace falta solo para voces **nuevas**. La pone la persona con `./llave.sh` en su terminal. Nunca la pidas ni la escribas en el chat ni en un archivo de esta carpeta.
+Sigue `INSTALAR.md` (Windows 10/11 o Mac; todo queda dentro de esta carpeta, sin administrador, sin Ubuntu ni WSL):
+1. Instalar: `powershell -ExecutionPolicy Bypass -File instalar.ps1` (Windows) o `sh instalar.sh` (Mac). Baja ffmpeg, Node, Python y el oído (Whisper) a `herramientas/` y `.venv/`.
+2. Llave: el mismo comando con `llave` al final. Sale una ventanita donde la persona pega SU llave de ElevenLabs. Nunca la pidas ni la escribas en el chat ni en un archivo.
+3. Prueba: el mismo comando con `verificar`. Arma f001 completo sin gastar créditos (todos los videos hechos ya traen su voz en `tomas/`). Debe terminar con «Todo funciona».
+4. Después, siempre `./lista …` (Mac o Git Bash) o `.\lista …` (PowerShell de Windows). En estas guías se escribe `./lista`; en PowerShell es igual con `.\`.
 
 ## Qué leer según lo que te pidan
 
@@ -33,7 +35,7 @@ No trabajes de memoria: lee el documento que toca antes de empezar.
 
 ## El camino completo de un video
 
-1. **Referencia.** Si te dan un reel: `herramientas/referencia.sh <liga>` lo baja sin iniciar sesión, saca su hoja de cuadros y lo transcribe. Lee la transcripción **y** el texto que sale en pantalla.
+1. **Referencia.** En la serie de filosofía no hay reel de referencia: son guiones nuevos (`SERIE-FILOSOFIA.md`). Lee la transcripción **y** el texto que sale en pantalla.
 2. **Guion.** `./lista nuevo <id>` y llena `videos/<id>/lista.json` (`docs/2-GUION.md`). En una réplica la voz dice lo mismo que el original.
 3. **Cuánto dura.** `./lista boceto <id>` calcula la duración sin gastar. Si pasa de 45 s, se recorta **antes** de pagar la voz.
 4. **Gráficos.** Un gráfico propio por punto en `graficos/<tema>.js` (`docs/3-GRAFICOS.md`). Se dibujan y se revisan sobre el boceto: `./lista hoja <id>` y `./lista cuadros <id> 7.5,12`.
@@ -79,5 +81,5 @@ Solo entiende español. Mensajes cortos, un paso a la vez: qué hiciste, qué sa
 | `sfx/` | 58 efectos de sonido (`sfx/LISTA.md`) |
 | `serie/registro.md` | Todos los videos de filosofía hechos y sus conceptos (para no repetir) |
 | `serie/para-saul.md` | Nombres y frases que Saúl debe escuchar |
-| `herramientas/referencia.sh` | Baja y transcribe el reel de referencia |
+| `herramientas/` | Lo que baja el instalador (ffmpeg, Node, Python): no se sube a GitHub |
 | `config.json` | Usuario del botón «Seguir», duración máxima y carpeta de entrega |

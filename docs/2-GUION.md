@@ -5,6 +5,7 @@ Un video es un solo archivo: `videos/<id>/lista.json`. Créalo con `./lista nuev
 ## Paso 1 · Sacar lo que dice el original
 
 ```
+# (solo para réplicas; en la serie de filosofía no se usa y esta copia no trae referencia.sh)
 herramientas/referencia.sh "https://www.instagram.com/reel/XXXX/"
 ```
 
